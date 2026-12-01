@@ -1,14 +1,49 @@
 {
- "finestra_da": "2026-11-26",
- "finestra_al": "2026-11-27",
- "sparql_da": "2026-11-19",
- "eseguita_alle_utc": "2026-11-28T20:42:34+00:00",
+ "finestra_da": "2026-11-28",
+ "finestra_al": "2026-11-30",
+ "sparql_da": "2026-11-21",
+ "eseguita_alle_utc": "2026-12-01T03:30:09+00:00",
  "errori": [
   "MIMIT, notizie: URLError: <urlopen error timed out>",
   "Ministero della salute, comunicati: ParseError: syntax error: line 1, column 0"
  ],
  "sezioni": {
   "GUUE, atti nuovi (SPARQL)": [
+   {
+    "celex": "32026B05592",
+    "date": "2026-11-30",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Autorità europea per la sicurezza alimentare (EFSA) — Bilancio rettificativo n. 4"
+   },
+   {
+    "celex": "32026B05533",
+    "date": "2026-11-30",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea per l’asilo (EUAA) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026B05952",
+    "date": "2026-11-30",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Autorità bancaria europea (ABE) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026B05798",
+    "date": "2026-11-30",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Autorità europea del lavoro (ELA) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026B05547",
+    "date": "2026-11-30",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia esecutiva del Consiglio europeo della ricerca (ERCEA) — Bilancio rettificativo n. 2"
+   },
+   {
+    "celex": "32026B05534",
+    "date": "2026-11-30",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia europea per le sostanze chimiche (ECHA) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026B05715",
+    "date": "2026-11-30",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Comitato di risoluzione unico (SRB) — Bilancio rettificativo n. 1"
+   },
    {
     "celex": "32026D2611",
     "date": "2026-11-26",
@@ -28,11 +63,6 @@
     "celex": "32026H06310",
     "date": "2026-11-26",
     "title": "Raccomandazione del Consiglio, del 26 novembre 2026, relativa alla nomina del presidente della Banca centrale europea"
-   },
-   {
-    "celex": "32026D2602",
-    "date": "2026-11-25",
-    "title": "Decisione di esecuzione (UE) 2026/2602 della Commissione, del 25 novembre 2026, che rinnova l’autorizzazione all’immissione in commercio di prodotti contenenti, costituiti o derivati da soia geneticamente modificata MON 87769 in conformità al regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio [notificata con il numero C(2026) 8329]"
    },
    {
     "celex": "32026R2593",
@@ -65,6 +95,11 @@
     "title": "Regolamento (UE) 2026/2632 del Consiglio, del 25 novembre 2026, che modifica il regolamento (UE) n. 833/2014, concernente misure restrittive in considerazione delle azioni della Russia che destabilizzano la situazione in Ucraina"
    },
    {
+    "celex": "32026D2602",
+    "date": "2026-11-25",
+    "title": "Decisione di esecuzione (UE) 2026/2602 della Commissione, del 25 novembre 2026, che rinnova l’autorizzazione all’immissione in commercio di prodotti contenenti, costituiti o derivati da soia geneticamente modificata MON 87769 in conformità al regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio [notificata con il numero C(2026) 8329]"
+   },
+   {
     "celex": "32026L2610",
     "date": "2026-11-25",
     "title": "Direttiva (UE) 2026/2610 del Parlamento europeo e del Consiglio, del 25 novembre 2026, che modifica la direttiva 1999/62/CE per quanto riguarda la differenziazione degli oneri per i veicoli pesanti in base alle loro emissioni di CO2 e al fine di chiarirne e semplificarne alcune disposizioni (Testo rilevante ai fini del SEE)"
@@ -73,6 +108,16 @@
     "celex": "32026D2642",
     "date": "2026-11-24",
     "title": "Decisione (PESC) 2026/2642 del comitato politico e di sicurezza, del 24 novembre 2026, relativa alla riconferma dell’autorizzazione dell’operazione militare dell’Unione europea nel Mediterraneo (EUNAVFOR MED IRINI) (EUNAVFOR MED IRINI/5/2026)"
+   },
+   {
+    "celex": "32026R2640",
+    "date": "2026-11-23",
+    "title": "Regolamento di esecuzione (UE) 2026/2640 della Commissione, del 23 novembre 2026, che vieta le operazioni di pesca della razza rotonda nelle acque del Regno Unito e dell’Unione delle zone 6a, 6b, 7a-c e 7e-k ai pescherecci battenti bandiera di uno Stato membro dell’Unione europea, nonché per la pesca di detto stock senza peschereccio in tali zone"
+   },
+   {
+    "celex": "32026R2646",
+    "date": "2026-11-23",
+    "title": "Regolamento di esecuzione (UE) 2026/2646 della Commissione, del 23 novembre 2026, che modifica o abroga taluni regolamenti relativi alla classificazione delle merci nella nomenclatura combinata"
    },
    {
     "celex": "32026D2605",
@@ -135,124 +180,19 @@
     "title": "Decisione della Commissione, del 23/11/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12666 - APOLLO FUNDS / MCP FUND V / ONE CALL) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
    },
    {
+    "celex": "32026R2631",
+    "date": "2026-11-22",
+    "title": "Regolamento di esecuzione (UE) 2026/2631 della Commissione, del 22 novembre 2026, recante iscrizione dell’indicazione geografica Hälsingeostkaka (IGP) nel registro dell’Unione delle indicazioni geografiche a norma del regolamento (UE) 2024/1143 del Parlamento europeo e del Consiglio"
+   },
+   {
+    "celex": "32026R2630",
+    "date": "2026-11-22",
+    "title": "Regolamento di esecuzione (UE) 2026/2630 della Commissione, del 22 novembre 2026, recante iscrizione dell’indicazione geografica Salam Poiana Mărului (IGP) nel registro dell’Unione delle indicazioni geografiche a norma del regolamento (UE) 2024/1143 del Parlamento europeo e del Consiglio"
+   },
+   {
     "celex": "32026R2628",
     "date": "2026-11-22",
     "title": "Regolamento di esecuzione (UE) 2026/2628 della Commissione, del 22 novembre 2026, relativo all’approvazione di una modifica del disciplinare della specialità tradizionale garantita Rögös túró"
-   },
-   {
-    "celex": "32026D2579",
-    "date": "2026-11-20",
-    "title": "Decisione di esecuzione (UE) 2026/2579 della Commissione, del 20 novembre 2026, che chiude l’inchiesta antidumping relativa alle importazioni di urea originaria della Russia"
-   },
-   {
-    "celex": "32026D2618",
-    "date": "2026-11-20",
-    "title": "Decisione (PESC) 2026/2618 del Consiglio, del 20 novembre 2026, relativa a una misura di assistenza a titolo dello strumento europeo per la pace a sostegno delle forze armate ucraine mediante appalti congiunti di materiale militare non concepito per l’uso letale della forza"
-   },
-   {
-    "celex": "32026R2578",
-    "date": "2026-11-20",
-    "title": "Regolamento di esecuzione (UE) 2026/2578 della Commissione, del 20 novembre 2026, che modifica il regolamento di esecuzione (UE) 2025/1977 per quanto riguarda una modifica amministrativa dell’autorizzazione dell’Unione per il biocida singolo Aqua-Clean"
-   },
-   {
-    "celex": "32026D2620",
-    "date": "2026-11-20",
-    "title": "Decisione (PESC) 2026/2620 del Consiglio, del 20 novembre 2026, relativa a una misura di assistenza nell’ambito dello strumento europeo per la pace al fine di sostenere le forze armate ucraine mediante appalti congiunti di materiale militare concepito per l’uso letale della forza"
-   },
-   {
-    "celex": "32026D2576",
-    "date": "2026-11-20",
-    "title": "Decisione di esecuzione (UE) 2026/2576 della Commissione, del 20 novembre 2026, concernente la non approvazione dell'1,3-bis(idrossimetil)-5,5-dimetilimidazolidin-2,4-dione (DMDMH) come principio attivo esistente ai fini del suo uso nei biocidi dei tipi di prodotto 6 e 13 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026R2624",
-    "date": "2026-11-20",
-    "title": "Regolamento di esecuzione (UE) 2026/2624 della Commissione, del 20 novembre 2026, che modifica gli allegati V e XIV del regolamento di esecuzione (UE) 2021/404 per quanto riguarda le voci relative al Canada, al Regno Unito e agli Stati Uniti negli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l'ingresso nell'Unione di partite di pollame e materiale germinale di pollame e di carni fresche di pollame e selvaggina da penna"
-   },
-   {
-    "celex": "32026D2581",
-    "date": "2026-11-20",
-    "title": "Decisione di esecuzione (UE) 2026/2581 della Commissione, del 20 novembre 2026, che posticipa la data di scadenza dell’approvazione del Bacillus thuringiensis subsp. kurstaki, sierotipo 3a3b, ceppo ABTS-351 ai fini del suo uso nei biocidi del tipo di prodotto 18 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026M12678",
-    "date": "2026-11-20",
-    "title": "Decisione della Commissione, del 20/11/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12678 - ARES / EQT / STATERA JV ASSETS) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
-   },
-   {
-    "celex": "32026D2559",
-    "date": "2026-11-19",
-    "title": "Decisione di esecuzione (UE) 2026/2559 della Commissione, del 19 novembre 2026, che posticipa la data di scadenza dell’approvazione della N,N-dietil-m-toluammide ai fini del suo uso nei biocidi del tipo di prodotto 19 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2564",
-    "date": "2026-11-19",
-    "title": "Decisione di esecuzione (UE) 2026/2564 della Commissione, del 19 novembre 2026, che posticipa la data di scadenza dell’approvazione del cianuro di idrogeno ai fini del suo uso nei biocidi dei tipi di prodotto 8, 14 e 18 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2561",
-    "date": "2026-11-19",
-    "title": "Decisione di esecuzione (UE) 2026/2561 della Commissione, del 19 novembre 2026, che posticipa la data di scadenza dell'approvazione dell'indoxacarb ai fini del suo uso nei biocidi del tipo di prodotto 18 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2566",
-    "date": "2026-11-19",
-    "title": "Decisione di esecuzione (UE) 2026/2566 della Commissione, del 19 novembre 2026, recante abrogazione della decisione di esecuzione (UE) 2026/1089 della Commissione che posticipa la data di scadenza dell’approvazione della medetomidina ai fini del suo uso nei biocidi del tipo di prodotto 21 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2567",
-    "date": "2026-11-19",
-    "title": "Decisione di esecuzione (UE) 2026/2567 della Commissione, del 19 novembre 2026, che non rinnova l’approvazione della medetomidina come principio attivo ai fini del suo uso nei biocidi del tipo di prodotto 21 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2599",
-    "date": "2026-11-19",
-    "title": "Decisione (UE) 2026/2599 del Consiglio, del 19 novembre 2026, relativa alla posizione da adottare a nome dell'Unione europea in sede di consiglio di partenariato istituito dall'accordo sugli scambi commerciali e la cooperazione tra l'Unione europea e la Comunità europea dell'energia atomica, da una parte, e il Regno Unito di Gran Bretagna e Irlanda del Nord, dall'altra, per quanto riguarda la decisione n. 1/2026 del consiglio di partenariato"
-   },
-   {
-    "celex": "32026R2562",
-    "date": "2026-11-19",
-    "title": "Regolamento di esecuzione (UE) 2026/2562 della Commissione, del 19 novembre 2026, che modifica il regolamento di esecuzione (UE) 2023/2297 per quanto riguarda l'elenco dei porti di trasbordo di container limitrofi"
-   },
-   {
-    "celex": "32026R2560",
-    "date": "2026-11-19",
-    "title": "Regolamento di esecuzione (UE) 2026/2560 della Commissione, del 19 novembre 2026, recante apertura e modalità di gestione di contingenti tariffari dell’Unione per taluni prodotti a base di riso originari di paesi beneficiari dell’SPG"
-   },
-   {
-    "celex": "32026D2572",
-    "date": "2026-11-19",
-    "title": "Decisione di esecuzione (UE) 2026/2572 della Commissione, del 19 novembre 2026, che posticipa la data di scadenza dell’approvazione delle sostanze brodifacoum, bromadiolone, clorofacinone, cumatetralil, difenacum, difetialone e flocoumafen ai fini del loro uso nei biocidi del tipo di prodotto 14 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026R2563",
-    "date": "2026-11-19",
-    "title": "Regolamento di esecuzione (UE) 2026/2563 della Commissione, del 19 novembre 2026, che modifica il regolamento di esecuzione (UE) 2025/1127 per quanto riguarda l'elenco dei porti di trasbordo di container limitrofi"
-   },
-   {
-    "celex": "32026D06168",
-    "date": "2026-11-19",
-    "title": "Decisione del Consiglio, del 19 novembre 2026, relativa alla sostituzione di un supplente del consiglio di amministrazione della Fondazione europea per il miglioramento delle condizioni di vita e di lavoro per il Portogallo"
-   },
-   {
-    "celex": "32026D2612",
-    "date": "2026-11-19",
-    "title": "Decisione di esecuzione (UE) 2026/2612 della Commissione, del 19 novembre 2026, che modifica la decisione di esecuzione (UE) 2024/3238 relativa ad alcune misure di emergenza contro l’infezione da virus della peste dei piccoli ruminanti in Bulgaria e recante abrogazione della decisione di esecuzione (UE) 2024/3109 [notificata con il numero C(2026) 8418]"
-   },
-   {
-    "celex": "32026D2638",
-    "date": "2026-11-19",
-    "title": "Decisione 2026/2638 della Banca centrale europea, del 19 novembre 2026, relativa all’autorizzazione alla firma di strumenti giuridici in caso di indisponibilità del presidente (BCE/2026/30)"
-   },
-   {
-    "celex": "32026M12526",
-    "date": "2026-11-19",
-    "title": "Decisione della Commissione, del 19/11/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12526 - HBIS / DITH) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
-   },
-   {
-    "celex": "32026M12626",
-    "date": "2026-11-19",
-    "title": "Decisione della Commissione, del 19/11/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12626 - GIMV / VP CAPITAL / BATENBURG TECHNIEK) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
    }
   ],
   "GUUE, atti collegati agli atti di riferimento (SPARQL)": [
@@ -275,60 +215,6 @@
     "target": "32012R0528"
    },
    {
-    "celex": "32026D2559",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2564",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2561",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2566",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2567",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2572",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026R2578",
-    "date": "2026-11-20",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2576",
-    "date": "2026-11-20",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2581",
-    "date": "2026-11-20",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
     "celex": "32025R0040R(08)",
     "date": "2026-11-27",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
@@ -341,28 +227,10 @@
     "target": "32023R0956"
    },
    {
-    "celex": "32023R1230R(06)",
-    "date": "2026-11-20",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
-    "target": "32023R1230"
-   },
-   {
-    "celex": "32026R2560",
-    "date": "2026-11-19",
+    "celex": "32026R2646",
+    "date": "2026-11-23",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
     "target": "32013R0952"
-   },
-   {
-    "celex": "32024R1781R(05)",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
-    "target": "32024R1781"
-   },
-   {
-    "celex": "32009L0125R(04)",
-    "date": "2026-11-19",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
-    "target": "32009L0125"
    }
   ],
   "GUUE, atti che citano o interpretano gli atti di riferimento (SPARQL)": [
@@ -391,49 +259,103 @@
     "titolo": "Avviso di apertura di un procedimento antidumping relativo alle importazioni di vetro per l’industria automobilistica originario della Repubblica popolare cinese"
    },
    {
+    "celex": "52026DC0638",
+    "date": "2026-11-26",
+    "atti": "32012L0019",
+    "titolo": "RELAZIONE DELLA COMMISSIONE RELAZIONE ANNUALE 2025 SULL'APPLICAZIONE DEI PRINCIPI DI SUSSIDIARIETÀ E DI PROPORZIONALITÀ E SUI RAPPORTI CON I PARLAMENTI NAZIONALI"
+   },
+   {
     "celex": "32026R2593",
     "date": "2026-11-25",
     "atti": "32008R1272 32012R0528",
     "titolo": "Regolamento (UE) 2026/2593 della Commissione, del 25 novembre 2026, che modifica l’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda il creosoto e le sostanze correlate al creosoto"
    },
    {
+    "celex": "52026DC0958",
+    "date": "2026-11-24",
+    "atti": "32024R1689",
+    "titolo": ""
+   },
+   {
     "celex": "32026R2614",
     "date": "2026-11-23",
     "atti": "32013R0952",
     "titolo": "Regolamento di esecuzione (UE) 2026/2614 della Commissione, del 23 novembre 2026, che istituisce una misura di salvaguardia provvisoria per quanto riguarda le importazioni di determinati veicoli ibridi nuovi costruiti per il trasporto di persone"
-   },
-   {
-    "celex": "32026D2618",
-    "date": "2026-11-20",
-    "atti": "32013R0952",
-    "titolo": "Decisione (PESC) 2026/2618 del Consiglio, del 20 novembre 2026, relativa a una misura di assistenza a titolo dello strumento europeo per la pace a sostegno delle forze armate ucraine mediante appalti congiunti di materiale militare non concepito per l’uso letale della forza"
-   },
-   {
-    "celex": "32026D2620",
-    "date": "2026-11-20",
-    "atti": "32013R0952",
-    "titolo": "Decisione (PESC) 2026/2620 del Consiglio, del 20 novembre 2026, relativa a una misura di assistenza nell’ambito dello strumento europeo per la pace al fine di sostenere le forze armate ucraine mediante appalti congiunti di materiale militare concepito per l’uso letale della forza"
-   },
-   {
-    "celex": "52026DC0635",
-    "date": "2026-11-19",
-    "atti": "32024R0573",
-    "titolo": ""
-   },
-   {
-    "celex": "32026D2567",
-    "date": "2026-11-19",
-    "atti": "32006R1907",
-    "titolo": "Decisione di esecuzione (UE) 2026/2567 della Commissione, del 19 novembre 2026, che non rinnova l’approvazione della medetomidina come principio attivo ai fini del suo uso nei biocidi del tipo di prodotto 21 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2572",
-    "date": "2026-11-19",
-    "atti": "32006R1907 32008R1272",
-    "titolo": "Decisione di esecuzione (UE) 2026/2572 della Commissione, del 19 novembre 2026, che posticipa la data di scadenza dell’approvazione delle sostanze brodifacoum, bromadiolone, clorofacinone, cumatetralil, difenacum, difetialone e flocoumafen ai fini del loro uso nei biocidi del tipo di prodotto 14 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
    }
   ],
   "Commissione, sala stampa": [
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2622",
+    "data": "2026-11-30",
+    "titolo": "Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2622"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2621",
+    "data": "2026-11-30",
+    "titolo": "Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2621"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2620",
+    "data": "2026-11-30",
+    "titolo": "Commission partially greenlights Slovakia's final payment request for €647 million under NextGenerationEU",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2620"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2619",
+    "data": "2026-11-30",
+    "titolo": "Commission greenlights Italy's final payment request for €28.4 billion under NextGenerationEU",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2619"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:STATEMENT/26/2618",
+    "data": "2026-11-30",
+    "titolo": "Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint ",
+    "tipo": "Statement",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2618"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2617",
+    "data": "2026-11-30",
+    "titolo": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2617"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2616",
+    "data": "2026-11-30",
+    "titolo": "Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation ",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2616"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2608",
+    "data": "2026-11-30",
+    "titolo": "Commission approves €500 million Dutch State aid to mobilise private investment in innovative scale-ups",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2608"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2607",
+    "data": "2026-11-30",
+    "titolo": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments ",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2607"
+   },
    {
     "fonte": "Commissione, sala stampa",
     "id": "pc:IP/26/2604",
@@ -761,81 +683,18 @@
     "titolo": "Questions and answers on the outcomes of the 2026 EU-UK Summit",
     "tipo": "Questions and answers",
     "url": "https://ec.europa.eu/commission/presscorner/detail/it/qanda_26_2511"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2522",
-    "data": "2026-11-20",
-    "titolo": "Commission disburses €7.9 billion to strengthen Ukraine's financial stability and advance reform efforts",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2522"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:STATEMENT/26/2512",
-    "data": "2026-11-20",
-    "titolo": "Joint Statement of the European Union and the United Kingdom Summit, 20 November 2026",
-    "tipo": "Statement",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2512"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:STATEMENT/26/2528",
-    "data": "2026-11-19",
-    "titolo": "Statement on the incident at today's Cancer Summit",
-    "tipo": "Statement",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2528"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2523",
-    "data": "2026-11-19",
-    "titolo": "Commission greenlights the Netherlands' fifth and final payment request for €1.7 billion under NextGenerationEU",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2523"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2508",
-    "data": "2026-11-19",
-    "titolo": "EU and Jordan advance strategic partnership backed by €3 billion to boost investment, create jobs and strengthen regional stability",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2508"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:INF/26/2269",
-    "data": "2026-11-19",
-    "titolo": "November infringements package: key decisions",
-    "tipo": "Infringement decisions",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/inf_26_2269"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2356",
-    "data": "2026-11-19",
-    "titolo": "Almost €24 billion mobilised and 614 projects awarded for their support to critical technologies in Europe, according to Commission report",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2356"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2427",
-    "data": "2026-11-19",
-    "titolo": "Commission decides to refer Greece to the Court of Justice of the European Union for the non-implementation of individual aircraft identification in the field of civil aviation",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2427"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2436",
-    "data": "2026-11-19",
-    "titolo": "Commission decides to refer Poland to the Court of Justice of the European Union for failing to align its rules with the Seveso III Directive ",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2436"
    }
   ],
   "Have Your Say, consultazioni aperte": [
+   {
+    "fonte": "Have Your Say, consultazioni aperte",
+    "id": "hys:18852",
+    "data": "2026-11-30",
+    "titolo": "Rules on controls and the certificate of inspection for organic and in-conversion products imported into the Union",
+    "tipo": "REG_DEL Ares(2026)7183547",
+    "scadenza": "2026-12-28",
+    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18852_it"
+   },
    {
     "fonte": "Have Your Say, consultazioni aperte",
     "id": "hys:14387",
@@ -941,7 +800,7 @@
     "data": "2026-11-17",
     "titolo": "Reinforced consumer protection cooperation ",
     "tipo": "PROP_REG Ares(2022)5375434",
-    "scadenza": "2027-01-23",
+    "scadenza": "2027-01-26",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_it"
    },
    {
@@ -1004,7 +863,7 @@
     "data": "2026-11-04",
     "titolo": "European climate resilience and risk management law",
     "tipo": "PROP_REG Ares(2025)5580019",
-    "scadenza": "2027-01-23",
+    "scadenza": "2027-01-25",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14770_it"
    },
    {
@@ -1067,7 +926,7 @@
     "data": "2026-10-15",
     "titolo": "European Critical Communication System",
     "tipo": "PROP_REG Ares(2025)1162810",
-    "scadenza": "2027-01-23",
+    "scadenza": "2027-01-25",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14532_it"
    },
    {
@@ -1076,7 +935,7 @@
     "data": "2026-10-15",
     "titolo": "Creation of a European critical communication system",
     "tipo": "PROP_REG COM(2026)1020",
-    "scadenza": "2027-01-23",
+    "scadenza": "2027-01-25",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19517_it"
    },
    {
@@ -1121,7 +980,7 @@
     "data": "2026-10-09",
     "titolo": "Revision of the Standardisation Regulation",
     "tipo": "PROP_REG Ares(2025)576265",
-    "scadenza": "2027-01-23",
+    "scadenza": "2027-01-26",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_it"
    },
    {
@@ -1180,6 +1039,30 @@
    }
   ],
   "Consiglio UE, comunicati": [
+   {
+    "fonte": "Consiglio UE, comunicati",
+    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/media-advisory-foreign-affairs-council-development-of-1-december-2026/",
+    "data": "",
+    "titolo": "Media advisory - Foreign Affairs Council (Development) 1 December 2026",
+    "tipo": "feed",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/media-advisory-foreign-affairs-council-development-of-1-december-2026/"
+   },
+   {
+    "fonte": "Consiglio UE, comunicati",
+    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/press-briefing-justice-and-home-affairs-council-of-3-and-4-december-2026/",
+    "data": "",
+    "titolo": "Press briefing - Justice and Home Affairs Council of 3 and 4 December 2026",
+    "tipo": "feed",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/press-briefing-justice-and-home-affairs-council-of-3-and-4-december-2026/"
+   },
+   {
+    "fonte": "Consiglio UE, comunicati",
+    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise/",
+    "data": "",
+    "titolo": "EU Integrated Resolve 2026: EU successfully concludes wide crisis response exercise",
+    "tipo": "feed",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/30/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise/"
+   },
    {
     "fonte": "Consiglio UE, comunicati",
     "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/",
@@ -1315,413 +1198,621 @@
     "titolo": "EU sanctions against terrorism: Council lists the founder of 'The Base'",
     "tipo": "feed",
     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/eu-sanctions-against-terrorism-council-lists-the-founder-of-the-base/"
-   },
-   {
-    "fonte": "Consiglio UE, comunicati",
-    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/tajikistan-statement-by-the-high-representative-on-behalf-of-the-european-union-on-tajikistan-s-withdrawal-from-the-rome-statute-of-the-international-criminal-court/",
-    "data": "",
-    "titolo": "Tajikistan: Statement by the High Representative on behalf of the European Union on Tajikistan’s withdrawal from the Rome Statute of the International Criminal Court",
-    "tipo": "feed",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/tajikistan-statement-by-the-high-representative-on-behalf-of-the-european-union-on-tajikistan-s-withdrawal-from-the-rome-statute-of-the-international-criminal-court/"
-   },
-   {
-    "fonte": "Consiglio UE, comunicati",
-    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/council-approves-conclusions-on-the-new-strategic-vision-for-the-eu-s-outermost-regions/",
-    "data": "",
-    "titolo": "Council approves conclusions on the new strategic vision for the EU’s outermost regions",
-    "tipo": "feed",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/council-approves-conclusions-on-the-new-strategic-vision-for-the-eu-s-outermost-regions/"
-   },
-   {
-    "fonte": "Consiglio UE, comunicati",
-    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/eu-budget-for-2027-council-gives-final-green-light/",
-    "data": "",
-    "titolo": "EU budget for 2027: Council gives final green light",
-    "tipo": "feed",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/23/eu-budget-for-2027-council-gives-final-green-light/"
    }
   ],
   "Gazzetta Ufficiale, serie UE": [
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=5&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "REGOLAMENTO 24 settembre 2026, n. 2101",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=5&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "REGOLAMENTO 28 settembre 2026, n. 2191",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=5&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=5&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=39&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "REGOLAMENTO 8 settembre 2026, n. 2116",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=10&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "REGOLAMENTO 28 settembre 2026, n. 2155",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=39&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=10&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=207&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "REGOLAMENTO 24 settembre 2026, n. 2118",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=13&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "REGOLAMENTO 28 settembre 2026, n. 2158",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=207&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=13&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=210&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "REGOLAMENTO 24 settembre 2026, n. 2120",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=22&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "REGOLAMENTO 22 settembre 2026, n. 2167",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=210&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=22&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=216&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "REGOLAMENTO 24 settembre 2026, n. 2129",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=23&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2173",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=216&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=23&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=221&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 23 settembre 2026, n. 2112",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=25&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2174",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=221&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=25&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=227&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 23 settembre 2026, n. 2117",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=27&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2175",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=227&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=27&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=233&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 23 settembre 2026, n. 2119",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=29&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2176",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=233&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=29&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=235&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 23 settembre 2026, n. 2121",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=41&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2177",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=235&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=41&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=241&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2124",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=43&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2178",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=241&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=43&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=243&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2131",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=45&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2179",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=243&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=45&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=245&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "REGOLAMENTO 28 settembre 2026, n. 2184",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=46&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2180",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=245&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=46&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=274&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "REGOLAMENTO 28 settembre 2026, n. 2193",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=48&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2190",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=274&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=48&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=281&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2185",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=50&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2195",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=281&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=50&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=310&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2192",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=59&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2196",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=310&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=59&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=317&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2122",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=64&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2197",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=317&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=64&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=319&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2125",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=65&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2198",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=319&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=65&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=321&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2127",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=67&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 28 settembre 2026, n. 2172",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=321&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=67&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=323&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2132",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=72&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 25 settembre 2026, n. 2139",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=323&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=72&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=325&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2134",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=74&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 24 settembre 2026, n. 2140",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=325&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=74&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=327&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 25 settembre 2026, n. 2146",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=76&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 25 settembre 2026, n. 2141",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=327&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=76&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=329&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 25 settembre 2026, n. 2151",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=78&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 25 settembre 2026, n. 2142",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=329&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=78&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=331&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 15 settembre 2026, n. 2171",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=81&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 25 settembre 2026, n. 2150",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=331&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=81&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=333&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "DECISIONE 24 settembre 2026, n. 2187",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=83&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 28 settembre 2026, n. 2153",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=333&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=83&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=338&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "RETTIFICA 23 ottobre 2023, n. 2214",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=85&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 17 agosto 2026, n. 80",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=338&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=85&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=339&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "RETTIFICA 23 ottobre 2023, n. 2215",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=87&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "REGOLAMENTO 29 settembre 2026, n. 2162",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=339&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=87&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=341&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "RETTIFICA 6 gennaio 2023, n. 65",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=90&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2181",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=341&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=90&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=342&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "RETTIFICA 19 novembre 2021, n. 2029",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=92&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2182",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=342&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=92&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=344&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "RETTIFICA 23 febbraio 2026, n. 397",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=94&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2183",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=344&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=94&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie UE",
-    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=345&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
-    "data": "Wed, 25 Nov 2026",
-    "titolo": "RETTIFICA 30 luglio 2025, n. 1549",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=96&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 29 settembre 2026, n. 2206",
     "tipo": "feed",
-    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=345&dataPubblicazioneGazzetta=20261126&numeroGazzetta=93&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=96&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=98&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE PESC 29 settembre 2026, n. 2213",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=98&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=100&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 22 settembre 2026, n. 2194",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=100&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=103&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 24 settembre 2026, n. 2186",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=103&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=108&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "DECISIONE 24 settembre 2026, n. 2189",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=108&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=115&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "RETTIFICA 23 luglio 2018, n. 1023",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=115&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=117&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "RETTIFICA 2 aprile 2020, n. 484",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=117&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=119&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "RETTIFICA 30 luglio 2025, n. 1528",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=119&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=120&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "RETTIFICA 9 aprile 2024, n. 1047",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=120&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=122&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "RETTIFICA 29 luglio 2024, n. 2044",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=122&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=123&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "RETTIFICA 27 gennaio 2021, n. 82",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=123&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie UE",
+    "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=125&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
+    "data": "Sun, 29 Nov 2026",
+    "titolo": "RETTIFICA 29 luglio 2024, n. 2090",
+    "tipo": "feed",
+    "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=125&dataPubblicazioneGazzetta=20261130&numeroGazzetta=94&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    }
   ],
   "Gazzetta Ufficiale, serie generale": [
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06184/SG",
-    "data": "2026-11-28",
-    "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 3 novembre 2026",
-    "descrizione": "Criteri di priorita' per l'assegnazione del contributo compensativo a valere sul Fondo di solidarieta' nazionale della pesca e dell'acquacoltura. (26A06184)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06184/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG",
+    "data": "2026-11-30",
+    "titolo": "DECRETO-LEGGE 30 novembre 2026, n.220",
+    "descrizione": "Disposizioni urgenti per garantire la continuita' di interventi e attivita' amministrative nel settore delle infrastrutture e dei trasporti nonche' in materia di societa' pubbliche. (26G00244)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26G00244/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06198/SG",
-    "data": "2026-11-28",
-    "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 19 novembre 2026",
-    "descrizione": "Dichiarazione dell'esistenza del carattere di eccezionalita' degli eventi calamitosi verificatisi nei territori della Regione Lombardia nei mesi di luglio e agosto 2026. (26A06198)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06198/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06244/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 novembre 2026",
+    "descrizione": "Emissione decreto operativita' REPO novembre 2026, contenente l'emissione dei buoni del Tesoro poliennali. (26A06244)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06244/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06179/SG",
-    "data": "2026-11-28",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 2 novembre 2026",
-    "descrizione": "Assegnazione del fondo a favore delle amministrazioni centrali dello Stato, per assicurare il finanziamento degli investimenti e lo sviluppo infrastrutturale del Paese, agli interventi del Ministero delle imprese e del made in Italy. (26A06179)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06179/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06245/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 novembre 2026",
+    "descrizione": "Accertamento dell'ammontare del capitale nominale rimasto in essere a seguito dell'espletamento dell'operazione di riacquisto mediante asta competitiva di titoli di Stato del 5 novembre 2026. (26A06245)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06245/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06191/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06199/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELLA SALUTE - DECRETO 26 ottobre 2026",
+    "descrizione": "Programma di autosufficienza nazionale del sangue e dei suoi prodotti per l'anno 2026. (26A06199)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06199/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06200/SG",
+    "data": "2026-11-30",
     "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-    "descrizione": "Liquidazione coatta amministrativa della «Per Mano societa' cooperativa sociale», in Cuneo e nomina del commissario liquidatore. (26A06191)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06191/SG"
+    "descrizione": "Liquidazione coatta amministrativa della «Sviluppo Italia societa' cooperativa in liquidazione», in Roma e nomina del commissario liquidatore. (26A06200)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06200/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06192/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06201/SG",
+    "data": "2026-11-30",
     "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-    "descrizione": "Liquidazione coatta amministrativa della «Primo Vere - Societa' cooperativa», in Pescara e nomina del commissario liquidatore. (26A06192)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06192/SG"
+    "descrizione": "Liquidazione coatta amministrativa della «Si puo' fare societa' cooperativa sociale in liquidazione», in Forli' e nomina del commissario liquidatore. (26A06201)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06201/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06193/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06202/SG",
+    "data": "2026-11-30",
     "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
-    "descrizione": "Liquidazione coatta amministrativa della «Societa' cooperativa consortile agricola - La Nuova Aurora», in Potenza e nomina del commissario liquidatore. (26A06193)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06193/SG"
+    "descrizione": "Liquidazione coatta amministrativa della «Cooperativa trasporti logistica e servizi in sigla Coop.Tra.L.S. in liquidazione», in Napoli e nomina del commissario liquidatore. (26A06202)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06202/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06164/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06203/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 17 novembre 2026",
+    "descrizione": "Sostituzione del commissario liquidatore della «Easy Tank societa' cooperativa a r.l.», in Brescia in liquidazione coatta amministrativa. (26A06203)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06203/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06246/SG",
+    "data": "2026-11-30",
+    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026",
+    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di pegfilgrastim, «Cavoley». (Determina n. 1649/2026). (26A06246)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06246/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06247/SG",
+    "data": "2026-11-30",
+    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026",
+    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di insulina lispro, «Bysumlog». (Determina n. 1650/2026). (26A06247)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06247/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06185/SG",
+    "data": "2026-11-30",
+    "titolo": "UNIVERSITA' TELEMATICA E-CAMPUS - DECRETO RETTORALE 18 novembre 2026",
+    "descrizione": "Emanazione del nuovo statuto. (26A06185)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06185/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06151/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di paliperidone, «Paliperidone Viatris». (26A06164)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06164/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di tadalafil, «Delmes» (26A06151)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06151/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06165/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06152/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di esomeprazolo, «Esomeprazolo Aurobindo Italia». (26A06165)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06165/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ranolazina, «Ranolazina Aurobindo». (26A06152)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06152/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06166/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06153/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di teduglutide, «Teduglutide Cipla». (26A06166)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06166/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di famotidina, «Famotidina Waymade». (26A06153)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06153/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06174/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06154/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di fidaxomicina, «Fidaxomicina Sun». (26A06174)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06174/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di propamidina isetionato, «Prokir» (26A06154)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06154/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06175/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06155/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Risperidone Grindeks». (26A06175)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06175/SG"
+    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano. (26A06155)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06155/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06176/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06186/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Amlodipina Pensa». (26A06176)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06176/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di estradiolo e nomegestrol, «Zoanne». (26A06186)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06186/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06194/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06187/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano (26A06194)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06194/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di amfotericina B liposomi, «Amfotericina B Liposomiale Hikma». (26A06187)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06187/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06195/SG",
-    "data": "2026-11-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06188/SG",
+    "data": "2026-11-30",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano (26A06195)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06195/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ibuprofene e caffeina, «Ibuprofene/Caffeina Hermes». (26A06188)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06188/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06197/SG",
-    "data": "2026-11-28",
-    "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO, TURISMO E AGRICOLTURA DI BOLZANO - COMUNICATO",
-    "descrizione": "Provvedimento concernente i marchi di identificazione dei metalli preziosi (26A06197)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06197/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06189/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO",
+    "descrizione": "Arresto temporaneo obbligatorio anno 2025 - Approvazione della prima graduatoria parziale dei soggetti ammessi all'aiuto pubblico. (26A06189)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06189/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06196/SG",
-    "data": "2026-11-28",
-    "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI TORINO - COMUNICATO",
-    "descrizione": "Provvedimento concernente i marchi di identificazione dei metalli preziosi (26A06196)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06196/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06215/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO",
+    "descrizione": "Pubblicazione della comunicazione relativa all'approvazione della modifica ordinaria del disciplinare di produzione della DOP dei vini «Trebbiano d'Abruzzo». (26A06215)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06215/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06329/SG",
-    "data": "2026-11-28",
-    "titolo": "CORTE SUPREMA DI CASSAZIONE - COMUNICATO",
-    "descrizione": "Annuncio di una proposta di legge di iniziativa popolare (26A06329)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/28/26A06329/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06209/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 9 novembre 2026 (26A06209)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06209/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06210/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 10 novembre 2026 (26A06210)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06210/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06211/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 11 novembre 2026 (26A06211)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06211/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06212/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 12 novembre 2026 (26A06212)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06212/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06213/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 13 novembre 2026 (26A06213)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06213/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06206/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
+    "descrizione": "Modalita' e criteri di costituzione, alimentazione e gestione dell'Archivio nazionale dei lavoratori esposti alle radiazioni ionizzanti, nonche' modalita' di accesso al predetto Archivio da parte dell'ISIN, delle altre autorita' di vigilanza e delle amministrazioni dello Stato interessate per le specifiche finalita' istituzionali. (26A06206)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06206/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06207/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
+    "descrizione": "Approvazione delle modifiche al regolamento per l'attuazione delle attivita' di previdenza adottate dal consiglio di indirizzo generale dell'Ente nazionale di previdenza ed assistenza per gli psicologi, con delibera n. 02/2026 in data 23 aprile 2026. (26A06207)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06207/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06208/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
+    "descrizione": "Approvazione delle modifiche al regolamento di previdenza adottate dal consiglio nazionale dell'Ente nazionale di previdenza e di assistenza farmacisti, con delibera n. 3 del 22 aprile 2026. (26A06208)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06208/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06205/SG",
+    "data": "2026-11-30",
+    "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - COMUNICATO",
+    "descrizione": "Decreto direttoriale n. 83 del 20 ottobre 2026. Fondo per la prosecuzione delle opere pubbliche. (26A06205)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06205/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06204/SG",
+    "data": "2026-11-30",
+    "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMMISSARIO STRAORDINARIO DI GOVERNO PER LA REALIZZAZIONE DELLA LINEA 2 DELLA METROPOLITANA DELLA CITTA' DI TORINO - COMUNICATO",
+    "descrizione": "Contratto d'appalto n. 1/2026 - Affidamento della progettazione e realizzazione delle opere di sistema e fornitura di materiale rotabile per la Linea 2 della metropolitana di Torino, tratta «Rebaudengo-Politecnico». CUP C71F20000020005 - CIG B649E0D8EC. Approvazione delle regole di funzionamento del Collegio consultivo tecnico e dei corrispettivi dei componenti - Ricognizione delle nomine dei comp",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/11/30/26A06204/SG"
    }
   ],
   "Governo": [
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/procedura-di-selezione-lo-sviluppo-economico-all-interno-delle-categorie-il-personale-2",
+    "data": "2026-11-30",
+    "titolo": "Procedura di selezione per lo sviluppo economico all’interno delle categorie per il personale della Presidenza del Consiglio dei Ministri",
+    "descrizione": "È indetta una procedura di selezione per gli sviluppi economici all’interno delle categorie funzionali A e B, riservata al personale dei ruoli della Presidenza del Consiglio dei Ministri, con decorrenza 1° gennaio 2026.",
+    "url": "https://www.governo.it/it/articolo/procedura-di-selezione-lo-sviluppo-economico-all-interno-delle-categorie-il-personale-2"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/dichiarazione-congiunta-italia-germania/33215",
+    "data": "2026-11-30",
+    "titolo": "Dichiarazione congiunta Italia-Germania",
+    "descrizione": "Dichiarazione congiunta Italia-Germania, adottata oggi in occasione dell’incontro bilaterale tra il Presidente del Consiglio Giorgia Meloni e il Cancelliere federale tedesco Friedrich Merz, sullo stato di attuazione del Piano d’Azione, rinnovato in occasione del XXXIII Vertice intergovernativo, svoltosi a Roma il 23 gennaio scorso.",
+    "url": "https://www.governo.it/it/articolo/dichiarazione-congiunta-italia-germania/33215"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/pnrr-libera-all-ultima-rata-da-284-miliardi-l-italia-centra-tutti-gli-obiettivi-e-incassa",
+    "data": "2026-11-30",
+    "titolo": "PNRR, via libera all’ultima rata da 28,4 miliardi",
+    "descrizione": "PNRR, via libera all’ultima rata da 28,4 miliardi: l’Italia centra tutti gli obiettivi e incassa 194,4 miliardi. Meloni: \"Sfida vinta, orgogliosi dell’Italia\"",
+    "url": "https://www.governo.it/it/articolo/pnrr-libera-all-ultima-rata-da-284-miliardi-l-italia-centra-tutti-gli-obiettivi-e-incassa"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/incontro-con-il-cancelliere-della-repubblica-federale-di-germania/33211",
+    "data": "2026-11-30",
+    "titolo": "Incontro con il Cancelliere della Repubblica Federale di Germania",
+    "descrizione": "Il Presidente del Consiglio, Giorgia Meloni, ha ricevuto oggi a Palazzo Chigi, il Cancelliere della Repubblica Federale di Germania, Friedrich Merz. Al termine dell'incontro i due Leader hanno rilasciato le dichiarazioni congiunte alla stampa.",
+    "url": "https://www.governo.it/it/articolo/incontro-con-il-cancelliere-della-repubblica-federale-di-germania/33211"
+   },
    {
     "fonte": "Governo",
     "id": "gov:https://www.governo.it/it/articolo/telefonata-del-presidente-meloni-con-il-presidente-zelensky/33209",
@@ -1769,56 +1860,136 @@
     "titolo": "Riunione straordinaria del Consiglio europeo",
     "descrizione": "Il Presidente del Consiglio, Giorgia Meloni, ha partecipato a Bruxelles alla riunione straordinaria del Consiglio europeo. Questa mattina, insieme al Presidente della Romania, Nicușor Dan, ha co-presieduto un incontro dei Leader del gruppo degli \"Amici della Coesione\". Successivamente, il Presidente Meloni ha tenuto un punto stampa.",
     "url": "https://www.governo.it/it/articolo/riunione-straordinaria-del-consiglio-europeo/33191"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-200/33190",
-    "data": "2026-11-25",
-    "titolo": "Comunicato stampa del Consiglio dei Ministri n. 200",
-    "descrizione": "Il Consiglio dei Ministri si è riunito mercoledì 25 novembre 2026, alle ore 15.47 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
-    "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-200/33190"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/consiglio-dei-ministri-n-200/33184",
-    "data": "2026-11-25",
-    "titolo": "Consiglio dei Ministri n. 200",
-    "descrizione": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
-    "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-200/33184"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-200/33182",
-    "data": "2026-11-25",
-    "titolo": "Convocazione del Consiglio dei Ministri n. 200",
-    "descrizione": "Il Consiglio dei Ministri è convocato oggi, mercoledì 25 novembre 2026, alle ore 15.30 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
-    "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-200/33182"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/giornata-internazionale-leliminazione-della-violenza-contro-le-donne-dichiarazione-del-0",
-    "data": "2026-11-25",
-    "titolo": "Giornata internazionale per l&#039;eliminazione della violenza contro le donne, dichiarazione del Presidente Meloni",
-    "descrizione": "Il 25 novembre ci richiama a una responsabilità precisa: contrastare la violenza contro le donne e fare in modo che nessuna vittima resti sola. Dietro ogni caso di cronaca ci sono storie di sopraffazione, minacce e paura, ed è per questo che la sensibilizzazione, pur fondamentale, da sola non basta: deve accompagnarsi a scelte concrete. [...]",
-    "url": "https://www.governo.it/it/articolo/giornata-internazionale-leliminazione-della-violenza-contro-le-donne-dichiarazione-del-0"
    }
   ],
   "Commissione, notizie": [
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://translation.ec.europa.eu/news-and-events/news/new-episode-dgt-podcast-languages-and-technology-2026-11-27_en",
-    "data": "2026-11-27",
-    "titolo": "New episode – DGT podcast: Languages and Technology",
-    "descrizione": "Listen to episode 15 of the DGT podcast: Languages and Technology!",
-    "url": "https://translation.ec.europa.eu/news-and-events/news/new-episode-dgt-podcast-languages-and-technology-2026-11-27_en"
+    "id": "ecn:https://home-affairs.ec.europa.eu/news/eu-funded-projects-modernise-cargo-screening-innovative-technologies-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "EU funded projects modernise cargo screening with innovative technologies",
+    "descrizione": "MULTISCAN 3D and METEOR show how EU-funded European innovation can help law enforcement and customs authorities respond to new security challenges. They provide practical tools that help detect illicit goods, improve cargo inspections and keep Europe's borders safer.&nbsp;",
+    "url": "https://home-affairs.ec.europa.eu/news/eu-funded-projects-modernise-cargo-screening-innovative-technologies-2026-11-30_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en",
+    "id": "ecn:https://oceans-and-fisheries.ec.europa.eu/news/european-ocean-board-takes-stock-progress-european-ocean-pact-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "European Ocean Board takes stock of progress on the European Ocean Pact",
+    "descrizione": "On 27 November, the&nbsp;European Ocean Board, the high-level expert group&nbsp;advising the Commission on the European Ocean Pact, met in Brussels for its second meeting to discuss priorities for the next phase of the Pact’s implementation.",
+    "url": "https://oceans-and-fisheries.ec.europa.eu/news/european-ocean-board-takes-stock-progress-european-ocean-pact-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://blue-economy-observatory.ec.europa.eu/news/eu-fish-market-report-2026-market-under-pressure-adapting-change-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "EU Fish Market Report 2026 – a market under pressure, adapting to change",
+    "descrizione": "EU Fish Market Report 2026 – a market under pressure, adapting to change.",
+    "url": "https://blue-economy-observatory.ec.europa.eu/news/eu-fish-market-report-2026-market-under-pressure-adapting-change-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://blue-economy-observatory.ec.europa.eu/news/eu-secures-landmark-iccat-agreement-end-shark-finning-atlantic-and-mediterranean-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "EU secures landmark ICCAT agreement to end shark finning in the Atlantic and Mediterranean",
+    "descrizione": "EU secures landmark ICCAT agreement to end shark finning in the Atlantic and Mediterranean.",
+    "url": "https://blue-economy-observatory.ec.europa.eu/news/eu-secures-landmark-iccat-agreement-end-shark-finning-atlantic-and-mediterranean-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://blue-economy-observatory.ec.europa.eu/news/eu-and-mauritania-reached-political-agreement-new-fisheries-protocol-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "EU and Mauritania reached political agreement on a new fisheries Protocol",
+    "descrizione": "The European Union and Mauritania have reached a political agreement on a new Protocol to their Sustainable Fisheries Partnership Agreement (SFPA).",
+    "url": "https://blue-economy-observatory.ec.europa.eu/news/eu-and-mauritania-reached-political-agreement-new-fisheries-protocol-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/urban-transitions-mission-opens-its-third-city2city-call-cities-worldwide-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "The Urban Transitions Mission opens its third City2City call for cities worldwide",
+    "descrizione": "The new call was announced at the UTM annual Global Innovation Summit on 3 November 2026.",
+    "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/urban-transitions-mission-opens-its-third-city2city-call-cities-worldwide-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://environment.ec.europa.eu/news/eu-recycling-rate-climbs-61-landfilling-drops-17-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "EU recycling rate climbs to 61% as landfilling drops to 17%",
+    "descrizione": "New Eurostat figures show the EU recycled 61% of its domestically generated waste in 2024 — up from 53% in 2010 — while cutting landfilled waste by 60 million tonnes over the same period.",
+    "url": "https://environment.ec.europa.eu/news/eu-recycling-rate-climbs-61-landfilling-drops-17-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://environment.ec.europa.eu/news/commission-seeks-views-urban-wastewater-epr-exemptions-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "Commission seeks evidence on exemption criteria from extended producer responsibility under urban wastewater rules",
+    "descrizione": "The evidence gathered on extended producer responsibility (EPR) exceptions will shape an implementing decision that sets out who qualifies.",
+    "url": "https://environment.ec.europa.eu/news/commission-seeks-views-urban-wastewater-epr-exemptions-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://defence-industry-space.ec.europa.eu/next-deftech-forges-cycle-now-open-applications-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "The next DefTech Forges Cycle is now open for applications",
+    "descrizione": "BraveTechEU DefTeh Forges is launching the next cycle, bringing together the most promising defence and dual-use innovators from the European Union, Norway and Ukraine with military end-users, mentors and industry experts.",
+    "url": "https://defence-industry-space.ec.europa.eu/next-deftech-forges-cycle-now-open-applications-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://competition-policy.ec.europa.eu/about/news/commission-approves-eur55-billion-finnish-state-aid-scheme-support-clean-industrial-investments-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
+    "descrizione": "The European Commission has approved a €5.5 billion Finnish tax credit scheme to support clean industrial investments in line with the objectives of the Clean Industrial Deal. This measure will contribute to the transition towards a net-zero economy.",
+    "url": "https://competition-policy.ec.europa.eu/about/news/commission-approves-eur55-billion-finnish-state-aid-scheme-support-clean-industrial-investments-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://competition-policy.ec.europa.eu/about/news/commission-approves-eur500-million-dutch-state-aid-mobilise-private-investment-innovative-scale-ups-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "Commission approves €500 million Dutch State aid to mobilise private investment in innovative scale-ups",
+    "descrizione": "The European Commission approved, under EU State aid rules, a Dutch scheme of up to €500 million to support innovative scale-ups.",
+    "url": "https://competition-policy.ec.europa.eu/about/news/commission-approves-eur500-million-dutch-state-aid-mobilise-private-investment-innovative-scale-ups-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://environment.ec.europa.eu/news/scrapped-vehicle-recycling-reaches-89-across-eu-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "Scrapped vehicle recycling reaches 89% across EU",
+    "descrizione": "According to Eurostat, around 4.7 million passenger cars and light vans weighing 5.5 million tonnes were scrapped in 2024, with 89.0% of materials reused or recycled and 94.0% reused or recovered.",
+    "url": "https://environment.ec.europa.eu/news/scrapped-vehicle-recycling-reaches-89-across-eu-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://home-affairs.ec.europa.eu/news/evaluation-confirms-success-eu-rules-addressing-terrorist-content-online-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "Evaluation confirms success of EU rules addressing terrorist content online",
+    "descrizione": "On 30 November, the Commission approved the evaluation of the Regulation addressing the dissemination of terrorist content online, which confirms that the EU rules are delivering concrete results, stopping terrorists from using the internet to radicalise, recruit and facilitate terrorist attacks.",
+    "url": "https://home-affairs.ec.europa.eu/news/evaluation-confirms-success-eu-rules-addressing-terrorist-content-online-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://energy.ec.europa.eu/news/commission-approves-eur55-billion-finnish-state-aid-scheme-support-clean-industrial-investments-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
+    "descrizione": "The European Commission has approved a €5.5 billion Finnish tax credit scheme to support clean industrial investments in line with the objectives of the Clean Industrial Deal.",
+    "url": "https://energy.ec.europa.eu/news/commission-approves-eur55-billion-finnish-state-aid-scheme-support-clean-industrial-investments-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://defence-industry-space.ec.europa.eu/commission-launches-call-general-members-eu-ukraine-drone-alliance-2026-11-30_en",
+    "data": "2026-11-30",
+    "titolo": "Commission launches call for General Members of the EU-Ukraine Drone Alliance",
+    "descrizione": "Today, the European Commission launched a call for expressions of interest for general members of the EU-Ukraine Drone Alliance.",
+    "url": "https://defence-industry-space.ec.europa.eu/commission-launches-call-general-members-eu-ukraine-drone-alliance-2026-11-30_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://competition-policy.ec.europa.eu/about/news/commission-unconditionally-approves-deutsche-borses-acquisition-allfunds-2026-11-27_en",
     "data": "2026-11-27",
-    "titolo": "BATTLEVERSE's first open cascade call attracts over 400 proposals from across Europe",
-    "descrizione": "The first open cascade call under the European Defence Fund (EDF) BATTLEVERSE project closed on 16 November 2026 with 427 proposals from 28 countries.",
-    "url": "https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en"
+    "titolo": "Commission unconditionally approves Deutsche Börse's acquisition of Allfunds",
+    "descrizione": "The European Commission has unconditionally approved, under the EU Merger Regulation, the proposed acquisition by Deutsche Börse of Allfunds. The Commission concluded that the transaction would raise no competition concerns in the European Economic Area (‘EEA').",
+    "url": "https://competition-policy.ec.europa.eu/about/news/commission-unconditionally-approves-deutsche-borses-acquisition-allfunds-2026-11-27_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -1830,35 +2001,59 @@
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://regions-and-cities.ec.europa.eu/cities-portal/news-cities/high-level-event-eu-agenda-cities-one-year-2026-11-26_en",
-    "data": "2026-11-26",
-    "titolo": "High Level Event - EU Agenda for Cities: one year on",
-    "descrizione": "On 2 December 2026, the European Commission Executive Vice-President Raffaele Fitto will host in Brussels a high-level event “EU Agenda for Cities: one year on”.",
-    "url": "https://regions-and-cities.ec.europa.eu/cities-portal/news-cities/high-level-event-eu-agenda-cities-one-year-2026-11-26_en"
+    "id": "ecn:https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en",
+    "data": "2026-11-27",
+    "titolo": "BATTLEVERSE's first open cascade call attracts over 400 proposals from across Europe",
+    "descrizione": "The first open cascade call under the European Defence Fund (EDF) BATTLEVERSE project closed on 16 November 2026 with 427 proposals from 28 countries.",
+    "url": "https://defence-industry-space.ec.europa.eu/battleverses-first-open-cascade-call-attracts-over-400-proposals-across-europe-2026-11-27_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en",
-    "data": "2026-11-26",
-    "titolo": "Commission adopts amended criteria to simplify the EU taxonomy",
-    "descrizione": "The consultation invites feedback on&nbsp;the&nbsp;Committee of European Auditing Oversight Bodies’&nbsp;(CEAOB) technical advice, as well as on their proposed adjustments to&nbsp;the&nbsp;international&nbsp;standard.",
-    "url": "https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en"
+    "id": "ecn:https://translation.ec.europa.eu/news-and-events/news/new-episode-dgt-podcast-languages-and-technology-2026-11-27_en",
+    "data": "2026-11-27",
+    "titolo": "New episode – DGT podcast: Languages and Technology",
+    "descrizione": "Listen to episode 15 of the DGT podcast: Languages and Technology!",
+    "url": "https://translation.ec.europa.eu/news-and-events/news/new-episode-dgt-podcast-languages-and-technology-2026-11-27_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://transport.ec.europa.eu/news-events/news/eu-and-azerbaijan-advance-cooperation-third-high-level-transport-dialogue-2026-11-26_en",
-    "data": "2026-11-26",
-    "titolo": "EU and Azerbaijan advance cooperation at third High-Level Transport Dialogue",
-    "descrizione": "On 26 November, the European Commission and the Ministry of Digital Development and Transport of Azerbaijan met in Baku for the third High-Level Transport Dialogue, co-chaired by Minister Rashad Nabiyev and Director-General Magda Kopczyńska.",
-    "url": "https://transport.ec.europa.eu/news-events/news/eu-and-azerbaijan-advance-cooperation-third-high-level-transport-dialogue-2026-11-26_en"
+    "id": "ecn:https://agriculture.ec.europa.eu/media/news/commission-completes-its-review-inward-processing-suspension-raw-cane-sugar-2026-11-27_en",
+    "data": "2026-11-27",
+    "titolo": "Commission completes its review of inward processing suspension for raw cane sugar",
+    "descrizione": "The Commission will maintain the inward processing suspension for raw cane sugar, as market disturbance persists.",
+    "url": "https://agriculture.ec.europa.eu/media/news/commission-completes-its-review-inward-processing-suspension-raw-cane-sugar-2026-11-27_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://oceans-and-fisheries.ec.europa.eu/news/eu-fish-market-report-2026-market-under-pressure-adapting-change-2026-11-26_en",
+    "id": "ecn:https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise-2026-11-27_en",
+    "data": "2026-11-27",
+    "titolo": "EU Integrated Resolve 2026: EU successfully concludes wide crisis response exercise",
+    "descrizione": "The EU has successfully concluded the EU Integrated Resolve 2026, a regular joint exercise co-led by the Council of the EU, the European Commission, as well as the European External Action Service.",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-integrated-resolve-2026-eu-successfully-concludes-wide-crisis-response-exercise-2026-11-27_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en",
     "data": "2026-11-26",
-    "titolo": "EU Fish Market Report 2026 – a market under pressure, adapting to change",
-    "descrizione": "The European Commission has released the 2026 edition of&nbsp;the EU Fish Market report, presenting the latest trends in the European fisheries and aquaculture market.",
-    "url": "https://oceans-and-fisheries.ec.europa.eu/news/eu-fish-market-report-2026-market-under-pressure-adapting-change-2026-11-26_en"
+    "titolo": "Mark your calendars: European Sustainable Energy Week 23-25 June 2027",
+    "descrizione": "As Europe continues to strengthen its energy security, competitiveness and resilience, the European Sustainable Energy Week (EUSEW) will bring the clean energy community together to discuss key policy trends and perspectives.",
+    "url": "https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://transport.ec.europa.eu/news-events/news/sustainable-mobility-innovation-who-are-we-leaving-behind-2026-11-26_en",
+    "data": "2026-11-26",
+    "titolo": "Sustainable mobility innovation: who are we leaving behind?",
+    "descrizione": "By François Hoehlinger, member of the Ambassadors for #DiversityInTransport Network and co-founder of Intermobility",
+    "url": "https://transport.ec.europa.eu/news-events/news/sustainable-mobility-innovation-who-are-we-leaving-behind-2026-11-26_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://single-market-economy.ec.europa.eu/news/european-capitals-small-retail-2027-shortlist-announced-2026-11-26_en",
+    "data": "2026-11-26",
+    "titolo": "European Capitals of Small Retail 2027: shortlist announced",
+    "descrizione": "A total of 9 cities from 8 countries have been shortlisted for the European Capitals of Small Retail (ECoSR) 2027 awards.",
+    "url": "https://single-market-economy.ec.europa.eu/news/european-capitals-small-retail-2027-shortlist-announced-2026-11-26_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -1870,6 +2065,14 @@
    },
    {
     "fonte": "Commissione, notizie",
+    "id": "ecn:https://oceans-and-fisheries.ec.europa.eu/news/eu-fish-market-report-2026-market-under-pressure-adapting-change-2026-11-26_en",
+    "data": "2026-11-26",
+    "titolo": "EU Fish Market Report 2026 – a market under pressure, adapting to change",
+    "descrizione": "The European Commission has released the 2026 edition of&nbsp;the EU Fish Market report, presenting the latest trends in the European fisheries and aquaculture market.",
+    "url": "https://oceans-and-fisheries.ec.europa.eu/news/eu-fish-market-report-2026-market-under-pressure-adapting-change-2026-11-26_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
     "id": "ecn:https://blue-economy-observatory.ec.europa.eu/news/commission-presents-new-eu-sustainable-tourism-strategy-2026-11-26_en",
     "data": "2026-11-26",
     "titolo": "Commission presents new EU Sustainable Tourism Strategy",
@@ -1878,11 +2081,11 @@
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://enlargement.ec.europa.eu/news/eu-announces-eur30-million-additional-funding-support-innovative-start-ups-western-balkans-2026-11-26_en",
+    "id": "ecn:https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en",
     "data": "2026-11-26",
-    "titolo": "EU announces €30 million in additional funding to support innovative start-ups in the Western Balkans",
-    "descrizione": "Today, at the EU–Western Balkans Investment Conference in Tirana, the European Commission announced €30 million in additional funding for innovative start-ups and SMEs in the Western Balkans.",
-    "url": "https://enlargement.ec.europa.eu/news/eu-announces-eur30-million-additional-funding-support-innovative-start-ups-western-balkans-2026-11-26_en"
+    "titolo": "Commission adopts amended criteria to simplify the EU taxonomy",
+    "descrizione": "The consultation invites feedback on&nbsp;the&nbsp;Committee of European Auditing Oversight Bodies’&nbsp;(CEAOB) technical advice, as well as on their proposed adjustments to&nbsp;the&nbsp;international&nbsp;standard.",
+    "url": "https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -1899,152 +2102,8 @@
     "titolo": "EU launches Supply Chain Early Warning Network with Trans-Pacific bloc",
     "descrizione": "The EU and the members of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) today launched the EU-CPTPP Supply Chain Early Warning Network.",
     "url": "https://policy.trade.ec.europa.eu/news/eu-launches-supply-chain-early-warning-network-trans-pacific-bloc-2026-11-26_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://single-market-economy.ec.europa.eu/news/european-capitals-small-retail-2027-shortlist-announced-2026-11-26_en",
-    "data": "2026-11-26",
-    "titolo": "European Capitals of Small Retail 2027: shortlist announced",
-    "descrizione": "A total of 9 cities from 8 countries have been shortlisted for the European Capitals of Small Retail (ECoSR) 2027 awards.",
-    "url": "https://single-market-economy.ec.europa.eu/news/european-capitals-small-retail-2027-shortlist-announced-2026-11-26_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://transport.ec.europa.eu/news-events/news/sustainable-mobility-innovation-who-are-we-leaving-behind-2026-11-26_en",
-    "data": "2026-11-26",
-    "titolo": "Sustainable mobility innovation: who are we leaving behind?",
-    "descrizione": "By François Hoehlinger, member of the Ambassadors for #DiversityInTransport Network and co-founder of Intermobility",
-    "url": "https://transport.ec.europa.eu/news-events/news/sustainable-mobility-innovation-who-are-we-leaving-behind-2026-11-26_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en",
-    "data": "2026-11-26",
-    "titolo": "Mark your calendars: European Sustainable Energy Week 23-25 June 2027",
-    "descrizione": "As Europe continues to strengthen its energy security, competitiveness and resilience, the European Sustainable Energy Week (EUSEW) will bring the clean energy community together to discuss key policy trends and perspectives.",
-    "url": "https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://agriculture.ec.europa.eu/media/news/rural-development-programmes-2014-2022-delivered-tangible-results-across-rural-europe-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Rural Development Programmes 2014–2022 delivered tangible results across rural Europe",
-    "descrizione": "The 2014–2022 Rural Development Programmes played a key role in supporting farmers, foresters, rural businesses and local communities across the 27 EU Member States.",
-    "url": "https://agriculture.ec.europa.eu/media/news/rural-development-programmes-2014-2022-delivered-tangible-results-across-rural-europe-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://north-africa-middle-east-gulf.ec.europa.eu/news/high-representativevice-president-kallas-and-commissioner-suica-barcelona-11th-union-mediterranean-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "High Representative/Vice-President Kallas and Commissioner Šuica in Barcelona for the 11th Union for the Mediterranean (UfM) Regional Forum",
-    "descrizione": "Today, High Representative/Vice-President (HR/VP) Kaja Kallas&nbsp;and Commissioner for the Mediterranean Dubravka Šuica&nbsp;are in Barcelona on the occasion of the annual 11th Regional Forum of the Union for the Mediterranean (UfM), which brings together Ministers of Foreign Affairs of the 43 UfM members.",
-    "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/high-representativevice-president-kallas-and-commissioner-suica-barcelona-11th-union-mediterranean-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://environment.ec.europa.eu/news/eu-extends-digital-transition-waste-shipment-documents-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "EU extends transition period for digital exchange of green-listed waste shipment documents",
-    "descrizione": "Businesses and authorities now have an extra eight months — until 1 September 2027 — to prepare for mandatory green-listed waste reporting.",
-    "url": "https://environment.ec.europa.eu/news/eu-extends-digital-transition-waste-shipment-documents-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:/news-and-media/news/europes-quantum-leap-strengthening-industrial-capacity-and-security-new-quantum-technologies-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Europe’s quantum leap: strengthening industrial capacity and security with new quantum technologies",
-    "descrizione": "The quantum act will bring together EU and national programmes to move quantum technologies from laboratories to products and services",
-    "url": "/news-and-media/news/europes-quantum-leap-strengthening-industrial-capacity-and-security-new-quantum-technologies-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://housing.ec.europa.eu/whats-new/news/czechia-support-european-commission-launch-national-hub-financing-affordable-housing-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Czechia, with the support of the European Commission, launch a national hub for financing affordable housing",
-    "descrizione": "Czechia officially presented its national hub for financing affordable housing (FinHub), which will be led by the State Fund for Investment Promotion (SFPI).",
-    "url": "https://housing.ec.europa.eu/whats-new/news/czechia-support-european-commission-launch-national-hub-financing-affordable-housing-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://competition-policy.ec.europa.eu/about/news/commission-prolongs-state-aid-framework-support-sectors-affected-middle-east-crisis-until-june-2027-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Commission prolongs State aid framework to support sectors affected by Middle East crisis until June 2027",
-    "descrizione": "The European Commission has prolonged the Middle East Crisis Temporary State aid Framework (METSAF) by six months until 30 June 2027.",
-    "url": "https://competition-policy.ec.europa.eu/about/news/commission-prolongs-state-aid-framework-support-sectors-affected-middle-east-crisis-until-june-2027-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://defence-industry-space.ec.europa.eu/sustainable-finance-space-sector-what-we-learned-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Sustainable Finance for the Space Sector: What We Learned",
-    "descrizione": "On 22 October 2026, the European Commission’s Directorate-General for Defence Industry and Space (DG DEFIS) held a landmark workshop in Brussels, opening a structured dialogue between the space ecosystem and the sustainable finance community for the first time. More than 350 registered participants",
-    "url": "https://defence-industry-space.ec.europa.eu/sustainable-finance-space-sector-what-we-learned-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://oceans-and-fisheries.ec.europa.eu/news/commission-approves-eur105-million-greek-state-aid-fishery-and-aquaculture-companies-facing-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Commission approves €10.5 million Greek State aid to fishery and aquaculture companies facing increased fuel prices",
-    "descrizione": "The European Commission has approved a €10.5 million Greek State aid scheme to support shipowners in the fishery and aquaculture industries facing increased fuel prices due to the Middle East crisis.",
-    "url": "https://oceans-and-fisheries.ec.europa.eu/news/commission-approves-eur105-million-greek-state-aid-fishery-and-aquaculture-companies-facing-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://competition-policy.ec.europa.eu/about/news/commission-fines-firmenich-givaudan-and-iff-eur4719-million-participating-international-fragrance-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Commission fines Firmenich, Givaudan and IFF €471.9 million for participating in an international fragrance cartel",
-    "descrizione": "The Commission has fined Firmenich, Givaudan and International Flavors &amp; Fragrances (IFF), the three largest worldwide fragrance producers, a total of €471.9 million for participating in an international cartel in the fragrance sector, in breach of EU competition rules.",
-    "url": "https://competition-policy.ec.europa.eu/about/news/commission-fines-firmenich-givaudan-and-iff-eur4719-million-participating-international-fragrance-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://competition-policy.ec.europa.eu/about/news/commission-issues-positive-opinion-compatibility-sustainability-agreement-french-wine-sector-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Commission issues positive opinion on the compatibility of a sustainability agreement in the French wine sector with competition rules for agriculture",
-    "descrizione": "The Commission issued today its second opinion regarding the compatibility of a sustainability agreement with competition rules for the agricultural sector.",
-    "url": "https://competition-policy.ec.europa.eu/about/news/commission-issues-positive-opinion-compatibility-sustainability-agreement-french-wine-sector-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://environment.ec.europa.eu/news/aguedas-young-learners-dive-river-conservation-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Águeda brings river conservation into the classroom",
-    "descrizione": "From discovering freshwater biodiversity to learning how to protect water resources, around 500 primary school pupils are taking part in Águeda’s river education programme. Discover how the 2026 European Green Leaf winner is connecting environmental education with local conservation efforts.",
-    "url": "https://environment.ec.europa.eu/news/aguedas-young-learners-dive-river-conservation-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://enlargement.ec.europa.eu/news/statement-president-von-der-leyen-president-costa-following-eu-western-balkans-summit-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Statement by President von der Leyen with President Costa following the EU-Western Balkans Summit",
-    "descrizione": "I am convinced that enlargement is a strategic imperative for Europe.",
-    "url": "https://enlargement.ec.europa.eu/news/statement-president-von-der-leyen-president-costa-following-eu-western-balkans-summit-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://enlargement.ec.europa.eu/news/turning-momentum-lasting-progress-president-von-der-leyen-eu-western-balkans-summit-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Turning momentum into lasting progress: President von der Leyen at the EU-Western Balkans Summit",
-    "descrizione": "Today, President of the European Commission Ursula von der Leyen and President of the European Council António Costa will co-host the EU-Western Balkans Summit in Brussels, with the participation of the leaders from the region.",
-    "url": "https://enlargement.ec.europa.eu/news/turning-momentum-lasting-progress-president-von-der-leyen-eu-western-balkans-summit-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://home-affairs.ec.europa.eu/news/europol-connects-police-across-borders-tackle-drug-trafficking-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "Europol connects police across borders to tackle drug trafficking",
-    "descrizione": "In 2026, Europol supported several international operations to disrupt large-scale drug production and distribution, resulting in arrests and seizure of criminal assets.",
-    "url": "https://home-affairs.ec.europa.eu/news/europol-connects-police-across-borders-tackle-drug-trafficking-2026-11-25_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-launches-eur10-million-programme-strengthen-climate-resilience-and-protect-yemens-cultural-2026-11-25_en",
-    "data": "2026-11-25",
-    "titolo": "EU launches €10 million programme to strengthen climate resilience and protect Yemen's cultural heritage",
-    "descrizione": "Today, at the ‘Cultural Resilience and Development in Yemen' event in Brussels, the European Union announced a €10 million programme to help communities prepare for climate risks, protect cultural heritage and create livelihood opportunities.",
-    "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-launches-eur10-million-programme-strengthen-climate-resilience-and-protect-yemens-cultural-2026-11-25_en"
    }
   ]
  },
- "prova_feed_eurlex": "HTTP 200, 70697 byte, feed RSS"
+ "prova_feed_eurlex": "HTTP 200, 71133 byte, feed RSS"
 }
