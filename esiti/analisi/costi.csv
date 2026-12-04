@@ -27,3 +27,4 @@ data_utc,modello,giri,letture,ricerche,input,output,cache_scrittura,cache_lettur
 2026-11-28 20:53,claude-opus-5-5,25,79,0,52,41675,356208,5240409,3.663,ok
 2026-12-01 03:40,claude-opus-5-5,24,75,3,52,40359,381482,6294524,4.004,ok
 2026-12-03 15:45,claude-opus-5-5,25,95,5,56,60905,492509,7879957,5.307,senza JSON
+2026-12-04 21:29,claude-opus-5-5,27,88,2,56,52738,451663,7734370,4.880,ok
