@@ -1,8 +1,8 @@
 {
- "finestra_da": "2026-12-01",
- "finestra_al": "2026-12-03",
- "sparql_da": "2026-11-24",
- "eseguita_alle_utc": "2026-12-04T21:19:23+00:00",
+ "finestra_da": "2026-12-04",
+ "finestra_al": "2026-12-05",
+ "sparql_da": "2026-11-27",
+ "eseguita_alle_utc": "2026-12-06T21:03:34+00:00",
  "errori": [
   "Ministero della salute, comunicati: ParseError: syntax error: line 1, column 0"
  ],
@@ -137,148 +137,14 @@
     "celex": "32026M12572",
     "date": "2026-11-27",
     "title": "Decisione della Commissione, del 27/11/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12572 - CVC / CLEVERTECH) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
-   },
-   {
-    "celex": "32026D2611",
-    "date": "2026-11-26",
-    "title": "Decisione di esecuzione (UE) 2026/2611 della Commissione, del 26 novembre 2026, che modifica la decisione di esecuzione (UE) 2024/2944 per quanto riguarda le norme armonizzate per gli apparecchi di cottura a gas per uso domestico e le valvole automatiche di sezionamento per bruciatori a gas ed apparecchi utilizzatori a gas elaborate a sostegno del regolamento (UE) 2016/426 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026H06308",
-    "date": "2026-11-26",
-    "title": "Raccomandazione del Consiglio, del 26 novembre 2026, relativa alla nomina di un membro del comitato esecutivo della Banca centrale europea"
-   },
-   {
-    "celex": "32026H06309",
-    "date": "2026-11-26",
-    "title": "Raccomandazione del Consiglio, del 26 novembre 2026, relativa alla nomina di un membro del comitato esecutivo della Banca centrale europea"
-   },
-   {
-    "celex": "32026H06310",
-    "date": "2026-11-26",
-    "title": "Raccomandazione del Consiglio, del 26 novembre 2026, relativa alla nomina del presidente della Banca centrale europea"
-   },
-   {
-    "celex": "32026D2662",
-    "date": "2026-11-25",
-    "title": "Decisione (UE) 2026/2662 del Parlamento europeo e del Consiglio, del 25 novembre 2026, che autorizza la Francia ad aderire alla convenzione interamericana per la protezione e la conservazione delle tartarughe marine"
-   },
-   {
-    "celex": "32026R2652",
-    "date": "2026-11-25",
-    "title": "Regolamento di esecuzione (UE) 2026/2652 della Commissione, del 25 novembre 2026, che modifica il regolamento di esecuzione (UE) 2024/2424 per quanto riguarda modifiche amministrative dell’autorizzazione dell’Unione per il biocida singolo SANICALCO S"
-   },
-   {
-    "celex": "32026R2651",
-    "date": "2026-11-25",
-    "title": "Regolamento di esecuzione (UE) 2026/2651 della Commissione, del 25 novembre 2026, recante modalità di applicazione del regolamento (UE) 2024/1938 del Parlamento europeo e del Consiglio per quanto riguarda le informazioni da fornire nella domanda di autorizzazione come centro importatore di sostanze di origine umana"
-   },
-   {
-    "celex": "32026D2200",
-    "date": "2026-11-25",
-    "title": "Decisione (PESC) 2026/2200 del comitato politico e di sicurezza, del 25 novembre 2026, che proroga il mandato del capo della missione dell’Unione europea di assistenza alla gestione integrata delle frontiere in Libia (EUBAM Libia) (EUBAM Libia/1/2026)"
-   },
-   {
-    "celex": "32026R2593",
-    "date": "2026-11-25",
-    "title": "Regolamento (UE) 2026/2593 della Commissione, del 25 novembre 2026, che modifica l’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda il creosoto e le sostanze correlate al creosoto"
-   },
-   {
-    "celex": "32026D2637",
-    "date": "2026-11-25",
-    "title": "Decisione di esecuzione (UE) 2026/2637 della Commissione, del 25 novembre 2026, che modifica l’allegato della decisione di esecuzione (UE) 2023/2447 relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri [notificata con il numero C(2026) 8666]"
-   },
-   {
-    "celex": "32026R2626",
-    "date": "2026-11-25",
-    "title": "Regolamento di esecuzione (UE) 2026/2626 della Commissione, del 25 novembre 2026, che revoca l'autorizzazione dell'Unione per il biocida singolo Septihol IPA products in conformità al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio e che abroga il regolamento di esecuzione (UE) 2025/1876 della Commissione"
-   },
-   {
-    "celex": "32026R2636",
-    "date": "2026-11-25",
-    "title": "Regolamento di esecuzione (UE) 2026/2636 della Commissione, del 25 novembre 2026, che rettifica il regolamento di esecuzione (UE) 2025/2347 relativo ai diritti e agli oneri riscossi dall’Agenzia dell’Unione europea per la sicurezza aerea"
-   },
-   {
-    "celex": "32026D2622",
-    "date": "2026-11-25",
-    "title": "Decisione (PESC) 2026/2622 del Consiglio, del 25 novembre 2026, che modifica la decisione 2014/512/PESC, concernente misure restrittive in considerazione delle azioni della Russia che destabilizzano la situazione in Ucraina"
-   },
-   {
-    "celex": "32026R2632",
-    "date": "2026-11-25",
-    "title": "Regolamento (UE) 2026/2632 del Consiglio, del 25 novembre 2026, che modifica il regolamento (UE) n. 833/2014, concernente misure restrittive in considerazione delle azioni della Russia che destabilizzano la situazione in Ucraina"
-   },
-   {
-    "celex": "32026R2648",
-    "date": "2026-11-25",
-    "title": "Regolamento (UE) 2026/2648 del Parlamento europeo e del Consiglio, del 25 novembre 2026, che stabilisce le procedure dell’Unione per l’autorizzazione e la sorveglianza dei medicinali per uso umano, definisce le norme che disciplinano l’Agenzia europea per i medicinali, modifica i regolamenti (CE) n. 1394/2007 e (UE) n. 536/2014 e abroga i regolamenti (CE) n. 141/2000, (CE) n. 726/2004, e (CE) n. 1901/2006 (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "32026L2649",
-    "date": "2026-11-25",
-    "title": "Direttiva (UE) 2026/2649 del Parlamento europeo e del Consiglio, del 25 novembre 2026, recante un codice dell’Unione relativo ai medicinali per uso umano e che abroga le direttive 2001/83/CE e 2009/35/CE (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "32026D2602",
-    "date": "2026-11-25",
-    "title": "Decisione di esecuzione (UE) 2026/2602 della Commissione, del 25 novembre 2026, che rinnova l’autorizzazione all’immissione in commercio di prodotti contenenti, costituiti o derivati da soia geneticamente modificata MON 87769 in conformità al regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio [notificata con il numero C(2026) 8329]"
-   },
-   {
-    "celex": "32026L2610",
-    "date": "2026-11-25",
-    "title": "Direttiva (UE) 2026/2610 del Parlamento europeo e del Consiglio, del 25 novembre 2026, che modifica la direttiva 1999/62/CE per quanto riguarda la differenziazione degli oneri per i veicoli pesanti in base alle loro emissioni di CO2 e al fine di chiarirne e semplificarne alcune disposizioni (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "32026D2660",
-    "date": "2026-11-24",
-    "title": "Decisione (UE) 2026/2660 della Banca centrale europea, del 24 novembre 2026, che modifica la decisione (UE) 2025/2419 relativa all’approvazione del volume di emissione delle monete metalliche per il 2026 (BCE/2025/37) (BCE/2026/32)"
-   },
-   {
-    "celex": "32026D2659",
-    "date": "2026-11-24",
-    "title": "Decisione (UE) 2026/2659 della Banca centrale europea, del 24 novembre 2026, relativa all’approvazione del volume di emissione delle monete metalliche per il 2027 (BCE/2026/31)"
-   },
-   {
-    "celex": "32026D2686",
-    "date": "2026-11-24",
-    "title": "Decisione (PESC) 2026/2686 del comitato politico e di sicurezza, del 24 novembre 2026, che proroga il mandato del capo della missione di vigilanza dell’Unione europea in Georgia (EUMM Georgia) (EUMM Georgia/2/2026)"
-   },
-   {
-    "celex": "32026D2642",
-    "date": "2026-11-24",
-    "title": "Decisione (PESC) 2026/2642 del comitato politico e di sicurezza, del 24 novembre 2026, relativa alla riconferma dell’autorizzazione dell’operazione militare dell’Unione europea nel Mediterraneo (EUNAVFOR MED IRINI) (EUNAVFOR MED IRINI/5/2026)"
    }
   ],
   "GUUE, atti collegati agli atti di riferimento (SPARQL)": [
-   {
-    "celex": "32026R2593",
-    "date": "2026-11-25",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_amends_resource_legal",
-    "target": "32006R1907"
-   },
-   {
-    "celex": "32026R2593",
-    "date": "2026-11-25",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32006R1907"
-   },
-   {
-    "celex": "32026R2652",
-    "date": "2026-11-25",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
    {
     "celex": "52026PC0639",
     "date": "2026-11-30",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
     "target": "32009L0125"
-   },
-   {
-    "celex": "32026R2626",
-    "date": "2026-11-25",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
    },
    {
     "celex": "52026SC0350",
@@ -309,12 +175,6 @@
     "date": "2026-12-02",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
     "target": "32014L0068"
-   },
-   {
-    "celex": "32026L2649",
-    "date": "2026-11-25",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_implicitly_repeals_resource_legal",
-    "target": "32017R0745"
    }
   ],
   "GUUE, atti che citano o interpretano gli atti di riferimento (SPARQL)": [
@@ -331,61 +191,27 @@
     "titolo": "Proposta di REGOLAMENTO DEL CONSIGLIO che stabilisce le specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d'ambiente, degli apparecchi di riscaldamento misti e dei dispositivi solari, e abroga il regolamento (UE) n. 813/2013 della Commissione e la direttiva 92/42/CEE del Consiglio"
    },
    {
-    "celex": "52026XC06281",
-    "date": "2026-11-27",
-    "atti": "32013R0952",
-    "titolo": "Avviso di apertura di un procedimento antidumping relativo alle importazioni di materassi originari della Repubblica popolare cinese e della Repubblica di Turchia"
-   },
-   {
     "celex": "52026XC06262",
     "date": "2026-11-27",
     "atti": "32013R0952",
     "titolo": "Avviso di apertura di un procedimento antidumping relativo alle importazioni di carburante sostenibile per l’aviazione originario della Repubblica popolare cinese e di Singapore"
    },
    {
-    "celex": "52026XC06159",
-    "date": "2026-11-26",
+    "celex": "52026XC06281",
+    "date": "2026-11-27",
     "atti": "32013R0952",
-    "titolo": "Avviso di apertura di un procedimento antidumping relativo alle importazioni di vetro per l’industria automobilistica originario della Repubblica popolare cinese"
-   },
-   {
-    "celex": "52026DC0638",
-    "date": "2026-11-26",
-    "atti": "32012L0019",
-    "titolo": "RELAZIONE DELLA COMMISSIONE RELAZIONE ANNUALE 2025 SULL'APPLICAZIONE DEI PRINCIPI DI SUSSIDIARIETÀ E DI PROPORZIONALITÀ E SUI RAPPORTI CON I PARLAMENTI NAZIONALI"
-   },
-   {
-    "celex": "32026D2611",
-    "date": "2026-11-26",
-    "atti": "32016R0426",
-    "titolo": "Decisione di esecuzione (UE) 2026/2611 della Commissione, del 26 novembre 2026, che modifica la decisione di esecuzione (UE) 2024/2944 per quanto riguarda le norme armonizzate per gli apparecchi di cottura a gas per uso domestico e le valvole automatiche di sezionamento per bruciatori a gas ed apparecchi utilizzatori a gas elaborate a sostegno del regolamento (UE) 2016/426 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026L2649",
-    "date": "2026-11-25",
-    "atti": "32005L0029 32006R1907 32008L0098 32008R1272 32012R0528 32020L2184 32024L2853",
-    "titolo": "Direttiva (UE) 2026/2649 del Parlamento europeo e del Consiglio, del 25 novembre 2026, recante un codice dell’Unione relativo ai medicinali per uso umano e che abroga le direttive 2001/83/CE e 2009/35/CE (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "32026R2593",
-    "date": "2026-11-25",
-    "atti": "32008R1272 32012R0528",
-    "titolo": "Regolamento (UE) 2026/2593 della Commissione, del 25 novembre 2026, che modifica l’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda il creosoto e le sostanze correlate al creosoto"
-   },
-   {
-    "celex": "32026R2648",
-    "date": "2026-11-25",
-    "atti": "32017R0745",
-    "titolo": "Regolamento (UE) 2026/2648 del Parlamento europeo e del Consiglio, del 25 novembre 2026, che stabilisce le procedure dell’Unione per l’autorizzazione e la sorveglianza dei medicinali per uso umano, definisce le norme che disciplinano l’Agenzia europea per i medicinali, modifica i regolamenti (CE) n. 1394/2007 e (UE) n. 536/2014 e abroga i regolamenti (CE) n. 141/2000, (CE) n. 726/2004, e (CE) n. 1901/2006 (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "52026DC0958",
-    "date": "2026-11-24",
-    "atti": "32024R1689",
-    "titolo": ""
+    "titolo": "Avviso di apertura di un procedimento antidumping relativo alle importazioni di materassi originari della Repubblica popolare cinese e della Repubblica di Turchia"
    }
   ],
   "Commissione, sala stampa": [
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:STATEMENT/26/2707",
+    "data": "2026-12-04",
+    "titolo": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+    "tipo": "Statement",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2707"
+   },
    {
     "fonte": "Commissione, sala stampa",
     "id": "pc:IP/26/2699",
@@ -777,14 +603,6 @@
     "titolo": "Commission approves €500 million Dutch State aid to mobilise private investment in innovative scale-ups",
     "tipo": "Press release",
     "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2608"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2607",
-    "data": "2026-11-30",
-    "titolo": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments ",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2607"
    }
   ],
   "Have Your Say, consultazioni aperte": [
@@ -929,7 +747,7 @@
     "data": "2026-11-17",
     "titolo": "Reinforced consumer protection cooperation ",
     "tipo": "PROP_REG Ares(2022)5375434",
-    "scadenza": "2027-01-29",
+    "scadenza": "2027-01-31",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_it"
    },
    {
@@ -976,15 +794,6 @@
     "tipo": "REG_DEL Ares(2026)8740112",
     "scadenza": "2026-12-09",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19294_it"
-   },
-   {
-    "fonte": "Have Your Say, consultazioni aperte",
-    "id": "hys:16733",
-    "data": "2026-11-06",
-    "titolo": "Exclusion of duty-free imports to the outermost regions of the Union from reference quantity for some tariff rate quotas",
-    "tipo": "REG_DEL Ares(2026)1255657",
-    "scadenza": "2026-12-04",
-    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16733_it"
    },
    {
     "fonte": "Have Your Say, consultazioni aperte",
@@ -1091,7 +900,7 @@
     "data": "2026-10-09",
     "titolo": "Revision of the Standardisation Regulation",
     "tipo": "PROP_REG Ares(2025)576265",
-    "scadenza": "2027-01-29",
+    "scadenza": "2027-01-31",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_it"
    },
    {
@@ -1111,18 +920,25 @@
     "tipo": "PROP_REG Ares(2025)9170767",
     "scadenza": "2026-12-24",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15492_it"
-   },
-   {
-    "fonte": "Have Your Say, consultazioni aperte",
-    "id": "hys:15252",
-    "data": "2026-05-28",
-    "titolo": "Tackling unjustified territorial supply constraints in the Single Market",
-    "tipo": "PROP_REG Ares(2025)8717916",
-    "scadenza": "2026-12-04",
-    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15252_it"
    }
   ],
   "Consiglio UE, comunicati": [
+   {
+    "fonte": "Consiglio UE, comunicati",
+    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
+    "data": "",
+    "titolo": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+    "tipo": "feed",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/"
+   },
+   {
+    "fonte": "Consiglio UE, comunicati",
+    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/",
+    "data": "",
+    "titolo": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+    "tipo": "feed",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/"
+   },
    {
     "fonte": "Consiglio UE, comunicati",
     "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/forward-look-2026/",
@@ -1266,22 +1082,6 @@
     "titolo": "Grids package: EU set to future-proof its energy infrastructure",
     "tipo": "feed",
     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/"
-   },
-   {
-    "fonte": "Consiglio UE, comunicati",
-    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/",
-    "data": "",
-    "titolo": "Speech by the President of the Eurogroup, Kyriakos Pierrakakis, at the European Stability Mechanism, Luxembourg, 1 December 2026",
-    "tipo": "feed",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/"
-   },
-   {
-    "fonte": "Consiglio UE, comunicati",
-    "id": "cu:https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-president-antonio-costa-at-the-annual-dinner-of-the-european-parliament-former-members-association/",
-    "data": "",
-    "titolo": "Keynote speech by President António Costa at the Annual Dinner of the European Parliament Former Members Association",
-    "tipo": "feed",
-    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-president-antonio-costa-at-the-annual-dinner-of-the-european-parliament-former-members-association/"
    }
   ],
   "Gazzetta Ufficiale, serie UE": [
@@ -1585,259 +1385,131 @@
   "Gazzetta Ufficiale, serie generale": [
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06320/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - DECRETO 23 novembre 2026",
-    "descrizione": "Approvazione e aggiornamento dell'Elenco degli alberi monumentali d'Italia. (26A06320)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06320/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06354/SG",
+    "data": "2026-12-05",
+    "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 7 ottobre 2026",
+    "descrizione": "Assegnazione al Ministero della difesa di una quota del Fondo per far fronte ad esigenze indifferibili (FEI), per il finanziamento del contributo a carico della Presidenza del Consiglio dei ministri, pari a 2.730.000,00 di euro per l'anno 2026, relativo all'atto aggiuntivo al Protocollo d'intesa «Tour mondiale Amerigo Vespucci 2023-2025». (26A06354)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06354/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06317/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 6 ottobre 2026",
-    "descrizione": "Definizione delle caratteristiche essenziali delle prestazioni principali costituenti oggetto delle convenzioni stipulate da Consip S.p.a. ai sensi dell'articolo 26 della legge 23 dicembre 1999, n. 488. (26A06317)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06317/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06356/SG",
+    "data": "2026-12-05",
+    "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - ORDINANZA 15 ottobre 2026",
+    "descrizione": "Definizione aree indenni dall'organismo nocivo Bactrocera dorsalis nel territorio della Repubblica italiana. (Ordinanza n. 16). (26A06356)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06356/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06318/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 30 ottobre 2026",
-    "descrizione": "Cofinanziamento nazionale pubblico a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, del progetto European Union Crime Prevention Network (EUCPN) ed European Network on the Administrative Approach (ENAA) di cui al regolamento (UE) 2021/1149 del 7 luglio 2021, che istituisce il Fondo sicurezza interna (ISF) 2021-2027. (Decreto n. 18/2026). (26A06318)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06318/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06332/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 27 novembre 2026",
-    "descrizione": "Riapertura delle operazioni di sottoscrizione dei buoni del Tesoro poliennali 3,95%, con godimento 1° ottobre 2026 e scadenza 1° febbraio 2032, quinta e sesta tranche. (26A06332)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06332/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06333/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 27 novembre 2026",
-    "descrizione": "Riapertura delle operazioni di sottoscrizione dei certificati di credito del Tesoro indicizzati al tasso Euribor a sei mesi («CCTeu»), con godimento 15 aprile 2025 e scadenza 15 aprile 2034, tredicesima e quattordicesima tranche. (26A06333)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06333/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06311/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06337/SG",
+    "data": "2026-12-05",
     "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026",
-    "descrizione": "Autorizzazione dell'Istituto «IRPA - Istituto di ricerca di psicoanalisi applicata» allo spostamento della sede periferica di Ancona a Roma, mantenendo il medesimo numero di allievi. (26A06311)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06311/SG"
+    "descrizione": "Abilitazione della «S.A.P.P. - Scuola dell'accademia di psicoterapia psicoanalitica» ad istituire e ad attivare, nella sede periferica di Ancona, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso. (26A06337)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06337/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06312/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06338/SG",
+    "data": "2026-12-05",
     "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026",
-    "descrizione": "Autorizzazione della «Scuola di specializzazione in psicoterapia ad indirizzo analitico transazionale ad orientamento psicodinamico» ad aumentare, per la sede principale di Casapulla, il numero massimo di allievi per ciascun anno di corso da 12 a 13 unita' e, per l'intero corso, da 48 a 52 unita'. (26A06312)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06312/SG"
+    "descrizione": "Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare, nella sede periferica di Roma, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso. (26A06338)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06338/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06313/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06339/SG",
+    "data": "2026-12-05",
     "titolo": "MINISTERO DELL'UNIVERSITA' E DELLA RICERCA - DECRETO 19 novembre 2026",
-    "descrizione": "Abilitazione della «IGB Scuola di psicoterapia cognitiva» ad istituire e ad attivare, nella sede periferica di Padova, un corso di specializzazione in psicoterapia, per un numero massimo allievi ammissibili pari a 20 unita' e, per l'intero corso, a 80 unita'. (26A06313)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06313/SG"
+    "descrizione": "Abilitazione della «Scuola di terapia cognitiva e comportamentale» ad istituire e ad attivare, nella sede periferica di Padova, un corso di specializzazione in psicoterapia, per un numero massimo di 20 allievi ammissibili a ciascun anno di corso e di 80 allievi per l'intero corso. (26A06339)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06339/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06316/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DELLA GIUSTIZIA - DECRETO 20 ottobre 2026",
-    "descrizione": "Esclusione dell'Ufficio del giudice di pace di Centuripe (circondario di Enna) dall'elenco delle sedi mantenute individuate dal decreto 10 novembre 2014 e successive variazioni. (26A06316)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06316/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06355/SG",
+    "data": "2026-12-05",
+    "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI DIPARTIMENTO DELLA PROTEZIONE CIVILE - ORDINANZA 23 novembre 2026",
+    "descrizione": "Disposizioni operative per il riparto e la concessione di contributi a favore dei soggetti privati e dei titolari delle attivita' economiche e produttive ai sensi dell'articolo 8 del decreto-legge 11 giugno 2024, n. 76, convertito, con modificazioni, dalla legge 8 agosto 2024, n. 111, in relazione agli eventi calamitosi verificatisi negli anni 2022 e 2023. (Ordinanza n. 1226). (26A06355)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06355/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06334/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 10 settembre 2026",
-    "descrizione": "Modifica dei termini stabiliti dai decreti 18 novembre 2021, recanti misure per il rinnovo del parco veicolare delle imprese di autotrasporto di merci per conto di terzi. (26A06334)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06334/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06268/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/SG",
+    "data": "2026-12-05",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026",
-    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di icotrokinra cloridrato, «Icotyde». (Determina n. 1663/2026). (26A06268)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06268/SG"
+    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di obicetrapib, «Ubeslo». (Determina n. 1667/2026). (26A06272)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06272/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06269/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06273/SG",
+    "data": "2026-12-05",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026",
-    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di lerodalcibep, «Lyrokaul». (Determina n. 1664/2026). (26A06269)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06269/SG"
+    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di ensitrelvir, «Zokovea». (Determina n. 1668/2026). (26A06273)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06273/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06270/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026",
-    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di leriglitazone, «Nezglyal». (Determina n. 1665/2026). (26A06270)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06270/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06271/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 20 novembre 2026",
-    "descrizione": "Classificazione, ai sensi dell'articolo 12, comma 5, della legge 8 novembre 2012, n. 189, del medicinale per uso umano, a base di ranibizumab, «Susvimo». (Determina n. 1666/2026). (26A06271)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06271/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06434/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 3 dicembre 2026",
-    "descrizione": "Inserimento del medicinale Daraxonrasib (Rasonque) nell'elenco istituito, ai sensi della legge n. 648/1996, per il trattamento di pazienti adulti con adenocarcinoma pancreatico metastatico che hanno ricevuto almeno una precedente terapia sistemica. (Determina n. 1752/2026). (26A06434)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06434/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06352/SG",
-    "data": "2026-12-04",
-    "titolo": "GARANTE PER LA PROTEZIONE DEI DATI PERSONALI - DELIBERA 27 novembre 2026",
-    "descrizione": "Modifiche alla tabella n. 5 allegata al regolamento n. 2/2000, concernente il trattamento giuridico ed economico del personale del Garante per la protezione dei dati personali. (Provvedimento n. 867). (26A06352)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06352/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06229/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06340/SG",
+    "data": "2026-12-05",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di triamcinolone acetonide, «Kenacort». (26A06229)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06229/SG"
+    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Lyrica» (26A06340)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06340/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06321/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06341/SG",
+    "data": "2026-12-05",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Dymista» (26A06321)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06321/SG"
+    "descrizione": "Decadenza, per mancato rinnovo, dell'autorizzazione all'importazione parallela del medicinale per uso umano «Fluimucil Mucolitico». (26A06341)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06341/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06322/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06357/SG",
+    "data": "2026-12-05",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Briladona». (26A06322)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06322/SG"
+    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Atorvastatina Docgen». (26A06357)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06357/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06323/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Benerva» (26A06323)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06323/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06324/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Stilnox» (26A06324)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06324/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06325/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Zeldox» (26A06325)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06325/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06326/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Trabectedina EG». (26A06326)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06326/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06327/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Aurantin» (26A06327)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06327/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06328/SG",
-    "data": "2026-12-04",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Dapagliflozin Dr. Reddy's». (26A06328)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06328/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06424/SG",
-    "data": "2026-12-04",
-    "titolo": "CORTE SUPREMA DI CASSAZIONE - COMUNICATO",
-    "descrizione": "Annuncio di una proposta di legge di iniziativa popolare (26A06424)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06424/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06319/SG",
-    "data": "2026-12-04",
-    "titolo": "ENTE NAZIONALE PER L'AVIAZIONE CIVILE - COMUNICATO",
-    "descrizione": "Determinazione delle tariffe per le prestazioni relative all'approvazione dei «Trasportatori approvati» e dei «Fornitori conosciuti di forniture per l'aeroporto». (26A06319)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06319/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06242/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE - COMUNICATO",
-    "descrizione": "Rilascio di exequatur (26A06242)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06242/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06336/SG",
-    "data": "2026-12-04",
-    "titolo": "MINISTERO DEGLI AFFARI ESTERI E DELLA COOPERAZIONE INTERNAZIONALE - COMUNICATO",
-    "descrizione": "Limitazione delle funzioni del titolare dell'Agenzia consolare onoraria in Cheshunt (Regno Unito). (26A06336)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06336/SG"
-   },
-   {
-    "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06335/SG",
-    "data": "2026-12-04",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06358/SG",
+    "data": "2026-12-05",
     "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
-    "descrizione": "Verifica, per l'anno 2025, del rispetto della data di trasmissione dei dati di consuntivo o preconsuntivo relativi all'esercizio 2025 alla Banca dati delle amministrazioni pubbliche (BDAP) e irrogazione delle relative sanzioni. (26A06335)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26A06335/SG"
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 16 novembre 2026 (26A06358)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06358/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00240/SG",
-    "data": "2026-12-04",
-    "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n.225",
-    "descrizione": "Recepimento dell'accordo sindacale relativo al triennio 2025-2027 per il personale delle Forze armate. (26G00240)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00240/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06359/SG",
+    "data": "2026-12-05",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 17 novembre 2026 (26A06359)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06359/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00241/SG",
-    "data": "2026-12-04",
-    "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 13 ottobre 2026, n.226",
-    "descrizione": "Recepimento degli accordi sindacali relativi al triennio 2025-2027 per il personale delle forze di polizia ad ordinamento civile e militare. (26G00241)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/04/26G00241/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06360/SG",
+    "data": "2026-12-05",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 18 novembre 2026 (26A06360)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06360/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06361/SG",
+    "data": "2026-12-05",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 19 novembre 2026 (26A06361)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06361/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06362/SG",
+    "data": "2026-12-05",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
+    "descrizione": "Cambi di riferimento rilevati a titolo indicativo del giorno 20 novembre 2026 (26A06362)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/05/26A06362/SG"
    }
   ],
   "Governo": [
