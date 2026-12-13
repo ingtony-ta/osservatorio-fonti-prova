@@ -1,0 +1,512 @@
+{
+ "finestra": {
+  "dal": "11-12-2026",
+  "al": "12-12-2026"
+ },
+ "voci": [
+  {
+   "area": "Batterie",
+   "titolo": "Omnibus IV adottato dal Consiglio: niente obblighi di dovere di diligenza sulle batterie sotto i 200 milioni di fatturato e registrazione nel portale F-gas ridotta",
+   "rilevanza": "alta",
+   "tipo_fonte": "ufficiale",
+   "fonte": "Parlamento europeo, Osservatorio legislativo (procedura 2025/0130(COD)); Consiglio UE, registro documenti (PE-CONS 49/26)",
+   "data": "11-12-2026",
+   "scadenza": "",
+   "confermata": true,
+   "descrizione": "L'11-12-2026 il Consiglio ha adottato il regolamento Omnibus IV (procedura 2025/0130(COD), proposta COM(2025) 501). Ora l'Osservatorio legislativo lo indica «Awaiting signature of act». Il testo finale PE-CONS 49/26 è stato letto per intero. L'art. 5 sostituisce l'art. 47 del Reg. (UE) 2023/1542: il capo VII sul dovere di diligenza non si applica agli operatori con fatturato netto inferiore a 200 milioni di euro nell'esercizio precedente l'ultimo, a meno che il gruppo superi i 200 milioni su base consolidata. Lo stesso art. 5 modifica l'art. 52, par. 3: la prima relazione sulla politica di diligenza va pubblicata entro il 18-08-2028. Poi va aggiornata almeno ogni 5 anni e subito dopo ogni cambiamento significativo, anche dentro la rendicontazione di sostenibilità della Dir. 2013/34/UE (nuovo par. 3a). L'art. 6 modifica il Reg. (UE) 2024/573 sui gas fluorurati. La registrazione nel portale F-gas prima di importare o esportare resta per i gas sfusi, per chi immette in prodotti e apparecchiature almeno 10 t CO2e di HFC (o 100 t CO2e di altri gas) nell'anno e per le esportazioni in deroga all'art. 22, par. 3. La licenza da presentare in dogana serve solo quando la registrazione è obbligatoria. Il regolamento modifica anche il GDPR (registro dei trattamenti non obbligatorio sotto i 1 000 dipendenti, salvo trattamenti ad alto rischio), i regolamenti antidumping e antisovvenzioni e il regolamento prospetti. Entra in vigore il ventesimo giorno dopo la pubblicazione in Gazzetta UE, non ancora avvenuta. Il capo VII si applica dal 18-08-2027 (Reg. (UE) 2025/1561). Il comunicato stampa del Consiglio non si apre (HTTP 403): se ne è letto solo il riassunto nel feed RSS.",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0130(COD)",
+   "url_ufficiale": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/",
+   "documenti": [
+    "https://data.consilium.europa.eu/doc/document/PE-49-2026-INIT/en/pdf"
+   ],
+   "notebook": "Batteries",
+   "candidato_wiki": true,
+   "atto": "2025/0130(COD), PE-CONS 49/26, COM(2025) 501; T10-0382/2026",
+   "come_trovata": "raccolta: Consiglio UE, comunicati"
+  },
+  {
+   "area": "Macchine",
+   "titolo": "Regolamento macchine: il Consiglio dei ministri approva in via definitiva il decreto italiano di adeguamento",
+   "rilevanza": "alta",
+   "tipo_fonte": "ufficiale",
+   "fonte": "Governo, comunicato del Consiglio dei ministri n. 202; MIMIT, notizia dell'11-12-2026",
+   "data": "11-12-2026",
+   "scadenza": "20-01-2027",
+   "confermata": true,
+   "descrizione": "L'11-12-2026 il Consiglio dei ministri n. 202 ha approvato in esame definitivo il decreto legislativo che adegua la normativa nazionale al Reg. (UE) 2023/1230 sulle macchine (schema AG 445, esame preliminare del 02-10-2026). Il testo tiene conto dei pareri delle commissioni parlamentari, favorevoli con osservazioni. Secondo il MIMIT il decreto rafforza la vigilanza del mercato e la collaborazione fra MIMIT e Ministero del lavoro, che per gli accertamenti tecnici potranno farsi aiutare da agenzie specializzate. Aggiorna anche le sanzioni: le violazioni sono distinte con più precisione e le irregolarità formali si possono sanare entro termini congrui. Il Reg. (UE) 2023/1230 si applica dal 20-01-2027 e sostituisce la Dir. 2006/42/CE. Il testo definitivo, il numero e la data del decreto non sono ancora pubblicati: restano da riscontrare in Gazzetta Ufficiale gli importi delle sanzioni e le autorità designate. Sono stati letti per intero il comunicato del Consiglio dei ministri e la notizia del MIMIT, non il decreto.",
+   "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276",
+   "url_ufficiale": "https://www.mimit.gov.it/it/notizie-stampa/regolamento-macchine-ok-cdm-al-decreto-di-adeguamento-alla-norma-ue-urso-difendiamo-un-comparto-strategico-della-nostra-economia",
+   "documenti": [],
+   "notebook": "Macchine",
+   "candidato_wiki": true,
+   "atto": "Schema di D.Lgs. AG 445 (XIX legislatura), esame definitivo CdM n. 202 dell'11-12-2026; Reg. (UE) 2023/1230",
+   "come_trovata": "raccolta: Governo; raccolta: MIMIT, notizie"
+  },
+  {
+   "area": "Deforestazione e legno",
+   "titolo": "EUDR: aperti i repertori UE sulle leggi dei Paesi produttori e sugli schemi di certificazione, a tre settimane dall'applicazione",
+   "rilevanza": "media",
+   "tipo_fonte": "ufficiale",
+   "fonte": "Commissione europea, DG ENV, notizia dell'11-12-2026",
+   "data": "11-12-2026",
+   "scadenza": "30-12-2026",
+   "confermata": true,
+   "descrizione": "La Commissione ha aperto i repertori del Reg. (UE) 2023/1115 (EUDR), su una piattaforma gestita dall'International Trade Centre. Il primo raccoglie le leggi dei Paesi produttori rilevanti per l'EUDR, il secondo gli schemi di certificazione e tracciabilità pubblici e privati e gli altri sistemi di verifica di terza parte per le materie prime interessate. Le informazioni le inseriscono le autorità pubbliche e i titolari degli schemi, che da ora possono registrarsi. Gli operatori possono usarle per l'analisi del rischio, le autorità competenti per un'applicazione uniforme. La notizia conferma l'applicazione dal 30-12-2026. Da quella data le medie e grandi imprese, e le micro e piccole del legno già soggette all'EUTR, devono presentare la dichiarazione di dovuta diligenza o la dichiarazione semplificata nel sistema informatico EUDR, già aperto. Non c'è un atto giuridico nuovo: è uno strumento di supporto.",
+   "url": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en",
+   "url_ufficiale": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en",
+   "documenti": [],
+   "notebook": "EUDR + FSC",
+   "candidato_wiki": false,
+   "atto": "Reg. (UE) 2023/1115 (nessun atto nuovo)",
+   "come_trovata": "raccolta: Commissione, notizie"
+  },
+  {
+   "area": "Sostanze chimiche",
+   "titolo": "Gas fluorurati: la Commissione autorizza in via eccezionale l'esportazione di uno stock di pompe di calore a R-410A rimasto in Francia",
+   "rilevanza": "alta",
+   "tipo_fonte": "ufficiale",
+   "fonte": "Gazzetta ufficiale dell'Unione europea, serie L, 11-12-2026",
+   "data": "11-12-2026",
+   "scadenza": "10-06-2027",
+   "confermata": true,
+   "descrizione": "Con la Decisione di esecuzione (UE) 2026/2702 del 10-12-2026, destinata alla Francia, la Commissione applica per la prima volta in questo giro la deroga dell'art. 22, par. 4, del Reg. (UE) 2024/573. Due imprese, ASM Commercial Broker LLC e Sernico GmbH, possono esportare pompe di calore fisse precaricate con HFC-410A (allegato IV, punto 9, lett. a)), la cui esportazione è vietata dal 01-01-2025. Le unità esterne e interne sono elencate per modello e quantità nell'allegato. La Commissione ha accettato la deroga per tre motivi: le apparecchiature hanno valore elevato e lunga vita residua, e distruggerle costerebbe più del loro valore. Le esportazioni sono ammesse solo se conformi alla legge del Paese di destinazione. Dal 10-06-2027 le apparecchiature non si possono più esportare né immettere sul mercato UE, e la Francia deve riferire entro il 10-09-2027. Secondo il considerando 8 la deroga dura sei mesi dall'entrata in vigore. L'atto non crea obblighi per altri operatori, ma mostra i criteri con cui la Commissione valuta queste richieste. Testo letto per intero.",
+   "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2702",
+   "url_ufficiale": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026D2702",
+   "documenti": [
+    "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX:32026D2702"
+   ],
+   "notebook": "Chemicals",
+   "candidato_wiki": false,
+   "atto": "32026D2702",
+   "come_trovata": "raccolta: GUUE, atti nuovi (SPARQL); GUUE, atti collegati agli atti di riferimento (SPARQL)"
+  },
+  {
+   "area": "Cosmetici, digitale, altro",
+   "titolo": "Spazi di sperimentazione normativa: raccomandazione del Consiglio con principi comuni per deroghe temporanee, prove e relazioni di uscita",
+   "rilevanza": "media",
+   "tipo_fonte": "ufficiale",
+   "fonte": "Gazzetta ufficiale dell'Unione europea, serie C, 11-12-2026",
+   "data": "11-12-2026",
+   "scadenza": "",
+   "confermata": true,
+   "descrizione": "La Raccomandazione del Consiglio del 04-12-2026 (C/2026/6514), non vincolante, fissa definizioni e principi comuni per gli spazi di sperimentazione normativa nazionali e transfrontalieri. Le deroghe ai requisiti vigenti devono avere una base giuridica esplicita ed essere limitate nel tempo e nella portata. Le deroghe al diritto derivato UE sono ammesse solo se lo prevede l'atto UE. Gli Stati possono mettere a disposizione strutture di prova, anche quelle accreditate ai sensi del Reg. (CE) 765/2008. Le relazioni di uscita dovrebbero essere considerate da autorità, organismi di valutazione della conformità e organismi di normazione degli altri Stati, ma senza approvazione automatica. Gli Stati possono riservare la partecipazione ai soggetti stabiliti nell'UE o dare priorità alle PMI UE. Alla Commissione si chiede un registro centrale degli spazi e di valutare deroghe temporanee nel futuro diritto derivato. La raccomandazione cita AI Act e CRA, che hanno già spazi di sperimentazione propri. Testo letto per intero.",
+   "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026H06514",
+   "url_ufficiale": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32026H06514",
+   "documenti": [
+    "https://eur-lex.europa.eu/legal-content/IT/TXT/PDF/?uri=CELEX:32026H06514"
+   ],
+   "notebook": "",
+   "candidato_wiki": false,
+   "atto": "32026H06514 (C/2026/6514)",
+   "come_trovata": "raccolta: GUUE, atti nuovi (SPARQL); GUUE, atti che citano o interpretano gli atti di riferimento (SPARQL)"
+  }
+ ],
+ "monitoraggi": [
+  {
+   "id": "M-01",
+   "oggetto": "Regolamento di esecuzione sull'etichettatura delle batterie (Reg. (UE) 2023/1542, art. 13, par. 10)",
+   "esito": "invariato",
+   "nota": "API HYS 14456 letta il 13-12-2026: la bozza Ares(2025)11169592 (REG_IMPL_DRAFT) è ancora in fase ISC, con riscontro chiuso e 91 contributi. La pubblicazione REG_IMPL è nella fase di adozione, senza data; ultima modifica del gruppo il 27-01-2026. Le interrogazioni SPARQL della raccolta (documenti dal 04-12-2026) non trovano atti che modifichino il 32023R1542 o lo abbiano come base giuridica. Il regolamento Omnibus IV, adottato dal Consiglio, modifica gli artt. 47 e 52 ma non l'art. 13 (vedi M-11).",
+   "fonti": [
+    "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/14456",
+    "raccolta: GUUE, atti collegati agli atti di riferimento (SPARQL)"
+   ]
+  },
+  {
+   "id": "M-02",
+   "oggetto": "Recepimento italiano della Dir. (UE) 2024/1799 e della Dir. delegata (UE) 2026/74 (voce chiusa)",
+   "esito": "invariato",
+   "nota": "Nessun fatto nuovo. Nei sommari delle GU Serie generale n. 288 dell'11-12-2026 e n. 289 del 12-12-2026, letti per intero, non ci sono atti su riparazione o Codice del consumo. La SPARQL sulle misure nazionali, eseguita il 13-12-2026, trova solo 72024L1799ITA_202608066 e 72026L0074ITA_202608068. Le notizie MIMIT fino all'11-12-2026 non toccano il tema e l'elenco delle FAQ è invariato (prima voce: metrologia legale, 01-12-2026). Il comunicato del Consiglio dei ministri n. 202 non contiene provvedimenti sul tema. Su Normattiva l'ultimo aggiornamento è del 09-12-2026 (L. 214/2026).",
+   "fonti": [
+    "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-11&numeroGazzetta=288",
+    "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-12&numeroGazzetta=289",
+    "https://www.normattiva.it",
+    "https://publications.europa.eu/webapi/rdf/sparql",
+    "https://www.mimit.gov.it/it/assistenza/domande-frequenti",
+    "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276"
+   ]
+  },
+  {
+   "id": "M-03",
+   "oggetto": "Recepimento italiano della Dir. (UE) 2024/2853 (voce chiusa)",
+   "esito": "invariato",
+   "nota": "Nessun fatto nuovo. Nelle GU n. 288 e n. 289 non c'è errata corrige del D.Lgs. 211/2026. La SPARQL del 13-12-2026 trova solo la notifica 72024L2853ITA_202609119, già riportata. Fra gli atti del Governo della Camera (fino all'AG 482) nessuno riguarda il decreto, e il Consiglio dei ministri n. 202 non ha esaminato provvedimenti sul tema. Su Normattiva l'ultimo aggiornamento sul tema resta quello del 07-12-2026.",
+   "fonti": [
+    "https://www.camera.it/leg19/142",
+    "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276",
+    "https://www.gazzettaufficiale.it/30giorni/serie_generale",
+    "https://publications.europa.eu/webapi/rdf/sparql"
+   ]
+  },
+  {
+   "id": "M-04",
+   "oggetto": "Atti secondari del PPWR (Reg. (UE) 2025/40)",
+   "esito": "invariato",
+   "nota": "Il tracker EUROPEN conta 30 atti attesi: 1 consegnato, 19 in preparazione, 10 senza lavori avviati. L'ultima notizia resta quella del 02-12-2026. Nel Green Forum la cronologia non cambia (scadenze del 31-12-2026 per gli artt. 7, par. 8, 9 e 10) e fra le autorità competenti notificate non c'è l'Italia. HYS 19498 è aperta fino al 19-02-2027 con 102 contributi (erano 100). HYS 19243, sulle etichette armonizzate, resta in programmazione con adozione prevista nel secondo trimestre 2027. Le SPARQL della raccolta non trovano atti nuovi sul 32025R0040.",
+   "fonti": [
+    "https://www.ppwrtracker-europen.eu/",
+    "https://green-forum.ec.europa.eu/packaging-and-packaging-waste-regulation-implementation_en",
+    "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/19498",
+    "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/19243",
+    "raccolta: GUUE (SPARQL)"
+   ]
+  },
+  {
+   "id": "M-05",
+   "oggetto": "Omnibus VIII, sospensione delle regole sul rappresentante autorizzato EPR",
+   "esito": "invariato",
+   "nota": "Nessun evento nuovo dopo l'ultimo giro. Per la 2025/0395(COD) l'Osservatorio legislativo conferma il voto in plenaria il 15-12-2026, dopo l'approvazione ENVI del 07-12-2026. Per la 2025/0397(COD) conferma il voto in plenaria il 15-12-2026 sulla relazione A10-0327/2026. Per la 2025/0396(COD) non c'è nessun evento dopo T10-0344/2026 del 20-10-2026. Il feed del Consiglio fino all'11-12-2026 e la sala stampa della raccolta non hanno comunicati sull'Omnibus VIII. Le SPARQL della raccolta non trovano atti nuovi sul 32023R1542 né sul 32025R0040.",
+   "fonti": [
+    "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)",
+    "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0396(COD)",
+    "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0397(COD)",
+    "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+    "raccolta: Commissione, sala stampa"
+   ]
+  },
+  {
+   "id": "M-07",
+   "oggetto": "Dogana italiana e PPWR",
+   "esito": "invariato",
+   "nota": "Fra le circolari ADM è comparsa la nota prot. 740600 del 04-12-2026, pubblicata l'11-12-2026, sui prelievi dai contingenti tariffari: non riguarda imballaggi né PPWR. La circolare 18/2026 resta sospesa. Il comunicato dell'11-12-2026 (Trapani, age management) non riguarda imballaggi o PPWR.",
+   "fonti": [
+    "https://www.adm.gov.it/portale/circolari-dogane",
+    "https://www.adm.gov.it/portale/dicembre-2026"
+   ]
+  },
+  {
+   "id": "M-08",
+   "oggetto": "Decreto italiano di adeguamento al PPWR: sanzioni e autorità (sorveglianza rafforzata)",
+   "esito": "invariato",
+   "nota": "Controllo 1, Conferenza unificata: non letta, HTTP 503 sia sulla pagina delle sedute 2026 sia sulla pagina della Conferenza. Controllo 2, Parlamento: nell'elenco della Camera l'AG 482 risulta «In corso di esame», con le assegnazioni invariate (VIII e X riunite e XIV entro il 18-01-2027, V per i rilievi entro il 29-12-2026) e nessun parere espresso. La scheda dell'atto (camera.it/leg19/682) non mostra il contenuto, quindi non si sono letti il campo «Data trasmissione» né il dossier del Servizio studi. Senato non letto: SPARQL HTTP 403, pagina HTTP 202 vuota. Controllo 3, proroga con altra norma: nessuna nelle GU n. 288 e n. 289. Controllo 4, Consiglio dei ministri: il n. 202 dell'11-12-2026 ha approvato in esame definitivo quattro provvedimenti, fra cui il decreto macchine, ma non lo schema PPWR. Controllo 5, Gazzetta Ufficiale: nessun decreto legislativo PPWR nelle GU n. 288 e n. 289. Controllo 6, MASE e MIMIT: l'ultimo comunicato MASE sugli imballaggi resta quello del 09-12-2026 sul via libera del Consiglio dei ministri, già noto. Le notizie MIMIT fino all'11-12-2026 e le FAQ non ne parlano. Controllo 7, scadenza del 09-12-2026: la data di trasmissione non si legge, quindi resta aperto lo scarto fra il 03-12-2026 della scheda e il 09-12-2026 della copertina, già segnalato dalla chat locale. Esito «da verificare», senza dire che la delega è scaduta o prorogata. Nel Green Forum l'Italia non figura fra le autorità notificate.",
+   "fonti": [
+    "https://www.statoregioni.it/it/conferenza-unificata/sedute-2026/",
+    "https://www.camera.it/leg19/142",
+    "https://www.camera.it/leg19/682?atto=482&tipoAtto=Atto&idLegislatura=19&tab=1",
+    "https://dati.senato.it/sparql",
+    "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-202/33276",
+    "https://www.gazzettaufficiale.it/30giorni/serie_generale",
+    "https://www.mase.gov.it/portale/comunicati-stampa",
+    "https://www.mimit.gov.it/it/assistenza/domande-frequenti",
+    "https://green-forum.ec.europa.eu/packaging-and-packaging-waste-regulation-implementation_en"
+   ]
+  },
+  {
+   "id": "M-09",
+   "oggetto": "Conversione del DL 07-08-2026, n. 143 (voce chiusa)",
+   "esito": "invariato",
+   "nota": "La scheda Camera C. 3118, aggiornata al 13-12-2026, conferma la L. 05-10-2026, n. 173 (GU n. 232 del 06-10-2026). Nelle GU n. 288 e n. 289 non ci sono testi coordinati né errata corrige. Senato non letto: SPARQL HTTP 403, pagina HTTP 202 vuota.",
+   "fonti": [
+    "https://www.camera.it/leg19/126?leg=19&idDocumento=3118",
+    "https://www.gazzettaufficiale.it/30giorni/serie_generale",
+    "https://dati.senato.it/sparql"
+   ]
+  },
+  {
+   "id": "M-10",
+   "oggetto": "Decreto MIMIT di adeguamento dell'allegato II-decies del Codice del consumo",
+   "esito": "invariato",
+   "nota": "Nelle GU n. 288 e n. 289 non c'è un decreto MIMIT sull'allegato II-decies. Le notizie MIMIT fino all'11-12-2026 non ne parlano e l'elenco delle FAQ è invariato. Normattiva non segnala aggiornamenti del Codice del consumo dopo il 07-12-2026.",
+   "fonti": [
+    "https://www.gazzettaufficiale.it/30giorni/serie_generale",
+    "raccolta: MIMIT, notizie",
+    "https://www.mimit.gov.it/it/assistenza/domande-frequenti",
+    "https://www.normattiva.it"
+   ]
+  },
+  {
+   "id": "M-11",
+   "oggetto": "Omnibus IV: soglia di fatturato per il dovere di diligenza sulle batterie (art. 47 del Reg. (UE) 2023/1542)",
+   "esito": "cambiato",
+   "nota": "Fatto nuovo dell'11-12-2026: secondo l'Osservatorio legislativo il Consiglio ha adottato l'atto dopo la prima lettura del Parlamento. Lo stadio è ora «Awaiting signature of act», con il progetto di atto finale 00049/2026/LEX dell'11-12-2026. Il testo PE-CONS 49/26, letto per intero, fissa la soglia a 200 milioni di euro di fatturato netto, calcolati sull'esercizio precedente l'ultimo, con la regola del gruppo consolidato. Prevede inoltre la relazione sulla politica di diligenza entro il 18-08-2028 e poi almeno ogni 5 anni, anche consolidata nella rendicontazione della Dir. 2013/34/UE. Entra in vigore il ventesimo giorno dopo la pubblicazione (vedi la voce). Il comunicato del Consiglio non si apre (HTTP 403); il feed RSS conferma il via libera definitivo. Le SPARQL della raccolta non trovano ancora l'atto pubblicato. La voce resta aperta fino alla pubblicazione in Gazzetta UE.",
+   "fonti": [
+    "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0130(COD)",
+    "https://data.consilium.europa.eu/doc/document/PE-49-2026-INIT/en/pdf",
+    "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+    "raccolta: GUUE (SPARQL)"
+   ]
+  },
+  {
+   "id": "M-12",
+   "oggetto": "Omnibus VIII ambientale: abrogazione dell'obbligo di notifica SCIP (2025/0394(COD))",
+   "esito": "invariato",
+   "nota": "L'Osservatorio legislativo conferma il voto in plenaria il 15-12-2026 sulla relazione ENVI A10-0329/2026, senza eventi nuovi. Il feed del Consiglio fino all'11-12-2026 non riporta posizioni e le SPARQL della raccolta non trovano atti che modifichino il 32008L0098. L'obbligo SCIP resta in vigore.",
+   "fonti": [
+    "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0394(COD)",
+    "https://www.consilium.europa.eu/en/rss/pressreleases.ashx",
+    "raccolta: GUUE, atti collegati agli atti di riferimento (SPARQL)"
+   ]
+  },
+  {
+   "id": "M-13",
+   "oggetto": "CLP: adozione delle bozze di regolamenti delegati su ED, PBT e vPvB",
+   "esito": "invariato",
+   "nota": "API HYS 15632 e 17632 lette il 13-12-2026: le bozze REG_DEL_DRAFT Ares(2026)10072784 e Ares(2026)10072732 restano in fase ISC, con riscontro chiuso dal 24-11-2026 e 13 contributi ciascuna; ultima modifica il 08-12-2026. La pubblicazione REG_DEL non ha data di adozione, prevista nel secondo trimestre 2027. Le SPARQL della raccolta non trovano atti che modifichino il 32008R1272.",
+   "fonti": [
+    "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/15632",
+    "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/17632",
+    "raccolta: GUUE, atti collegati agli atti di riferimento (SPARQL)"
+   ]
+  }
+ ],
+ "fonti": [
+  {
+   "nome": "GUUE, atti nuovi (SPARQL)",
+   "esito": "letta",
+   "nota": "23 righe dalla raccolta, tutti i titoli letti. Nel dominio: 32026D2702 (voce) e 32026H06514 (voce). 32026R2703, aperto con Cellar, riguarda il repertorio EASA dell'aviazione civile ed è fuori dominio. Esclusi: PESC e misure restrittive, agricoltura e sementi, pollame, principi contabili IFRS, concentrazioni, casellari giudiziali, passaporto delle piante, franchigie per merci norvegesi trasformate."
+  },
+  {
+   "nome": "GUUE, atti collegati agli atti di riferimento (SPARQL)",
+   "esito": "letta",
+   "nota": "2 righe. 32026D2702 (base giuridica 32024R0573): voce. La rettifica 32019L0771R(04) della Dir. (UE) 2019/771 esiste solo in slovacco (SPARQL sulle lingue del 13-12-2026; Cellar 404 in italiano e in inglese): non tocca la versione italiana ed è esclusa."
+  },
+  {
+   "nome": "GUUE, atti che citano o interpretano gli atti dell'elenco 1.1 (SPARQL)",
+   "esito": "letta",
+   "nota": "6 righe. 52026PC1184 è il testo della proposta di European Product Act COM(2026) 1184, già riportata il 10-12-2026: nessun fatto nuovo. 32026H06514: voce. Esclusi i tre avvisi antidumping o antisovvenzioni (pellicola BOPA, fogli di alluminio, trimetilolpropano), senza requisiti tecnici di prodotto."
+  },
+  {
+   "nome": "Sala stampa (presscorner)",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Valutata dalla raccolta. Nella finestra: riciclaggio delle navi, European Business Wallets, green bond NGEU, DAC, tassazione del tabacco, Dombrovskis. Nulla nel dominio. European Product Act (IP/26/2738, QANDA/26/2739, SPEECH/26/2797) già riportato."
+  },
+  {
+   "nome": "DG GROW, notizie",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Ultime notizie: European Product Act (09-12-2026, già riportato) e materie prime critiche (08-12-2026). Nessuna campagna di vigilanza nuova."
+  },
+  {
+   "nome": "DG GROW, pubblicazioni",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Ultima pubblicazione: European Product Act package del 10-12-2026, già riportato. Poi relazione sulle materie prime critiche dell'08-12-2026, fuori dominio."
+  },
+  {
+   "nome": "DG ENV, notizie",
+   "esito": "letta",
+   "nota": "11-12-2026: repertori EUDR (voce), qualità dell'aria e obiettivi 2030 (fuori dominio). Blog del 10-12-2026 sul recupero del litio: nessun atto. Black mass del 09-12-2026 già riportata."
+  },
+  {
+   "nome": "Have Your Say, consultazioni",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Valutata dalla raccolta: nessuna consultazione nuova nel dominio nella finestra. 20097 (asilo) e 16918 (vino) fuori dominio. HYS 19498: 102 contributi (API letta)."
+  },
+  {
+   "nome": "PPWR, pagina di attuazione",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Cronologia e risorse invariate; fra le autorità competenti notificate non c'è l'Italia."
+  },
+  {
+   "nome": "EU Law Tracker",
+   "esito": "non letta",
+   "nota": "https://law-tracker.europa.eu/ e https://law-tracker.europa.eu/procedure/2025_130: HTTP 200 ma pagina JavaScript senza contenuto (27 kB). Gli accordi di trilogo sono stati controllati sull'Osservatorio legislativo."
+  },
+  {
+   "nome": "Parlamento europeo, notizie",
+   "esito": "letta",
+   "nota": "https://www.europarl.europa.eu/news/en risponde HTTP 202 con pagina vuota. Come seconda via è stato letto l'Osservatorio legislativo (2025/0130, 2025/0394, 2025/0395, 2025/0396, 2025/0397): adozione dell'Omnibus IV in Consiglio l'11-12-2026 (voce) e plenarie del 15-12-2026 già note."
+  },
+  {
+   "nome": "Consiglio UE, comunicati",
+   "esito": "letta",
+   "nota": "Feed RSS letto fino all'11-12-2026: «Simplification: Council greenlights new laws…» è l'adozione dell'Omnibus IV (voce). La pagina del comunicato risponde HTTP 403: è stato letto il testo PE-CONS 49/26 dal registro documenti. Il resto (fisco, Ucraina, farmaci critici, Business Wallets, metano, biologico, oneri di rete) è fuori dominio. Il forward look 14-27 dicembre è nel feed ma non è stato aperto (sito in 403)."
+  },
+  {
+   "nome": "ECHA",
+   "esito": "non letta",
+   "nota": "https://echa.europa.eu/news e https://echa.europa.eu/it/news-and-events/news-alerts/all-news: HTTP 403."
+  },
+  {
+   "nome": "Gazzetta Ufficiale, Serie generale",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Letti per intero i sommari della GU n. 288 dell'11-12-2026 e della n. 289 del 12-12-2026. Nessun atto nel dominio: boschi monumentali, moneta celebrativa, farmaci AIFA, nomina del segretario generale AGCM, ordinanze per la ricostruzione."
+  },
+  {
+   "nome": "Gazzetta Ufficiale, serie UE",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Valutata dalla raccolta: GU S2 n. 97 del 10-12-2026, con ristampe di atti dell'ottobre 2026. Con la SPARQL sui titoli risultano misure restrittive PESC (Libia, Nicaragua, Ucraina, Corea del Nord) e la nomina del presidente ESMA. La rettifica «16 dicembre 2025, n. 2643» è riportata nel feed senza indicazione dell'atto."
+  },
+  {
+   "nome": "Agenzia delle dogane (ADM)",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Circolari: nota 740600 del 04-12-2026 (pubblicata l'11-12-2026) sui contingenti tariffari, fuori dominio; la circolare 18/2026 resta sospesa. Comunicati di dicembre 2026 fino all'11-12-2026: nessuno nel dominio dopo quelli già riportati."
+  },
+  {
+   "nome": "Ministero dell'ambiente (MASE)",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Comunicati del 10, 11 e 12-12-2026 su metano, idrogeno, suolo ed ETS; notizia dell'11-12-2026 sul dissesto idrogeologico. Ultimo comunicato sugli imballaggi: 09-12-2026, già noto."
+  },
+  {
+   "nome": "MIMIT",
+   "esito": "letta",
+   "nota": "Notizie dalla raccolta fino all'11-12-2026; la pagina sul decreto macchine si è aperta al primo tentativo (voce). L'elenco delle FAQ, letto al primo tentativo, è invariato (prima voce: metrologia legale, 01-12-2026)."
+  },
+  {
+   "nome": "Governo, Consiglio dei ministri",
+   "esito": "letta",
+   "nota": "Comunicato del Consiglio dei ministri n. 202 dell'11-12-2026 letto per intero: esame definitivo del D.Lgs. di adeguamento al Reg. (UE) 2023/1230 (voce). Nessun provvedimento PPWR."
+  },
+  {
+   "nome": "Camera, atti del Governo",
+   "esito": "letta",
+   "nota": "L'elenco arriva all'AG 482 (PPWR), «In corso di esame», con assegnazioni invariate. La scheda dell'atto all'indirizzo camera.it/leg19/682 non mostra il contenuto (vedi M-08)."
+  },
+  {
+   "nome": "Camera, notizie di prima pagina",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Notizie del 9-11-2026 (decreto autotrasporto, spazio, audizioni Copasir e Difesa, comunicazioni della Presidente del Consiglio): niente su recepimenti o schemi di decreto del dominio."
+  },
+  {
+   "nome": "Senato",
+   "esito": "non letta",
+   "nota": "https://www.senato.it/attualita/in-copertina: HTTP 202 con pagina vuota. https://dati.senato.it/sparql (interrogazione sui titoli con «2025/40»): HTTP 403."
+  },
+  {
+   "nome": "Normattiva",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Ultimi aggiornamenti: 09-12-2026 (L. 214/2026 sul cinema) e 07-12-2026 (D.Lgs. 211/2026)."
+  },
+  {
+   "nome": "Ministero della salute",
+   "esito": "non letta",
+   "nota": "https://www.salute.gov.it/new/it/sezione/notizie/ e https://www.salute.gov.it/portale/news/p3_2_1.jsp: pagina di validazione anti-bot Gcore. Nella raccolta: errore ParseError sul feed dei comunicati."
+  },
+  {
+   "nome": "REACH Italia",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Ultimi contenuti: bollettino del 02-12-2026 sulle schiume antincendio senza fluoro e Reg. (UE) 2026/2530, già riportato."
+  },
+  {
+   "nome": "AGCM, comunicati",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Ultimo comunicato: PS13222 del 04-12-2026, già riportato."
+  },
+  {
+   "nome": "CONAI",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Notizia del 09-12-2026 sulla conversione del DL 177/2026, già riportata; FAQ PPWR senza data nuova."
+  },
+  {
+   "nome": "Unioncamere",
+   "esito": "letta, nulla di nuovo",
+   "nota": "L'elenco dei comunicati è senza date; i più recenti (lavoro, premi, crisi d'impresa) sono fuori dominio."
+  },
+  {
+   "nome": "Tracker EUROPEN degli atti PPWR",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Contatori invariati (30, 1, 19, 10); ultima notizia del 02-12-2026."
+  },
+  {
+   "nome": "EuroCommerce",
+   "esito": "letta, nulla di nuovo",
+   "nota": "11-12-2026: nota sui vincoli territoriali di fornitura, fuori dominio. 10-12-2026: comunicato favorevole all'European Product Act, un commento che non aggiunge criteri operativi."
+  },
+  {
+   "nome": "Cooley Product Counselor",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Ultimo articolo del 22-09-2026."
+  },
+  {
+   "nome": "HKTDC, alert normativi UE",
+   "esito": "non letta",
+   "nota": "https://api-research.hktdc.com/v1/regulatory-alerts/eu: HTTP 400, anche con i parametri page, pageSize e language."
+  },
+  {
+   "nome": "Aggiornamento Normativo",
+   "esito": "letta, nulla di nuovo",
+   "nota": "11-12-2026: formazione dei lavoratori stagionali agricoli e dati INAIL; 10-12-2026: ADR 2027 e antincendio. Nulla sui prodotti di consumo."
+  },
+  {
+   "nome": "Camera di commercio di Milano",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Ufficio stampa aggiornato al 03-12-2026: congiuntura, Finance Day, arbitrato. Nulla su vigilanza o normativa di prodotto."
+  },
+  {
+   "nome": "Laboratorio chimico della Camera di commercio di Torino (LAB-TO), home",
+   "esito": "letta, nulla di nuovo",
+   "nota": "Novità fino al 02-12-2026 (chiusura natalizia, focus del Portale etichettatura). Prossimo evento: webinar NGT in agricoltura del 26-01-2027, fuori tema."
+  },
+  {
+   "nome": "LAB-TO, eventi",
+   "esito": "letta",
+   "nota": "Eventi recenti: Green Claims (02-12-2026), Focus nazionale «Il passaporto digitale» (02-12-2026), webinar sui prodotti tessili (24 e 25-11-2026). Vedi webinar."
+  },
+  {
+   "nome": "Portale etichettatura, eventi della rete camerale",
+   "esito": "letta",
+   "nota": "Elenco letto. Le pagine evento provate per slug, «focus-nazionale-il-passaporto-digitale» e «webinar-green-claims-trasparenza-tutele-e-profili-di-responsabilita-per-le-imprese», sono vuote: slide non verificate su questo sito."
+  },
+  {
+   "nome": "Camera di commercio di Cuneo, calendario",
+   "esito": "letta",
+   "nota": "La pagina dei focus 2026, aggiornata al 04-12-2026, pubblica le slide del focus del 02-12-2026 sul passaporto digitale (due interventi)."
+  },
+  {
+   "nome": "UNICAdesk, normazione tecnica",
+   "esito": "letta",
+   "nota": "Ultimo evento: ISO 9001:2026 del 03-12-2026; prima, salute e sicurezza sul lavoro del 25-11-2026. Nessun evento futuro in elenco."
+  },
+  {
+   "nome": "Camera di commercio di Milano Monza Brianza Lodi, sicurezza, conformità, etichettatura prodotti, e pagina «Atti convegni e pubblicazioni»",
+   "esito": "letta",
+   "nota": "Lette entrambe le pagine, senza blocco Imperva in questo giro. Webinar tessili del 24-11-2026 in evidenza; la pagina «Atti convegni e pubblicazioni» è aggiornata al 21-05-2026 e non contiene slide nuove."
+  }
+ ],
+ "webinar": [
+  {
+   "titolo": "Focus nazionale. Il passaporto digitale (Reg. (UE) 2024/1781)",
+   "ente": "LAB-TO con la rete camerale del Portale etichettatura (fra cui Camera di commercio di Cuneo)",
+   "data": "02-12-2026",
+   "nota": "slide pubblicate: sì. Due interventi: introduzione al Reg. (UE) 2024/1781 (Landilex) e funzionamento del passaporto digitale (iSustainability). Pubblicate sulla pagina della Camera di Cuneo; la pagina dell'evento sul Portale etichettatura non è stata individuata.",
+   "url": "https://www.cn.camcom.it/assistenza-alle-imprese/sportello-etichettatura-sicurezza-prodotti/eventi-2026"
+  },
+  {
+   "titolo": "Webinar Green Claims. Trasparenza, tutele e profili di responsabilità per le imprese",
+   "ente": "LAB-TO",
+   "data": "02-12-2026",
+   "nota": "slide pubblicate: no (non trovate; pagina dell'evento non individuata, slug provato vuoto)",
+   "url": "https://www.lab-to.camcom.it/eventi/"
+  },
+  {
+   "titolo": "Webinar Prodotti tessili: etichettatura, sicurezza e sorveglianza del mercato",
+   "ente": "Camera di commercio di Milano Monza Brianza Lodi (Sportello etichettatura del sistema camerale lombardo)",
+   "data": "24-11-2026",
+   "nota": "slide pubblicate: no (la pagina «Atti convegni e pubblicazioni» è aggiornata al 21-05-2026)",
+   "url": "https://www.milomb.camcom.it/sicurezza-conformita-etichettatura-prodotti"
+  },
+  {
+   "titolo": "Webinar Veneto. Prodotti tessili: requisiti di etichettatura e sicurezza",
+   "ente": "LAB-TO con la rete camerale (Veneto)",
+   "data": "25-11-2026",
+   "nota": "slide pubblicate: no (pagina dell'evento non individuata)",
+   "url": "https://www.lab-to.camcom.it/eventi/"
+  },
+  {
+   "titolo": "La nuova UNI EN ISO 9001:2026: cosa cambia per le imprese",
+   "ente": "Unioncamere e UNI (UNICAdesk, Dintec)",
+   "data": "03-12-2026",
+   "nota": "slide pubblicate: no",
+   "url": "https://unicadesk.camcom.it/eventi"
+  }
+ ],
+ "fonti_proposte": [],
+ "ricerche": [],
+ "note_fonti": [
+  "Consiglio UE: il comunicato dell'11-12-2026 sull'Omnibus IV (https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation/) risponde HTTP 403. Letti il feed RSS e il testo PE-CONS 49/26 su data.consilium.europa.eu.",
+  "Conferenza unificata: https://www.statoregioni.it/it/conferenza-unificata/sedute-2026/ e https://www.statoregioni.it/it/conferenza-unificata/ rispondono HTTP 503 (M-08, controllo 1 non eseguito).",
+  "Camera: la scheda dell'AG 482 (https://www.camera.it/leg19/682?atto=482&tipoAtto=Atto&idLegislatura=19&tab=1 e variante con leg=19) mostra solo la cornice della sezione. Data di trasmissione e dossier non letti: da leggere dal browser della chat locale.",
+  "Senato: https://www.senato.it/attualita/in-copertina risponde HTTP 202 vuoto e https://dati.senato.it/sparql HTTP 403.",
+  "ECHA: https://echa.europa.eu/news e https://echa.europa.eu/it/news-and-events/news-alerts/all-news rispondono HTTP 403.",
+  "Parlamento europeo: https://www.europarl.europa.eu/news/en risponde HTTP 202 vuoto (seconda via: Osservatorio legislativo, letto).",
+  "EU Law Tracker: pagine JavaScript senza contenuto leggibile (home e /procedure/2025_130).",
+  "Ministero della salute: validazione anti-bot Gcore su due indirizzi; nella raccolta, errore ParseError sul feed dei comunicati.",
+  "HKTDC: l'API https://api-research.hktdc.com/v1/regulatory-alerts/eu risponde HTTP 400 anche con parametri.",
+  "Portale etichettatura: pagine evento provate per slug vuote (focus passaporto digitale, webinar Green Claims). La chat locale può individuare gli indirizzi esatti delle pagine LAB-TO.",
+  "Rettifica 32019L0771R(04) (Dir. (UE) 2019/771): esiste solo in slovacco secondo la SPARQL sulle lingue; esclusa perché non tocca la versione italiana, non è in attesa di testo.",
+  "Raccolta, prova del feed EUR-Lex: HTTP 200, 69477 byte (dato per la chat locale, che legge i feed RSS di EUR-Lex).",
+  "Commissione, notizie (raccolta): la notizia DG TAXUD del 10-12-2026 sull'adesione di Norvegia e Islanda alla piattaforma comune CBAM è fuori finestra e riguarda solo l'organizzazione degli acquisti della piattaforma. Non è stata ritenuta una voce."
+ ],
+ "autoverifica": "Sezioni della raccolta esaminate: 11 su 11. Fonti fisse con esito: 40 su 40 (35 lette, 5 non lette: EU Law Tracker, ECHA, Senato, Ministero della salute, HKTDC). Monitoraggi: 12 su 12. Controlli non eseguiti: M-08 controllo 1 (Conferenza unificata, HTTP 503); M-08 controllo 2, solo in parte (scheda AG 482 e dossier non visualizzabili, Senato in 403 e 202 vuoto); M-09 dati del Senato (HTTP 403).",
+ "generato_alle_utc": "2026-12-13T05:07:49+00:00",
+ "modello": "claude-opus-5-5",
+ "costo_stimato_dollari": 3.559
+}
