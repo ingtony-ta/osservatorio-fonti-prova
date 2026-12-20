@@ -1,23 +1,13 @@
 {
- "finestra_da": "2026-12-16",
- "finestra_al": "2026-12-17",
- "sparql_da": "2026-12-09",
- "eseguita_alle_utc": "2026-12-18T17:57:39+00:00",
+ "finestra_da": "2026-12-18",
+ "finestra_al": "2026-12-19",
+ "sparql_da": "2026-12-11",
+ "eseguita_alle_utc": "2026-12-20T17:35:28+00:00",
  "errori": [
   "Ministero della salute, comunicati: ParseError: syntax error: line 1, column 0"
  ],
  "sezioni": {
   "GUUE, atti nuovi (SPARQL)": [
-   {
-    "celex": "32026R2809",
-    "date": "2026-12-17",
-    "title": "Regolamento di esecuzione (UE) 2026/2809 della Commissione, del 17 dicembre 2026, recante modifica del regolamento di esecuzione (UE) 2025/1330 della Commissione che istituisce un dazio antidumping definitivo e riscuote definitivamente il dazio provvisorio sulle importazioni di lisina originaria della Repubblica popolare cinese"
-   },
-   {
-    "celex": "32026R2819",
-    "date": "2026-12-17",
-    "title": "Regolamento di esecuzione (UE) 2026/2819 della Commissione, del 17 dicembre 2026, relativo alla ripartizione dei contingenti tariffari aperti a norma del regolamento (UE) 2026/1384 del Parlamento europeo e del Consiglio, che affronta gli effetti negativi sul commercio derivanti dalla sovracapacità globale nel mercato siderurgico dell’Unione e modifica il regolamento (UE) 2020/2170, che modifica il regolamento di esecuzione (UE) 2026/1930 della Commissione e abroga il regolamento di esecuzione (UE) 2026/1457 della Commissione"
-   },
    {
     "celex": "32026D2848",
     "date": "2026-12-17",
@@ -69,29 +59,14 @@
     "title": "Regolamento di esecuzione (UE) 2026/2829 del Consiglio, del 17 dicembre 2026, che attua il regolamento (UE) n. 269/2014, concernente misure restrittive relative ad azioni che compromettono o minacciano l’integrità territoriale, la sovranità e l’indipendenza dell’Ucraina"
    },
    {
-    "celex": "32026D2752",
-    "date": "2026-12-16",
-    "title": "Decisione di esecuzione (UE) 2026/2752 della Commissione, del 16 dicembre 2026, che stabilisce le modalità di applicazione della direttiva (UE) 2016/2284 del Parlamento europeo e del Consiglio per quanto riguarda il formato comune per i programmi nazionali di controllo dell’inquinamento atmosferico e che abroga la decisione di esecuzione (UE) 2018/1522 della Commissione"
+    "celex": "32026R2809",
+    "date": "2026-12-17",
+    "title": "Regolamento di esecuzione (UE) 2026/2809 della Commissione, del 17 dicembre 2026, recante modifica del regolamento di esecuzione (UE) 2025/1330 della Commissione che istituisce un dazio antidumping definitivo e riscuote definitivamente il dazio provvisorio sulle importazioni di lisina originaria della Repubblica popolare cinese"
    },
    {
-    "celex": "32026D2805",
-    "date": "2026-12-16",
-    "title": "Decisione di esecuzione (UE) 2026/2805 della Commissione, del 16 dicembre 2026, recante disposizioni di attuazione della direttiva (UE) 2024/2881 del Parlamento europeo e del Consiglio per quanto riguarda lo scambio reciproco e la comunicazione di informazioni sulla qualità dell’aria ambiente"
-   },
-   {
-    "celex": "32026R2820",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2820 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2019/2072 per quanto riguarda le misure volte a prevenire l’ingresso e la diffusione nel territorio dell’Unione di Resseliella citrifrugis, Chrysobothris femorata, Chrysobothris mali, Citripestis sagittiferella e Begomovirus e per quanto concerne il nome di Dendroctonus micans (Kugelann), e che modifica il regolamento di esecuzione (UE) 2022/1941 per quanto riguarda Resseliella citrifrugis"
-   },
-   {
-    "celex": "32026R2719",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2719 della Commissione, del 16 dicembre 2026, recante modalità di applicazione del regolamento (UE) 2026/1395 del Parlamento europeo e del Consiglio per quanto riguarda la sospensione per gli anni 2027-2029 di talune preferenze tariffarie concesse ad alcuni paesi beneficiari dell'SPG"
-   },
-   {
-    "celex": "32026R2825",
-    "date": "2026-12-16",
-    "title": "Regolamento (UE) 2026/2825 del Parlamento europeo e del Consiglio, del 16 dicembre 2026, che modifica il regolamento (UE) 2024/1787, sulla riduzione delle emissioni di metano nel settore dell’energia per quanto riguarda il rinvio di determinati obblighi (Testo rilevante ai fini del SEE)"
+    "celex": "32026R2819",
+    "date": "2026-12-17",
+    "title": "Regolamento di esecuzione (UE) 2026/2819 della Commissione, del 17 dicembre 2026, relativo alla ripartizione dei contingenti tariffari aperti a norma del regolamento (UE) 2026/1384 del Parlamento europeo e del Consiglio, che affronta gli effetti negativi sul commercio derivanti dalla sovracapacità globale nel mercato siderurgico dell’Unione e modifica il regolamento (UE) 2020/2170, che modifica il regolamento di esecuzione (UE) 2026/1930 della Commissione e abroga il regolamento di esecuzione (UE) 2026/1457 della Commissione"
    },
    {
     "celex": "32026R2754",
@@ -214,19 +189,29 @@
     "title": "Decisione (UE) 2026/2855 del Consiglio Europeo, del 16 dicembre 2026, recante nomina di un membro del comitato esecutivo della Banca centrale europea"
    },
    {
-    "celex": "32026R2737",
-    "date": "2026-12-15",
-    "title": "Regolamento di esecuzione (UE) 2026/2737 della Commissione, del 15 dicembre 2026, che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali"
+    "celex": "32026D2752",
+    "date": "2026-12-16",
+    "title": "Decisione di esecuzione (UE) 2026/2752 della Commissione, del 16 dicembre 2026, che stabilisce le modalità di applicazione della direttiva (UE) 2016/2284 del Parlamento europeo e del Consiglio per quanto riguarda il formato comune per i programmi nazionali di controllo dell’inquinamento atmosferico e che abroga la decisione di esecuzione (UE) 2018/1522 della Commissione"
    },
    {
-    "celex": "32026R2823",
-    "date": "2026-12-15",
-    "title": "Regolamento di esecuzione (UE) 2026/2823 della Commissione, del 15 dicembre 2026, che vieta le operazioni di pesca dell’ippoglosso nero nelle acque norvegesi delle zone 1 e 2 ai pescherecci battenti bandiera di uno Stato membro dell’Unione europea, nonché la pesca di detto stock senza peschereccio in tali zone"
+    "celex": "32026D2805",
+    "date": "2026-12-16",
+    "title": "Decisione di esecuzione (UE) 2026/2805 della Commissione, del 16 dicembre 2026, recante disposizioni di attuazione della direttiva (UE) 2024/2881 del Parlamento europeo e del Consiglio per quanto riguarda lo scambio reciproco e la comunicazione di informazioni sulla qualità dell’aria ambiente"
    },
    {
-    "celex": "32026M12681",
-    "date": "2026-12-15",
-    "title": "Decisione della Commissione, del 15/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12681 - AP / ODIDO NETHERLANDS) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
+    "celex": "32026R2820",
+    "date": "2026-12-16",
+    "title": "Regolamento di esecuzione (UE) 2026/2820 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2019/2072 per quanto riguarda le misure volte a prevenire l’ingresso e la diffusione nel territorio dell’Unione di Resseliella citrifrugis, Chrysobothris femorata, Chrysobothris mali, Citripestis sagittiferella e Begomovirus e per quanto concerne il nome di Dendroctonus micans (Kugelann), e che modifica il regolamento di esecuzione (UE) 2022/1941 per quanto riguarda Resseliella citrifrugis"
+   },
+   {
+    "celex": "32026R2719",
+    "date": "2026-12-16",
+    "title": "Regolamento di esecuzione (UE) 2026/2719 della Commissione, del 16 dicembre 2026, recante modalità di applicazione del regolamento (UE) 2026/1395 del Parlamento europeo e del Consiglio per quanto riguarda la sospensione per gli anni 2027-2029 di talune preferenze tariffarie concesse ad alcuni paesi beneficiari dell'SPG"
+   },
+   {
+    "celex": "32026R2825",
+    "date": "2026-12-16",
+    "title": "Regolamento (UE) 2026/2825 del Parlamento europeo e del Consiglio, del 16 dicembre 2026, che modifica il regolamento (UE) 2024/1787, sulla riduzione delle emissioni di metano nel settore dell’energia per quanto riguarda il rinvio di determinati obblighi (Testo rilevante ai fini del SEE)"
    },
    {
     "celex": "32026D2708",
@@ -234,44 +219,19 @@
     "title": "Decisione (PESC) 2026/2708 del comitato politico e di sicurezza, del 15 dicembre 2026, relativa alla nomina del capo del pilastro militare della missione di sostegno dell’Unione europea in Libano (EUSM Libano) (EUSM Libano/2/2026)"
    },
    {
-    "celex": "32026L2727",
-    "date": "2026-12-14",
-    "title": "Direttiva (UE) 2026/2727 del Consiglio, del 14 dicembre 2026, che modifica la direttiva (UE) 2015/637, sulle misure di coordinamento e cooperazione per facilitare la tutela consolare dei cittadini dell’Unione non rappresentati nei paesi terzi, e la direttiva (UE) 2019/997, che istituisce un documento di viaggio provvisorio dell’UE"
+    "celex": "32026R2737",
+    "date": "2026-12-15",
+    "title": "Regolamento di esecuzione (UE) 2026/2737 della Commissione, del 15 dicembre 2026, che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali"
    },
    {
-    "celex": "32026R2769",
-    "date": "2026-12-14",
-    "title": "Regolamento di esecuzione (UE) 2026/2769 della Commissione, del 14 dicembre 2026, che istituisce un dazio antidumping definitivo sulle importazioni di determinati alcoli polivinilici originari della Repubblica popolare cinese in seguito a un riesame in previsione della scadenza a norma dell’articolo 11, paragrafo 2, del regolamento (UE) 2016/1036 del Parlamento europeo e del Consiglio"
+    "celex": "32026M12681",
+    "date": "2026-12-15",
+    "title": "Decisione della Commissione, del 15/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12681 - AP / ODIDO NETHERLANDS) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
    },
    {
-    "celex": "32026D2808",
-    "date": "2026-12-14",
-    "title": "Decisione (UE) 2026/2808 del Consiglio, del 14 dicembre 2026, che autorizza la Commissione europea a partecipare, a nome dell’Unione, ai negoziati in sede di Nazioni Unite per un accordo internazionale sulla protezione delle persone in caso di catastrofe"
-   },
-   {
-    "celex": "32026R2780",
-    "date": "2026-12-14",
-    "title": "Regolamento di esecuzione (UE) 2026/2780 della Commissione, del 14 dicembre 2026, che stabilisce le specifiche tecniche e gli altri requisiti tecnici per il sistema informatico decentrato, di cui all’articolo 25 del regolamento (UE) 2024/3011 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2742",
-    "date": "2026-12-14",
-    "title": "Decisione di esecuzione (UE) 2026/2742 della Commissione, del 14 dicembre 2026, relativa all'autorizzazione all'immissione sul mercato dell'Unione di alcuni dispositivi medici fabbricati da Andocor NV a norma del regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026D2803",
-    "date": "2026-12-14",
-    "title": "Decisione di esecuzione (UE) 2026/2803 della Commissione, del 14 dicembre 2026, che modifica la decisione di esecuzione (UE) 2026/582 relativa ad alcune misure di emergenza contro l'afta epizootica a Cipro [notificata con il numero C(2026) 9463]"
-   },
-   {
-    "celex": "32026D06665",
-    "date": "2026-12-14",
-    "title": "Decisione dell’Ufficio di presidenza del Parlamento europeo, del 14 dicembre 2026, recante modifica delle misure di attuazione dello statuto dei deputati al Parlamento europeo"
-   },
-   {
-    "celex": "32026M12642",
-    "date": "2026-12-14",
-    "title": "Decisione della Commissione, del 14/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12642 - TD SYNNEX / BLUESTAR) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
+    "celex": "32026R2823",
+    "date": "2026-12-15",
+    "title": "Regolamento di esecuzione (UE) 2026/2823 della Commissione, del 15 dicembre 2026, che vieta le operazioni di pesca dell’ippoglosso nero nelle acque norvegesi delle zone 1 e 2 ai pescherecci battenti bandiera di uno Stato membro dell’Unione europea, nonché la pesca di detto stock senza peschereccio in tali zone"
    },
    {
     "celex": "32026R2748",
@@ -394,14 +354,44 @@
     "title": "Regolamento (PESC) 2026/2796 del Consiglio, del 14 dicembre 2026, relativo a misure restrittive atte a fronteggiare le gravi minacce derivanti da determinati atti o politiche di natura organizzata che hanno origine al di fuori dell'Unione europea"
    },
    {
-    "celex": "32026H06634",
-    "date": "2026-12-11",
-    "title": "Raccomandazione del Consiglio, dell’11 dicembre 2026, che consente al Portogallo di deviare rispetto ai tassi massimi di crescita della spesa netta stabiliti dal Consiglio a norma del regolamento (UE) 2024/1263 (Attivazione della clausola di salvaguardia nazionale)"
+    "celex": "32026L2727",
+    "date": "2026-12-14",
+    "title": "Direttiva (UE) 2026/2727 del Consiglio, del 14 dicembre 2026, che modifica la direttiva (UE) 2015/637, sulle misure di coordinamento e cooperazione per facilitare la tutela consolare dei cittadini dell’Unione non rappresentati nei paesi terzi, e la direttiva (UE) 2019/997, che istituisce un documento di viaggio provvisorio dell’UE"
    },
    {
-    "celex": "32026D2811",
-    "date": "2026-12-11",
-    "title": "Decisione (UE) 2026/2811 del Consiglio, del l'11 dicembre 2026, relativa alla posizione da adottare a nome dell’Unione europea in sede di comitato di partenariato istituito dall’accordo di partenariato globale e rafforzato tra l’Unione europea e la Comunità europea dell’energia atomica e i loro Stati membri, da una parte, e la Repubblica d’Armenia, dall’altra, in merito alla sostituzione dell’elenco di persone disposte e atte ad esercitare la funzione di arbitro"
+    "celex": "32026R2769",
+    "date": "2026-12-14",
+    "title": "Regolamento di esecuzione (UE) 2026/2769 della Commissione, del 14 dicembre 2026, che istituisce un dazio antidumping definitivo sulle importazioni di determinati alcoli polivinilici originari della Repubblica popolare cinese in seguito a un riesame in previsione della scadenza a norma dell’articolo 11, paragrafo 2, del regolamento (UE) 2016/1036 del Parlamento europeo e del Consiglio"
+   },
+   {
+    "celex": "32026D2808",
+    "date": "2026-12-14",
+    "title": "Decisione (UE) 2026/2808 del Consiglio, del 14 dicembre 2026, che autorizza la Commissione europea a partecipare, a nome dell’Unione, ai negoziati in sede di Nazioni Unite per un accordo internazionale sulla protezione delle persone in caso di catastrofe"
+   },
+   {
+    "celex": "32026R2780",
+    "date": "2026-12-14",
+    "title": "Regolamento di esecuzione (UE) 2026/2780 della Commissione, del 14 dicembre 2026, che stabilisce le specifiche tecniche e gli altri requisiti tecnici per il sistema informatico decentrato, di cui all’articolo 25 del regolamento (UE) 2024/3011 del Parlamento europeo e del Consiglio"
+   },
+   {
+    "celex": "32026M12642",
+    "date": "2026-12-14",
+    "title": "Decisione della Commissione, del 14/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12642 - TD SYNNEX / BLUESTAR) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
+   },
+   {
+    "celex": "32026D2742",
+    "date": "2026-12-14",
+    "title": "Decisione di esecuzione (UE) 2026/2742 della Commissione, del 14 dicembre 2026, relativa all'autorizzazione all'immissione sul mercato dell'Unione di alcuni dispositivi medici fabbricati da Andocor NV a norma del regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio"
+   },
+   {
+    "celex": "32026D2803",
+    "date": "2026-12-14",
+    "title": "Decisione di esecuzione (UE) 2026/2803 della Commissione, del 14 dicembre 2026, che modifica la decisione di esecuzione (UE) 2026/582 relativa ad alcune misure di emergenza contro l'afta epizootica a Cipro [notificata con il numero C(2026) 9463]"
+   },
+   {
+    "celex": "32026D06665",
+    "date": "2026-12-14",
+    "title": "Decisione dell’Ufficio di presidenza del Parlamento europeo, del 14 dicembre 2026, recante modifica delle misure di attuazione dello statuto dei deputati al Parlamento europeo"
    },
    {
     "celex": "32026R2713",
@@ -449,104 +439,14 @@
     "title": "Decisione (UE) 2026/2783 del Consiglio, dell'11 dicembre 2026, che modifica la decisione 1999/70/CE relativa alla nomina dei revisori esterni delle banche centrali nazionali, per quanto riguarda il revisore esterno della Bank of Greece"
    },
    {
-    "celex": "32026D2729",
-    "date": "2026-12-10",
-    "title": "Decisione di esecuzione (PESC) 2026/2729 del Consiglio, del 10 dicembre 2026, che attua la decisione 2010/788/PESC concernente misure restrittive in considerazione della situazione nella Repubblica democratica del Congo"
+    "celex": "32026D2811",
+    "date": "2026-12-11",
+    "title": "Decisione (UE) 2026/2811 del Consiglio, del l'11 dicembre 2026, relativa alla posizione da adottare a nome dell’Unione europea in sede di comitato di partenariato istituito dall’accordo di partenariato globale e rafforzato tra l’Unione europea e la Comunità europea dell’energia atomica e i loro Stati membri, da una parte, e la Repubblica d’Armenia, dall’altra, in merito alla sostituzione dell’elenco di persone disposte e atte ad esercitare la funzione di arbitro"
    },
    {
-    "celex": "32026D06641",
-    "date": "2026-12-10",
-    "title": "Decisione del Consiglio, del 10 dicembre 2026, relativa alla sostituzione di un supplente del comitato consultivo per la sicurezza e la salute sul luogo di lavoro per la Finlandia"
-   },
-   {
-    "celex": "32026D06639",
-    "date": "2026-12-10",
-    "title": "Decisione del Consiglio, del 10 dicembre 2026, relativa alla sostituzione di un membro del consiglio di amministrazione dell'Istituto europeo per l'uguaglianza di genere per il Portogallo"
-   },
-   {
-    "celex": "32026M12531",
-    "date": "2026-12-10",
-    "title": "Decisione della Commissione, del 10/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12531 - MUBADALA CAPITAL / PIERRE ET VACANCES) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
-   },
-   {
-    "celex": "32026R2730",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2730 del Consiglio, del 10 dicembre 2026, che attua il regolamento (CE) n. 1183/2005 concernente misure restrittive in considerazione della situazione nella Repubblica democratica del Congo"
-   },
-   {
-    "celex": "32026D2731",
-    "date": "2026-12-10",
-    "title": "Decisione (PESC) 2026/2731 del Consiglio, del 10 dicembre 2026, che modifica la decisione 2010/788/PESC concernente misure restrittive in considerazione della situazione nella Repubblica democratica del Congo"
-   },
-   {
-    "celex": "32026R2739",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2739 della Commissione, del 10 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2024/2746 recante modalità di applicazione del regolamento (CE) n. 1217/2009 del Consiglio relativo all’istituzione della rete d’informazione sulla sostenibilità agricola, e che abroga il regolamento di esecuzione (UE) 2015/220 della Commissione"
-   },
-   {
-    "celex": "32026D2702",
-    "date": "2026-12-10",
-    "title": "Decisione di esecuzione (UE) 2026/2702 della Commissione, del 10 dicembre 2026, che autorizza, a norma dell’articolo 22, paragrafo 4, del regolamento (UE) 2024/573 del Parlamento europeo e del Consiglio sui gas fluorurati a effetto serra, l’esportazione di determinate scorte di pompe di calore fisse contenenti gas fluorurati a effetto serra [notificata con il numero C(2026)8836]"
-   },
-   {
-    "celex": "32026R2779",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2779 della Commissione, del 10 dicembre 2026, che modifica gli allegati V, XIV e XV del regolamento di esecuzione (UE) 2021/404 per quanto riguarda le voci relative al Canada, al Giappone, al Regno Unito e agli Stati Uniti negli elenchi di paesi terzi, territori o loro zone da cui è autorizzato l'ingresso nell'Unione di partite di pollame e materiale germinale di pollame, di carni fresche di pollame e selvaggina da penna e di prodotti a base di carne ottenuti da pollame"
-   },
-   {
-    "celex": "32026D2734",
-    "date": "2026-12-10",
-    "title": "Decisione (PESC) 2026/2734 del Consiglio, del 10 dicembre 2026, che modifica la decisione (PESC) 2017/1775 concernente misure restrittive in considerazione della situazione in Mali"
-   },
-   {
-    "celex": "32026R2706",
-    "date": "2026-12-10",
-    "title": "Regolamento (UE) 2026/2706 della Commissione, del 10 dicembre 2026, che modifica il regolamento (UE) 2023/1803 per quanto riguarda il Principio contabile internazionale n. 21, l’International Financial Reporting Standard 19 e il Principio contabile internazionale n. 29"
-   },
-   {
-    "celex": "32026R2703",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2703 della Commissione, del 10 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2023/2117 per quanto riguarda la diffusione delle informazioni e l’elenco degli elementi di informazione per il repertorio"
-   },
-   {
-    "celex": "32026R2740",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2740 del Consiglio, del 10 dicembre 2026, che attua l’articolo 12, paragrafo 1, del regolamento (UE) 2017/1770 concernente misure restrittive in considerazione della situazione in Mali"
-   },
-   {
-    "celex": "32026R2766",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2766 della Commissione, del 10 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2025/1706 per quanto riguarda i fattori di utilizzo per i veicoli ibridi elettrici a ricarica esterna"
-   },
-   {
-    "celex": "32026R2791",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2791 della Commissione, del 10 dicembre 2026, che modifica il regolamento (CE) n. 474/2006 per quanto riguarda l'elenco dei vettori aerei soggetti a divieto operativo o a restrizioni operative all'interno dell'Unione"
-   },
-   {
-    "celex": "32026D2746",
-    "date": "2026-12-10",
-    "title": "Decisione di esecuzione (UE) 2026/2746 della Commissione, del 10 dicembre 2026, che modifica la decisione di esecuzione (UE) 2026/820 relativa ad alcune misure di emergenza contro l’afta epizootica in Grecia [notificata con il numero C(2026)9263]"
-   },
-   {
-    "celex": "32026R2790",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2790 della Commissione, del 10 dicembre 2026, che vieta le operazioni di pesca dell’eglefino nelle acque norvegesi delle zone 1 e 2 ai pescherecci battenti bandiera di uno Stato membro dell’Unione europea e la pesca di detto stock senza peschereccio in tali zone"
-   },
-   {
-    "celex": "32026D2738",
-    "date": "2026-12-10",
-    "title": "Decisione (UE) 2026/2738 della Commissione, del 10 dicembre 2026, relativa alla coerenza degli obiettivi prestazionali inclusi nel progetto rivisto di piano di miglioramento delle prestazioni presentato dalla Slovacchia a norma del regolamento (CE) n. 549/2004 del Parlamento europeo e del Consiglio con gli obiettivi prestazionali a livello dell'Unione per il quarto periodo di riferimento del sistema di prestazioni e di tariffazione nel cielo unico europeo [notificata con il numero C(2026) 8837]"
-   },
-   {
-    "celex": "32026R2792",
-    "date": "2026-12-10",
-    "title": "Regolamento di esecuzione (UE) 2026/2792 della Commissione, del 10 dicembre 2026, recante iscrizione dell’indicazione geografica Гатачки кајмак из мјешине / Gatački kajmak iz mješine (DOP) nel registro dell’Unione delle indicazioni geografiche a norma del regolamento (UE) 2024/1143 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026M12697",
-    "date": "2026-12-09",
-    "title": "Decisione della Commissione, del 09/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12697 - LBG / APOLLO FUNDS / FERNANDO GROUP) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
+    "celex": "32026H06634",
+    "date": "2026-12-11",
+    "title": "Raccomandazione del Consiglio, dell’11 dicembre 2026, che consente al Portogallo di deviare rispetto ai tassi massimi di crescita della spesa netta stabiliti dal Consiglio a norma del regolamento (UE) 2024/1263 (Attivazione della clausola di salvaguardia nazionale)"
    }
   ],
   "GUUE, atti collegati agli atti di riferimento (SPARQL)": [
@@ -555,12 +455,6 @@
     "date": "2026-12-16",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_amends_resource_legal",
     "target": "32006R1907"
-   },
-   {
-    "celex": "32026R2737",
-    "date": "2026-12-15",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32008L0098"
    },
    {
     "celex": "32026R2754",
@@ -573,6 +467,12 @@
     "date": "2026-12-17",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
     "target": "32006R1907"
+   },
+   {
+    "celex": "32026R2737",
+    "date": "2026-12-15",
+    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
+    "target": "32008L0098"
    },
    {
     "celex": "32026R2712",
@@ -593,24 +493,6 @@
     "target": "32012R0528"
    },
    {
-    "celex": "32026D2702",
-    "date": "2026-12-10",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32024R0573"
-   },
-   {
-    "celex": "32026D2742",
-    "date": "2026-12-14",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32017R0745"
-   },
-   {
-    "celex": "32019L0771R(04)",
-    "date": "2026-12-10",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
-    "target": "32019L0771"
-   },
-   {
     "celex": "32023R1230R(07)",
     "date": "2026-12-15",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
@@ -621,6 +503,12 @@
     "date": "2026-12-15",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
     "target": "32022R2065"
+   },
+   {
+    "celex": "32026D2742",
+    "date": "2026-12-14",
+    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
+    "target": "32017R0745"
    }
   ],
   "GUUE, atti che citano o interpretano gli atti di riferimento (SPARQL)": [
@@ -649,10 +537,10 @@
     "titolo": "Avviso di apertura di un procedimento antidumping riguardante le importazioni di politetrametilene-glicol-etere (PTMEG) originario della Repubblica popolare cinese, di Taiwan e del Vietnam"
    },
    {
-    "celex": "52026DC0685",
+    "celex": "32026D2770",
     "date": "2026-12-16",
-    "atti": "32024R1689",
-    "titolo": ""
+    "atti": "32014L0053",
+    "titolo": "Decisione di esecuzione (UE) 2026/2770 della Commissione, del 16 dicembre 2026, che modifica la decisione di esecuzione (UE) 2022/2191 per quanto riguarda le norme armonizzate per gli apparati e le antenne per sistemi multi-punto, i dispositivi a corto raggio, le apparecchiature terrestri per la navigazione aerea, i radar per navigazione e le telecomunicazioni digitali cordless migliorate"
    },
    {
     "celex": "52026XC06570",
@@ -661,39 +549,9 @@
     "titolo": "Avviso di apertura di un riesame in previsione della scadenza delle misure antidumping applicabili alle importazioni di determinate torri eoliche industriali in acciaio originarie della Repubblica popolare cinese"
    },
    {
-    "celex": "32026D2770",
+    "celex": "52026DC0685",
     "date": "2026-12-16",
-    "atti": "32014L0053",
-    "titolo": "Decisione di esecuzione (UE) 2026/2770 della Commissione, del 16 dicembre 2026, che modifica la decisione di esecuzione (UE) 2022/2191 per quanto riguarda le norme armonizzate per gli apparati e le antenne per sistemi multi-punto, i dispositivi a corto raggio, le apparecchiature terrestri per la navigazione aerea, i radar per navigazione e le telecomunicazioni digitali cordless migliorate"
-   },
-   {
-    "celex": "52026PC1164",
-    "date": "2026-12-15",
-    "atti": "32008L0098",
-    "titolo": ""
-   },
-   {
-    "celex": "52026PC1190",
-    "date": "2026-12-15",
     "atti": "32024R1689",
-    "titolo": ""
-   },
-   {
-    "celex": "32026R2737",
-    "date": "2026-12-15",
-    "atti": "32004R1935 32006R1907 32008R0765 32008R1272 32019L0904",
-    "titolo": "Regolamento di esecuzione (UE) 2026/2737 della Commissione, del 15 dicembre 2026, che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali"
-   },
-   {
-    "celex": "52026PC1163",
-    "date": "2026-12-15",
-    "atti": "32008L0098 32017R0745 32024R1781",
-    "titolo": ""
-   },
-   {
-    "celex": "52026DC1161",
-    "date": "2026-12-15",
-    "atti": "32008L0098 32023R1542 32024R1781 32025R0040",
     "titolo": ""
    },
    {
@@ -709,10 +567,34 @@
     "titolo": ""
    },
    {
-    "celex": "52026PC0664",
-    "date": "2026-12-14",
+    "celex": "52026PC1164",
+    "date": "2026-12-15",
+    "atti": "32008L0098",
+    "titolo": ""
+   },
+   {
+    "celex": "32026R2737",
+    "date": "2026-12-15",
+    "atti": "32004R1935 32006R1907 32008R0765 32008R1272 32019L0904",
+    "titolo": "Regolamento di esecuzione (UE) 2026/2737 della Commissione, del 15 dicembre 2026, che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali"
+   },
+   {
+    "celex": "52026DC1161",
+    "date": "2026-12-15",
+    "atti": "32008L0098 32023R1542 32024R1781 32025R0040",
+    "titolo": ""
+   },
+   {
+    "celex": "52026PC1163",
+    "date": "2026-12-15",
+    "atti": "32008L0098 32017R0745 32024R1781",
+    "titolo": ""
+   },
+   {
+    "celex": "52026PC1190",
+    "date": "2026-12-15",
     "atti": "32024R1689",
-    "titolo": "Proposta di REGOLAMENTO DEL PARLAMENTO EUROPEO E DEL CONSIGLIO che modifica il regolamento (CE) n. 184/2005 per quanto riguarda l'allineamento alle norme statistiche internazionali rivedute, l'accesso ai dati amministrativi, la riservatezza e la proiezione a ritroso"
+    "titolo": ""
    },
    {
     "celex": "32026R2796",
@@ -733,16 +615,16 @@
     "titolo": "Regolamento di esecuzione (UE) 2026/2769 della Commissione, del 14 dicembre 2026, che istituisce un dazio antidumping definitivo sulle importazioni di determinati alcoli polivinilici originari della Repubblica popolare cinese in seguito a un riesame in previsione della scadenza a norma dell’articolo 11, paragrafo 2, del regolamento (UE) 2016/1036 del Parlamento europeo e del Consiglio"
    },
    {
+    "celex": "52026PC0664",
+    "date": "2026-12-14",
+    "atti": "32024R1689",
+    "titolo": "Proposta di REGOLAMENTO DEL PARLAMENTO EUROPEO E DEL CONSIGLIO che modifica il regolamento (CE) n. 184/2005 per quanto riguarda l'allineamento alle norme statistiche internazionali rivedute, l'accesso ai dati amministrativi, la riservatezza e la proiezione a ritroso"
+   },
+   {
     "celex": "32026R2713",
     "date": "2026-12-11",
     "atti": "32013R0952",
     "titolo": "Regolamento di esecuzione (UE) 2026/2713 della Commissione, dell’11 dicembre 2026, che reistituisce un dazio antidumping definitivo sulle importazioni di determinati alcoli polivinilici originari della Repubblica popolare cinese a seguito della sentenza della Corte di giustizia dell’Unione europea del 3 settembre 2026 nella causa C-319/24 P"
-   },
-   {
-    "celex": "32026D2716",
-    "date": "2026-12-11",
-    "atti": "32009L0048",
-    "titolo": "Decisione di esecuzione (UE) 2026/2716 della Commissione, dell’11 dicembre 2026, che modifica la decisione di esecuzione (UE) 2023/740 per quanto riguarda le norme armonizzate per le proprietà meccaniche e fisiche, l’infiammabilità, i giochi chimici (set) esclusi i set sperimentali, le pitture a dito, i giocattoli di attività per uso domestico, i trampolini per uso domestico e la sicurezza microbiologica dei giocattoli contenenti mezzi acquosi accessibili"
    },
    {
     "celex": "52026XC06520",
@@ -751,19 +633,29 @@
     "titolo": "Avviso di apertura di un procedimento antidumping relativo alle importazioni di pellicola di poliammide orientata biassialmente (BOPA) originaria della Repubblica popolare cinese e della Repubblica del Perù"
    },
    {
-    "celex": "52026PC1184",
-    "date": "2026-12-10",
-    "atti": "32008L0098 32008R1272 32009L0125 32009R1223 32011L0065 32014L0030 32014L0035 32014L0053 32014L0068 32017R0745 32017R1369 32019R0515 32022R2065 32024L1799 32024R2847 32025R0040",
-    "titolo": ""
-   },
-   {
-    "celex": "52026XC06412",
-    "date": "2026-12-09",
-    "atti": "32013R0952",
-    "titolo": "Avviso di apertura di un riesame in previsione della scadenza delle misure antisovvenzioni applicabili alle importazioni di fogli e nastri sottili di alluminio destinati alla trasformazione originari della Repubblica popolare cinese"
+    "celex": "32026D2716",
+    "date": "2026-12-11",
+    "atti": "32009L0048",
+    "titolo": "Decisione di esecuzione (UE) 2026/2716 della Commissione, dell’11 dicembre 2026, che modifica la decisione di esecuzione (UE) 2023/740 per quanto riguarda le norme armonizzate per le proprietà meccaniche e fisiche, l’infiammabilità, i giochi chimici (set) esclusi i set sperimentali, le pitture a dito, i giocattoli di attività per uso domestico, i trampolini per uso domestico e la sicurezza microbiologica dei giocattoli contenenti mezzi acquosi accessibili"
    }
   ],
   "Commissione, sala stampa": [
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:STATEMENT/26/2889",
+    "data": "2026-12-20",
+    "titolo": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
+    "tipo": "Statement",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2889"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:STATEMENT/26/2887",
+    "data": "2026-12-19",
+    "titolo": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+    "tipo": "Statement",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2887"
+   },
    {
     "fonte": "Commissione, sala stampa",
     "id": "pc:IP/26/2885",
@@ -1147,22 +1039,6 @@
     "titolo": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime",
     "tipo": "Press release",
     "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2820"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:READ/26/2818",
-    "data": "2026-12-14",
-    "titolo": "Joint read-out from President Ursula von der Leyen and President António Costa following their meeting with President Xi Jinping, Miami, 13 December 2026 ",
-    "tipo": "Read-out",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/read_26_2818"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2816",
-    "data": "2026-12-14",
-    "titolo": "2026 EU Industrial Research & Development Investment Scoreboard shows EU companies are stepping up investment in sectors driving competitiveness  ",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2816"
    }
   ],
   "Have Your Say, consultazioni aperte": [
@@ -1190,7 +1066,7 @@
     "data": "2026-12-17",
     "titolo": "EU-Australia Free Trade Agreement - agricultural products (proposal)",
     "tipo": "PROP_REG COM(2026)692",
-    "scadenza": "2027-01-15",
+    "scadenza": "2027-01-17",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_it"
    },
    {
@@ -1424,7 +1300,7 @@
     "data": "2026-11-17",
     "titolo": "Reinforced consumer protection cooperation ",
     "tipo": "PROP_REG Ares(2022)5375434",
-    "scadenza": "2027-02-12",
+    "scadenza": "2027-02-14",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13535_it"
    },
    {
@@ -1496,7 +1372,7 @@
     "data": "2026-10-09",
     "titolo": "Revision of the Standardisation Regulation",
     "tipo": "PROP_REG Ares(2025)576265",
-    "scadenza": "2027-02-12",
+    "scadenza": "2027-02-14",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_it"
    },
    {
@@ -1908,142 +1784,198 @@
   "Gazzetta Ufficiale, serie generale": [
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06562/SG",
-    "data": "2026-12-18",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 11 novembre 2026",
-    "descrizione": "Cofinanziamento nazionale pubblico, a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, di misure eccezionali di sostegno del mercato nei settori delle uova e delle carni di pollame in Italia, di cui al regolamento di esecuzione (UE) 2026/2205 della Commissione del 5 ottobre 2026. (Decreto n. 20/2026). (26A06562)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06562/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06570/SG",
+    "data": "2026-12-19",
+    "titolo": "MINISTERO DELLA SALUTE - DECRETO 9 dicembre 2026",
+    "descrizione": "Approvazione delle nuove linee guida in materia di buone pratiche di distribuzione dei medicinali per uso umano. (26A06570)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06570/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06563/SG",
-    "data": "2026-12-18",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 11 novembre 2026",
-    "descrizione": "Cofinanziamento nazionale pubblico, a carico del Fondo di rotazione di cui alla legge 16 aprile 1987, n. 183, di misure eccezionali di sostegno del mercato nel settore delle carni suine in Italia, di cui al regolamento di esecuzione (UE) 2026/2208 della Commissione del 5 ottobre 2026. (Decreto n. 21/2026). (26A06563)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06563/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06599/SG",
+    "data": "2026-12-19",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 4 dicembre 2026",
+    "descrizione": "Nomina di due ulteriori commissari straordinari delle societa' SIAE Microelettronica S.p.a. e SM Optics S.r.l., in Milano, in amministrazione straordinaria. (26A06599)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06599/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06564/SG",
-    "data": "2026-12-18",
-    "titolo": "MINISTERO DELLA DIFESA - DECRETO 4 novembre 2026",
-    "descrizione": "Definizione delle modalita' e delle procedure di collocamento nei ruoli del personale civile del Ministero della difesa degli atleti del Gruppo sportivo paralimpico della difesa. (26A06564)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06564/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06600/SG",
+    "data": "2026-12-19",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 7 dicembre 2026",
+    "descrizione": "Chiusura della procedura di amministrazione straordinaria della Keller S.p.a. (26A06600)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06600/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06565/SG",
-    "data": "2026-12-18",
-    "titolo": "MINISTERO DELLA SALUTE - DECRETO 3 dicembre 2026",
-    "descrizione": "Correzione degli errori materiali riscontrati nell'elenco delle tremila domande, con le relative risposte, di cui al decreto 11 agosto 2025. (26A06565)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06565/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06601/SG",
+    "data": "2026-12-19",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 11 dicembre 2026",
+    "descrizione": "Chiusura della procedura di amministrazione straordinaria della COMIND S.p.a. (26A06601)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06601/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06463/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06467/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di cefixima, «Cefixima P-Care». (26A06463)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06463/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di simvastatina, «Simvastatina EG». (26A06467)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06467/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06464/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06468/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio dei medicinali per uso umano, a base di colimestato sodico, «Colistimetato Sodico Noridem» e «Colistimetato Sodico Noridem Ltd». (26A06464)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06464/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di clindamicina cloridrato, «Dalacin C». (26A06468)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06468/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06465/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06469/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di bibrocatolo, «Posiforlid». (26A06465)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06465/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di ketoprofene sale di lisina, «Dolket». (26A06469)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06469/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06556/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06571/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di solfato ferroso essiccato 329,7 mg (pari a 105 mg di Fe +2 ), «Ferro-Grad». (26A06556)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06556/SG"
+    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di dapagliflozin, «Dapagliflozin Sigillata». (26A06571)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06571/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06557/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06572/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di bupivacaina cloridrato, «Bupivacaina Aurobindo». (26A06557)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06557/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Arbux». (26A06572)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06572/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06558/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06573/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di amlodipina besilato, «Norvasc». (26A06558)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06558/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Finasteride AHCL». (26A06573)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06573/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06559/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06574/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Proroga dell'implementazione degli stampati del medicinale per uso umano, a base di everolimus, «Everolimus Tam» (26A06559)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06559/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Atorvastatina EG». (26A06574)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06574/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06566/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06575/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Yellox» (26A06566)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06566/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Valcyte». (26A06575)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06575/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06567/SG",
-    "data": "2026-12-18",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06576/SG",
+    "data": "2026-12-19",
     "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'immissione in commercio del medicinale per uso umano «Tenofovir Disoproxil Sandoz». (26A06567)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06567/SG"
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di levetiracetam, «Larofec». (26A06576)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06576/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06597/SG",
-    "data": "2026-12-18",
-    "titolo": "COMMISSIONE DI VIGILANZA SUI FONDI PENSIONE - COMUNICATO",
-    "descrizione": "Proroga della procedura di amministrazione straordinaria del Fondo pensioni per il personale della Cassa centrale di risparmio V.E. per le Province siciliane. (26A06597)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06597/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06577/SG",
+    "data": "2026-12-19",
+    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di rosuvastatina ed ezetimibe, «Rosetem». (26A06577)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06577/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06598/SG",
-    "data": "2026-12-18",
-    "titolo": "COMMISSIONE DI VIGILANZA SUI FONDI PENSIONE - COMUNICATO",
-    "descrizione": "Chiusura della procedura di amministrazione straordinaria del Fondo nazionale di previdenza per i lavoratori dei giornali quotidiani «Fiorenzo Casella». (26A06598)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06598/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06578/SG",
+    "data": "2026-12-19",
+    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "descrizione": "Modifica dell'autorizzazione all'immissione in commercio del medicinale per uso umano, a base di disodio clodronato/lidocaina cloridrato monoidrato, «Clodronato disodico IBSA». (26A06578)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06578/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06568/SG",
-    "data": "2026-12-18",
-    "titolo": "MINISTERO DELL'INTERNO - COMUNICATO",
-    "descrizione": "Nomina del commissario sindaco nei comuni inadempienti, di cui all'articolo 1 del decreto 6 giugno 2024. (26A06568)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06568/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06635/SG",
+    "data": "2026-12-19",
+    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
+    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Lumigan» (26A06635)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06635/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06569/SG",
-    "data": "2026-12-18",
-    "titolo": "REGIONE AUTONOMA FRIULI-VENEZIA GIULIA - COMUNICATO",
-    "descrizione": "Liquidazione coatta amministrativa della «Real Power societa' cooperativa consortile a r.l.», in Udine e nomina del commissario liquidatore. (26A06569)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/18/26A06569/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06604/SG",
+    "data": "2026-12-19",
+    "titolo": "AUTORITA' DI BACINO DISTRETTUALE DELLE ALPI ORIENTALI - COMUNICATO",
+    "descrizione": "Aggiornamento delle norme tecniche di attuazione del Piano di gestione del rischio di alluvioni nei Comuni di Albignasego, Casalserugo, Masera' di Padova e Due Carrare. (26A06604)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06604/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06605/SG",
+    "data": "2026-12-19",
+    "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI CUNEO - COMUNICATO",
+    "descrizione": "Provvedimento concernente i marchi di identificazione dei metalli preziosi (26A06605)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06605/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06606/SG",
+    "data": "2026-12-19",
+    "titolo": "CAMERA DI COMMERCIO, INDUSTRIA, ARTIGIANATO E AGRICOLTURA DI CUNEO - COMUNICATO",
+    "descrizione": "Provvedimento concernente i marchi di identificazione dei metalli preziosi (26A06606)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06606/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06579/SG",
+    "data": "2026-12-19",
+    "titolo": "MINISTERO DELL'AGRICOLTURA, DELLA SOVRANITA' ALIMENTARE E DELLE FORESTE - COMUNICATO",
+    "descrizione": "Proposta di modifica del disciplinare di produzione della denominazione di origine protetta «Pistacchio Verde di Bronte». (26A06579)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06579/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06602/SG",
+    "data": "2026-12-19",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+    "descrizione": "Contributo per le imprese escluse da Transizione 5.0. Elenco delle imprese beneficiarie del contributo (26A06602)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06602/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06603/SG",
+    "data": "2026-12-19",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+    "descrizione": "Contributo per le imprese escluse da Transizione 5.0. Termini e modalita' di presentazione delle domande di erogazione del contributo. (26A06603)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/19/26A06603/SG"
    }
   ],
   "Governo": [
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/rinnovato-il-comitato-nazionale-la-bioetica/33335",
+    "data": "2026-12-19",
+    "titolo": "Rinnovato il Comitato nazionale per la bioetica",
+    "descrizione": "Con Decreto del Presidente del Consiglio dei Ministri, è stato rinnovato il Comitato Nazionale per la Bioetica (CNB). Per la prima volta, il rinnovo viene effettuato sulla base di una norma di legge, contenuta nella Legge di Bilancio 2026. La sua composizione garantisce la parità di genere, il pluralismo ideale e l'articolazione di differenti professionalità.",
+    "url": "https://www.governo.it/it/articolo/rinnovato-il-comitato-nazionale-la-bioetica/33335"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/il-sottosegretario-mantovano-palermo-la-riapertura-dellaula-liturgica-della-chiesa-san",
+    "data": "2026-12-19",
+    "titolo": "Il Sottosegretario Mantovano a Palermo per la riapertura dell&#039;Aula liturgica della Chiesa San Paolo Apostolo",
+    "descrizione": "Si è svolta oggi a Palermo, nel quartiere Borgo Nuovo, la cerimonia di riapertura dell’aula liturgica della Chiesa di San Paolo Apostolo, chiusa al culto da circa 25 anni. Vi hanno preso parte il Sottosegretrario Mantovano, i Ministri Bernini e Abodi e il Commissario straordinario Ciciliano.",
+    "url": "https://www.governo.it/it/articolo/il-sottosegretario-mantovano-palermo-la-riapertura-dellaula-liturgica-della-chiesa-san"
+   },
    {
     "fonte": "Governo",
     "id": "gov:https://www.governo.it/it/articolo/concorso-130-unit-di-personale-non-dirigenziale-tempo-indeterminato-nei-ruoli-del",
@@ -2107,22 +2039,6 @@
     "titolo": "Avviso procedura selettiva SNA del 17 giugno 2026: elenco dei candidati idonei",
     "descrizione": "Pubblicato sul sito InPA, l'elenco relativo ai n. 14 candidati operanti a tempo determinato presso la SNA risultati idonei all’esito della procedura indetta con DSG 17 giugno 2026 per l’assunzione a tempo pieno e indeterminato da inquadrare nella categoria B, posizione economica F3, dei ruoli del personale non dirigenziale della Presidenza del Consiglio dei ministri, approvato con DSG 4 dicembre 2",
     "url": "https://www.governo.it/it/articolo/avviso-procedura-selettiva-sna-del-17-giugno-2026-elenco-dei-candidati-idonei/33310"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/consiglio-europeo-del-16-dicembre/33306",
-    "data": "2026-12-16",
-    "titolo": "Consiglio europeo del 16 dicembre",
-    "descrizione": "Il Presidente del Consiglio, Giorgia Meloni, ha partecipato a Bruxelles al Consiglio europeo.",
-    "url": "https://www.governo.it/it/articolo/consiglio-europeo-del-16-dicembre/33306"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/procedura-di-selezione-gli-sviluppi-economici-all-interno-delle-categorie-e-b-il-personale",
-    "data": "2026-12-16",
-    "titolo": "Procedura di selezione per gli sviluppi economici all’interno delle Categorie A e B per il personale appartenente ai ruoli della PCM per l’anno 2026: nomina della Commissione di valutazione",
-    "descrizione": "Procedura di selezione per gli sviluppi economici all’interno delle Categorie A e B per il personale appartenente ai ruoli della Presidenza del Consiglio dei ministri per l’anno 2026. Nomina della Commissione di valutazione.",
-    "url": "https://www.governo.it/it/articolo/procedura-di-selezione-gli-sviluppi-economici-all-interno-delle-categorie-e-b-il-personale"
    }
   ],
   "MIMIT, notizie": [
@@ -2210,22 +2126,6 @@
   "Commissione, notizie": [
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en",
-    "data": "2026-12-18",
-    "titolo": "Sharing knowledge and innovation: the European Commission conference explores AI in customs education",
-    "descrizione": "On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.",
-    "url": "https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en",
-    "data": "2026-12-18",
-    "titolo": "CBAM: A conversation on the carbon price deduction",
-    "descrizione": "The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).",
-    "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
     "id": "ecn:https://defence-industry-space.ec.europa.eu/edf-results-two-calls-proposals-addressing-hypersonic-threats-2026-12-18_en",
     "data": "2026-12-18",
     "titolo": "EDF: Results of the two calls for proposals addressing hypersonic threats",
@@ -2247,6 +2147,22 @@
     "titolo": "Commission updates EU steel tariff quota distribution",
     "descrizione": "The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implementing act adopted in June 2026.",
     "url": "https://policy.trade.ec.europa.eu/news/commission-updates-eu-steel-tariff-quota-distribution-2026-12-18_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en",
+    "data": "2026-12-18",
+    "titolo": "Sharing knowledge and innovation: the European Commission conference explores AI in customs education",
+    "descrizione": "On 10 December 2026, DG TAXUD- the Directorate General for Taxation and Customs Union- held its 3rd online conference organised by the Project Group on the EU Customs Certificate of Recognition.",
+    "url": "https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en",
+    "data": "2026-12-18",
+    "titolo": "CBAM: A conversation on the carbon price deduction",
+    "descrizione": "The European Commission has released the fifth in a series of online information sessions on the implementation of the EU’s Carbon Border Adjustment Mechanism (CBAM).",
+    "url": "https://taxation-customs.ec.europa.eu/news/cbam-conversation-carbon-price-deduction-2026-12-18_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -2274,11 +2190,11 @@
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://employment-social-affairs.ec.europa.eu/news/sharing-good-practices-shaping-better-apprenticeships-highlights-11th-eafa-etf-seminar-brussels-2026-12-18_en",
+    "id": "ecn:https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en",
     "data": "2026-12-18",
-    "titolo": "Sharing good practices, shaping better apprenticeships: Highlights from the 11th EAfA–ETF Seminar in Brussels",
-    "descrizione": "On 9–10 December, the European Alliance for Apprenticeships (EAfA) and European Training Foundation (ETF) held the 11th joint seminar for Partner Countries in Brussels, bringing together 34 countries to share how they deliver quality apprenticeships.&nbsp;",
-    "url": "https://employment-social-affairs.ec.europa.eu/news/sharing-good-practices-shaping-better-apprenticeships-highlights-11th-eafa-etf-seminar-brussels-2026-12-18_en"
+    "titolo": "CBAM Operator’s Emissions Report template is now available",
+    "descrizione": "On 18 December 2026, the European Commission published the CBAM Operator’s Emissions Report template.",
+    "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -2287,14 +2203,6 @@
     "titolo": "8th Eastern Partnership Informal Working Group Meeting on Research and Innovation meeting in Slovenia",
     "descrizione": "European Commission, Member States and Eastern Partnership countries discussed R&amp;I cooperation, researchers’ mobility, AI in science and research security.",
     "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/8th-eastern-partnership-informal-working-group-meeting-research-and-innovation-meeting-slovenia-2026-12-18_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en",
-    "data": "2026-12-18",
-    "titolo": "CBAM Operator’s Emissions Report template is now available",
-    "descrizione": "On 18 December 2026, the European Commission published the CBAM Operator’s Emissions Report template.",
-    "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -2338,14 +2246,6 @@
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en",
-    "data": "2026-12-18",
-    "titolo": "EU steps up climate cooperation with India with €500 million support package",
-    "descrizione": "The EU is stepping up its partnership with India to accelerate its clean transition through a €500 million climate and industrial decarbonisation measure. Learn more about where the funding will go to.",
-    "url": "https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
     "id": "ecn:https://oceans-and-fisheries.ec.europa.eu/news/eu-and-united-kingdom-agree-2027-fishing-opportunities-worth-more-eur155-billion-eu-fishers-2026-12-18_en",
     "data": "2026-12-18",
     "titolo": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
@@ -2354,19 +2254,19 @@
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
-    "data": "2026-12-17",
-    "titolo": "Sustainability certification for renewables: Commission launches call for feedback on revision of rules",
-    "descrizione": "The European Commission has published a call for feedback on draft rules updating the sustainability certification of renewable fuels.",
-    "url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en"
+    "id": "ecn:https://employment-social-affairs.ec.europa.eu/news/sharing-good-practices-shaping-better-apprenticeships-highlights-11th-eafa-etf-seminar-brussels-2026-12-18_en",
+    "data": "2026-12-18",
+    "titolo": "Sharing good practices, shaping better apprenticeships: highlights from the 11th EAfA–ETF Seminar in Brussels",
+    "descrizione": "On 9–10 December, the European Alliance for Apprenticeships (EAfA) and European Training Foundation (ETF) held the 11th joint seminar for Partner Countries in Brussels, bringing together 34 countries to share how they deliver quality apprenticeships.&nbsp;",
+    "url": "https://employment-social-affairs.ec.europa.eu/news/sharing-good-practices-shaping-better-apprenticeships-highlights-11th-eafa-etf-seminar-brussels-2026-12-18_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en",
-    "data": "2026-12-17",
-    "titolo": "In Zagreb, EU and Croatian stakeholders discuss how to speed up road transport electrification",
-    "descrizione": "On 15 December 2026, the European Commission held a Policy Dialogue in Zagreb on road transport decarbonisation and electrification in Croatia.",
-    "url": "https://climate.ec.europa.eu/news-other-reads/news/zagreb-eu-and-croatian-stakeholders-discuss-how-speed-road-transport-electrification-2026-12-17_en"
+    "id": "ecn:https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en",
+    "data": "2026-12-18",
+    "titolo": "EU steps up climate cooperation with India with €500 million support package",
+    "descrizione": "The EU is stepping up its partnership with India to accelerate its clean transition through a €500 million climate and industrial decarbonisation measure. Learn more about where the funding will go to.",
+    "url": "https://international-partnerships.ec.europa.eu/news-and-events/news/eu-steps-climate-cooperation-india-eur500-million-support-package-2026-12-18_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -2375,6 +2275,30 @@
     "titolo": "EU and Ukraine extend road transport agreement until March 2029",
     "descrizione": "The EU and Ukraine have agreed to extend their current road transport agreement by two years, until 31 March 2029.",
     "url": "https://transport.ec.europa.eu/news-events/news/eu-and-ukraine-extend-road-transport-agreement-until-march-2029-2026-12-17_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en",
+    "data": "2026-12-17",
+    "titolo": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
+    "descrizione": "Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.",
+    "url": "https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en",
+    "data": "2026-12-17",
+    "titolo": "Commission presents Council with landmark EU-Australia trade agreement",
+    "descrizione": "Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).",
+    "url": "https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en"
+   },
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en",
+    "data": "2026-12-17",
+    "titolo": "DGT podcast – Episode 16: Creating trust through clear language and human connection",
+    "descrizione": "Listen to episode 16 of the DGT podcast: Languages and Technology.",
+    "url": "https://translation.ec.europa.eu/news-and-events/news/dgt-podcast-episode-16-creating-trust-through-clear-language-and-human-connection-2026-12-17_en"
    },
    {
     "fonte": "Commissione, notizie",
@@ -2410,43 +2334,35 @@
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en",
+    "id": "ecn:https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en",
     "data": "2026-12-17",
-    "titolo": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
-    "descrizione": "Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund.",
-    "url": "https://energy.ec.europa.eu/news/modernisation-fund-disburses-eur27-billion-10-eu-member-states-clean-energy-investments-2026-12-17_en"
+    "titolo": "Europol supports international operations against human trafficking",
+    "descrizione": "Europol-supported operations have uncovered various cases of exploitation and identified victims. In June 2026, Operation Global Chain led to the identification of 2,070 potential victims and 1,024 arrests. The September 2026 action week focused on human trafficking for labour exploitation.",
+    "url": "https://home-affairs.ec.europa.eu/news/europol-supports-international-operations-against-human-trafficking-2026-12-17_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en",
+    "id": "ecn:https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-cross-border-exchanges-will-support-clean-energy-innovation-policy-across-europe-2026-12-17_en",
     "data": "2026-12-17",
-    "titolo": "Commission presents Council with landmark EU-Australia trade agreement",
-    "descrizione": "Today, the European Commission put forward its proposals to the Council for the signature and conclusion of the EU-Australia free trade agreement (FTA).",
-    "url": "https://policy.trade.ec.europa.eu/news/commission-presents-council-landmark-eu-australia-trade-agreement-2026-12-17_en"
+    "titolo": "New cross-border exchanges will support clean energy innovation policy across Europe",
+    "descrizione": "How can governments decide which clean energy technologies to support, help bring them to market and assess whether their policies are effective? Experts will explore these questions through the newly launched exercise.",
+    "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/new-cross-border-exchanges-will-support-clean-energy-innovation-policy-across-europe-2026-12-17_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+    "id": "ecn:https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/portugal-sets-out-strengthen-its-research-and-technology-infrastructures-2026-12-17_en",
     "data": "2026-12-17",
-    "titolo": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
-    "descrizione": "President of the European Commission Ursula von der Leyen and President of Ukraine Volodymyr Zelenskyy also signed a Memorandum of Understanding (MoU) on the EU-Ukraine Strategic Defence Industrial Partnership. Commission also disbursed €2.9 billion to Ukraine the same day.",
-    "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en"
+    "titolo": "Portugal sets out to strengthen its Research and Technology Infrastructures",
+    "descrizione": "The new PSF Country exercise will explore how Portugal can connect its diverse infrastructure landscape to help the translation of research results into products and processes.",
+    "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/portugal-sets-out-strengthen-its-research-and-technology-infrastructures-2026-12-17_en"
    },
    {
     "fonte": "Commissione, notizie",
-    "id": "ecn:https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+    "id": "ecn:https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en",
     "data": "2026-12-17",
-    "titolo": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership",
-    "descrizione": "Today, the European Commission has disbursed €2.9 billion to Ukraine to address financing needs and maintain the functioning of the country's public administration, as it continues to defend itself against Russia's war of aggression.",
-    "url": "https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
-    "data": "2026-12-17",
-    "titolo": "EU adopts 22nd package of sanctions against Russia",
-    "descrizione": "The Commission welcomes the Council's adoption of&nbsp;the&nbsp;22nd&nbsp;Russia sanctions package, that further restricts Russia's ability to fund its illegal war and to carry out attacks on Ukrainian civilians and&nbsp;civilian&nbsp;infrastructure.",
-    "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
+    "titolo": "EU–Ukraine Export and Defence Cooperation Knowledge Hub",
+    "descrizione": "Following the signature of the EU–Ukraine Defence Industrial Partnership on 17/12, the European Commission has launched the “Export and Defence Industrial Cooperation Knowledge Hub.”",
+    "url": "https://defence-industry-space.ec.europa.eu/eu-ukraine-export-and-defence-cooperation-knowledge-hub-2026-12-17_en"
    }
   ]
  },
