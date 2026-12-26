@@ -1,23 +1,14 @@
 {
- "finestra_da": "2026-12-22",
- "finestra_al": "2026-12-23",
- "sparql_da": "2026-12-15",
- "eseguita_alle_utc": "2026-12-24T19:21:54+00:00",
+ "finestra_da": "2026-12-24",
+ "finestra_al": "2026-12-25",
+ "sparql_da": "2026-12-17",
+ "eseguita_alle_utc": "2026-12-26T17:54:27+00:00",
  "errori": [
+  "GUUE, atti che citano o interpretano gli atti di riferimento (SPARQL): HTTPError: HTTP Error 502: Bad Gateway",
   "Ministero della salute, comunicati: ParseError: syntax error: line 1, column 0"
  ],
  "sezioni": {
   "GUUE, atti nuovi (SPARQL)": [
-   {
-    "celex": "32026R2870",
-    "date": "2026-12-22",
-    "title": "Regolamento di esecuzione (UE) 2026/2870 della Commissione, del 22 dicembre 2026, recante modifica dell’allegato I del regolamento di esecuzione (UE) 2023/594 che stabilisce misure speciali di controllo delle malattie per la peste suina africana"
-   },
-   {
-    "celex": "32026B06064",
-    "date": "2026-12-22",
-    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea sulle droghe (EUDA) — Bilancio rettificativo n. 2"
-   },
    {
     "celex": "32026B06298",
     "date": "2026-12-22",
@@ -49,6 +40,11 @@
     "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea per la cooperazione giudiziaria penale (Eurojust) — Bilancio rettificativo n. 1"
    },
    {
+    "celex": "32026B06064",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea sulle droghe (EUDA) — Bilancio rettificativo n. 2"
+   },
+   {
     "celex": "32026B06152",
     "date": "2026-12-22",
     "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Centro di traduzione degli organismi dell’Unione europea (CdT) — Bilancio rettificativo n. 1"
@@ -59,24 +55,9 @@
     "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia (eu-LISA) — Bilancio rettificativo n. 1"
    },
    {
-    "celex": "32026R2804",
-    "date": "2026-12-21",
-    "title": "Regolamento di esecuzione (UE) 2026/2804 della Commissione, del 21 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2020/1988 della Commissione per quanto riguarda la creazione e la gestione di determinati contingenti tariffari a seguito dell'accordo di partenariato economico globale tra l'Unione europea e l'Indonesia"
-   },
-   {
     "celex": "32026D2862",
     "date": "2026-12-21",
     "title": "Decisione (PESC) 2026/2862 del Consiglio, del 21 dicembre 2026, che modifica la decisione (PESC) 2017/2074, concernente misure restrittive in considerazione della situazione in Venezuela"
-   },
-   {
-    "celex": "32026C06699",
-    "date": "2026-12-18",
-    "title": "Dichiarazione comune del Parlamento europeo, del Consiglio e della Commissione"
-   },
-   {
-    "celex": "32026R2859",
-    "date": "2026-12-18",
-    "title": "Regolamento (UE) 2026/2859 del Parlamento europeo e del Consiglio, del 18 dicembre 2026, che sospende l’applicazione delle norme relative alla designazione del rappresentante autorizzato per la responsabilità estesa del produttore per gli imballaggi e i rifiuti di imballaggio nel quadro del regolamento (UE) 2025/40 (Testo rilevante ai fini del SEE)"
    },
    {
     "celex": "32026D2850",
@@ -97,11 +78,6 @@
     "celex": "32026D2837",
     "date": "2026-12-18",
     "title": "Decisione (PESC) 2026/2837 del Consiglio, del 18 dicembre 2026, che modifica la decisione (PESC) 2024/254 concernente misure restrittive in considerazione della situazione in Guatemala"
-   },
-   {
-    "celex": "32026R2839",
-    "date": "2026-12-18",
-    "title": "Regolamento di esecuzione (PESC) 2026/2839 del Consiglio, del 18 dicembre 2026, che attua il regolamento (CE) n. 1183/2005 concernente misure restrittive in considerazione della situazione nella Repubblica democratica del Congo"
    },
    {
     "celex": "32026D2838",
@@ -134,6 +110,11 @@
     "title": "Decisione di esecuzione (UE) 2026/2771 della Commissione, del 18 dicembre 2026, che posticipa la data di scadenza dell’approvazione del colecalciferolo ai fini del suo uso nei biocidi del tipo di prodotto 14 conformemente al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio"
    },
    {
+    "celex": "32026D2857",
+    "date": "2026-12-17",
+    "title": "Decisione di esecuzione (UE) 2026/2857 della Commissione, del 17 dicembre 2026, che modifica l’allegato della decisione di esecuzione (UE) 2023/2447 relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri [notificata con il numero C(2026) 9587]"
+   },
+   {
     "celex": "32026R2809",
     "date": "2026-12-17",
     "title": "Regolamento di esecuzione (UE) 2026/2809 della Commissione, del 17 dicembre 2026, recante modifica del regolamento di esecuzione (UE) 2025/1330 della Commissione che istituisce un dazio antidumping definitivo e riscuote definitivamente il dazio provvisorio sulle importazioni di lisina originaria della Repubblica popolare cinese"
@@ -142,11 +123,6 @@
     "celex": "32026R2819",
     "date": "2026-12-17",
     "title": "Regolamento di esecuzione (UE) 2026/2819 della Commissione, del 17 dicembre 2026, relativo alla ripartizione dei contingenti tariffari aperti a norma del regolamento (UE) 2026/1384 del Parlamento europeo e del Consiglio, che affronta gli effetti negativi sul commercio derivanti dalla sovracapacità globale nel mercato siderurgico dell’Unione e modifica il regolamento (UE) 2020/2170, che modifica il regolamento di esecuzione (UE) 2026/1930 della Commissione e abroga il regolamento di esecuzione (UE) 2026/1457 della Commissione"
-   },
-   {
-    "celex": "32026D2857",
-    "date": "2026-12-17",
-    "title": "Decisione di esecuzione (UE) 2026/2857 della Commissione, del 17 dicembre 2026, che modifica l’allegato della decisione di esecuzione (UE) 2023/2447 relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri [notificata con il numero C(2026) 9587]"
    },
    {
     "celex": "32026D2848",
@@ -212,353 +188,25 @@
     "celex": "32026M12682",
     "date": "2026-12-17",
     "title": "Decisione della Commissione, del 17/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12682 - DVV / EVH GE / HSBC / EGE-DVV) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua tedesca è il solo facente fede)"
-   },
-   {
-    "celex": "32026D2752",
-    "date": "2026-12-16",
-    "title": "Decisione di esecuzione (UE) 2026/2752 della Commissione, del 16 dicembre 2026, che stabilisce le modalità di applicazione della direttiva (UE) 2016/2284 del Parlamento europeo e del Consiglio per quanto riguarda il formato comune per i programmi nazionali di controllo dell’inquinamento atmosferico e che abroga la decisione di esecuzione (UE) 2018/1522 della Commissione"
-   },
-   {
-    "celex": "32026D2805",
-    "date": "2026-12-16",
-    "title": "Decisione di esecuzione (UE) 2026/2805 della Commissione, del 16 dicembre 2026, recante disposizioni di attuazione della direttiva (UE) 2024/2881 del Parlamento europeo e del Consiglio per quanto riguarda lo scambio reciproco e la comunicazione di informazioni sulla qualità dell’aria ambiente"
-   },
-   {
-    "celex": "32026R2820",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2820 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2019/2072 per quanto riguarda le misure volte a prevenire l’ingresso e la diffusione nel territorio dell’Unione di Resseliella citrifrugis, Chrysobothris femorata, Chrysobothris mali, Citripestis sagittiferella e Begomovirus e per quanto concerne il nome di Dendroctonus micans (Kugelann), e che modifica il regolamento di esecuzione (UE) 2022/1941 per quanto riguarda Resseliella citrifrugis"
-   },
-   {
-    "celex": "32026R2719",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2719 della Commissione, del 16 dicembre 2026, recante modalità di applicazione del regolamento (UE) 2026/1395 del Parlamento europeo e del Consiglio per quanto riguarda la sospensione per gli anni 2027-2029 di talune preferenze tariffarie concesse ad alcuni paesi beneficiari dell'SPG"
-   },
-   {
-    "celex": "32026R2825",
-    "date": "2026-12-16",
-    "title": "Regolamento (UE) 2026/2825 del Parlamento europeo e del Consiglio, del 16 dicembre 2026, che modifica il regolamento (UE) 2024/1787, sulla riduzione delle emissioni di metano nel settore dell’energia per quanto riguarda il rinvio di determinati obblighi (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "32026R2817",
-    "date": "2026-12-16",
-    "title": "Regolamento (UE) 2026/2817 del Parlamento europeo e del Consiglio, del 16 dicembre 2026, che modifica il regolamento (UE) 2019/1753 per quanto riguarda le modifiche del regolamento di esecuzione comune nell’ambito dell’Accordo di Lisbona per la protezione e la registrazione internazionale delle denominazioni di origine e dell’Atto di Ginevra dell’Accordo di Lisbona sulle denominazioni di origine e le indicazioni geografiche"
-   },
-   {
-    "celex": "32026D2800",
-    "date": "2026-12-16",
-    "title": "Decisione di esecuzione (UE) 2026/2800 della Commissione, del 16 dicembre 2026, che modifica la decisione di esecuzione (UE) 2024/2207 relativa ad alcune misure di emergenza contro il vaiolo degli ovini e dei caprini in Grecia [notificata con il numero C(2026) 9462]"
-   },
-   {
-    "celex": "32026D2645",
-    "date": "2026-12-16",
-    "title": "Decisione (UE) 2026/2645 del Parlamento europeo e del Consiglio, del 16 dicembre 2026, che modifica la decisione (UE) 2015/1814 per quanto riguarda l’invalidamento delle quote presenti nella riserva stabilizzatrice del mercato (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "32026R2754",
-    "date": "2026-12-16",
-    "title": "Regolamento (UE) 2026/2754 della Commissione, del 16 dicembre 2026, recante modifica del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda le sostanze cancerogene, mutagene sulle cellule germinali o tossiche per la riproduzione soggette a restrizioni"
-   },
-   {
-    "celex": "32026R2750",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2750 della Commissione, del 16 dicembre 2026, che istituisce un dazio antidumping definitivo e riscuote definitivamente il dazio provvisorio sulle importazioni di determinati fili di acciai silico-manganese originari della Repubblica popolare cinese"
-   },
-   {
-    "celex": "32026R2758",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2758 della Commissione, del 16 dicembre 2026, che modifica il regolamento (UE) n. 965/2012 per quanto riguarda il personale addetto al controllo delle operazioni e le operazioni con tempo di diversione esteso"
-   },
-   {
-    "celex": "32026R2795",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2795 della Commissione, del 16 dicembre 2026, che rinnova l'approvazione della sostanza attiva amidosulfuron in conformità al regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio, e che modifica il regolamento di esecuzione (UE) n. 540/2011 della Commissione"
-   },
-   {
-    "celex": "32026R2781",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2781 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) n. 540/2011 per quanto riguarda la proroga dei periodi di approvazione delle sostanze attive azadiractina, bupirimate, dithianon, fluoxastrobin, fostiazato, exitiazox, isoxaben, zolfo calcico, pendimetalin, pirimifosmetile, propamocarb, prosulfocarb, 5-nitroguaiacolato di sodio, o-nitrofenolato di sodio, p-nitrofenolato di sodio, fluoruro di solforile, tau-fluvalinato, tebufenozide, tebufenpirad, triticonazolo e ziram"
-   },
-   {
-    "celex": "32026R2787",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2787 della Commissione, del 16 dicembre 2026, relativo al rinnovo dell'autorizzazione di un preparato di Lactiplantibacillus plantarum ATCC PTA-6139 e di un preparato di Lacticaseibacillus paracasei ATCC PTA-6135 come additivi per mangimi per tutte le specie animali, che abroga i regolamenti di esecuzione (UE) n. 1065/2012 e (UE) n. 96/2013"
-   },
-   {
-    "celex": "32026R2753",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2753 della Commissione, del 16 dicembre 2026, relativo al rinnovo dell’autorizzazione di un preparato di Paracoccus carotinifaciens ricco di carotenoide rosso come additivo per mangimi destinati a salmoni e trote e che abroga il regolamento (CE) n. 721/2008"
-   },
-   {
-    "celex": "32026R2757",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2757 della Commissione, del 16 dicembre 2026, relativo all'autorizzazione della L-istidina monocloridrato monoidrato prodotta con Escherichia coli CCTCC M 20241089 come additivo per mangimi destinati a tutte le specie animali"
-   },
-   {
-    "celex": "32026R2751",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2751 della Commissione, del 16 dicembre 2026, recante modalità di applicazione del regolamento (UE) 2019/1242 del Parlamento europeo e del Consiglio per quanto riguarda la fissazione delle emissioni di CO2 di riferimento per il periodo di riferimento dell’anno 2021 e dei relativi valori adeguati"
-   },
-   {
-    "celex": "32026R2759",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2759 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2026/155 per quanto riguarda il nome del titolare dell’autorizzazione del Saccharomyces cerevisiae NCYC R404 come additivo per mangimi"
-   },
-   {
-    "celex": "32026R2778",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2778 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2023/364 per quanto riguarda modifiche amministrative e minori dell’autorizzazione dell’Unione per la famiglia di biocidi IPA Family 1"
-   },
-   {
-    "celex": "32026R2782",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2782 della Commissione, del 16 dicembre 2026, relativo al rinnovo dell’autorizzazione del bislisinato di rame e di un preparato di bislisinato di rame come additivi per mangimi destinati a tutte le specie animali e che abroga il regolamento di esecuzione (UE) n. 1230/2014"
-   },
-   {
-    "celex": "32026R2761",
-    "date": "2026-12-16",
-    "title": "Regolamento (UE) 2026/2761 della Commissione, del 16 dicembre 2026, che modifica l’allegato III del regolamento (CE) n. 1925/2006 del Parlamento europeo e del Consiglio per quanto riguarda determinate specie botaniche contenenti derivati dell’idrossiantracene"
-   },
-   {
-    "celex": "32026D2770",
-    "date": "2026-12-16",
-    "title": "Decisione di esecuzione (UE) 2026/2770 della Commissione, del 16 dicembre 2026, che modifica la decisione di esecuzione (UE) 2022/2191 per quanto riguarda le norme armonizzate per gli apparati e le antenne per sistemi multi-punto, i dispositivi a corto raggio, le apparecchiature terrestri per la navigazione aerea, i radar per navigazione e le telecomunicazioni digitali cordless migliorate"
-   },
-   {
-    "celex": "32026R2764",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2764 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2021/1411 per quanto riguarda i termini dell'autorizzazione di un preparato di Clostridium butyricum FERM BP-2789 come additivo per mangimi destinati a polli da ingrasso, pollastre allevate per la produzione di uova e specie avicole minori (escluse le specie ovaiole) (titolare dell'autorizzazione: Miyarisan Pharmaceutical Co. Ltd. rappresentata nell'Unione da Huvepharma NV Belgio)"
-   },
-   {
-    "celex": "32026R2756",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2756 della Commissione, del 16 dicembre 2026, che istituisce un dazio antidumping definitivo sulle importazioni di determinati fogli e rotoli (coils), di acciai inossidabili, laminati a caldo, originari dell’Indonesia, della Repubblica popolare cinese e di Taiwan, esteso alle importazioni di determinati fogli e rotoli (coils), di acciai inossidabili, laminati a caldo, spediti dalla Turchia, a prescindere che siano dichiarati o no originari di tale paese, in seguito ad un riesame in previsione della scadenza a norma dell’articolo 11, paragrafo 2, del regolamento (UE) 2016/1036 del Parlamento europeo e del Consiglio"
-   },
-   {
-    "celex": "32026R2793",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2793 della Commissione, del 16 dicembre 2026, che dispone la registrazione delle importazioni di carburante sostenibile per l’aviazione originario della Repubblica popolare cinese e di Singapore al fine di consentire la riscossione di dazi antidumping sulle importazioni soggette a registrazione"
-   },
-   {
-    "celex": "32026R2755",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2755 della Commissione, del 16 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2015/2378 per quanto riguarda l’elenco dei dati statistici che gli Stati membri devono fornire ai fini della valutazione della direttiva 2011/16/UE del Consiglio"
-   },
-   {
-    "celex": "32026R2802",
-    "date": "2026-12-16",
-    "title": "Regolamento delegato (UE) 2026/2802 della Commissione, del 16 dicembre 2026, che modifica il regolamento delegato (UE) 2026/744 recante una misura eccezionale a carattere temporaneo relativa alla distillazione di vino in caso di crisi per affrontare la turbativa del mercato nel settore vitivinicolo in Francia nella campagna di commercializzazione 2025/2026, per quanto riguarda il termine per i pagamenti ammissibili al sostegno finanziario e il termine per la comunicazione"
-   },
-   {
-    "celex": "32026R2762",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2762 della Commissione, del 16 dicembre 2026, che vieta l’introduzione nell’Unione di esemplari di talune specie di flora e fauna selvatiche in conformità del regolamento (CE) n. 338/97 del Consiglio e che abroga il regolamento di esecuzione (UE) 2025/6 della Commissione"
-   },
-   {
-    "celex": "32026R2749",
-    "date": "2026-12-16",
-    "title": "Regolamento di esecuzione (UE) 2026/2749 della Commissione, del 16 dicembre 2026, che autorizza l’immissione sul mercato dell’L-alfa-glicerilfosforilcolina (L-alfa-GPC) derivata da fosfolipidi di soia (lecitina) quale nuovo alimento e che modifica il regolamento di esecuzione (UE) 2017/2470"
-   },
-   {
-    "celex": "32026D2854",
-    "date": "2026-12-16",
-    "title": "Decisione (UE) 2026/2854 del Consiglio Europeo, del 16 dicembre 2026, recante nomina di un membro del comitato esecutivo della Banca centrale europea"
-   },
-   {
-    "celex": "32026D2853",
-    "date": "2026-12-16",
-    "title": "Decisione (UE) 2026/2853 del Consiglio Europeo, del 16 dicembre 2026, recante nomina del presidente della Banca centrale europea"
-   },
-   {
-    "celex": "32026D2855",
-    "date": "2026-12-16",
-    "title": "Decisione (UE) 2026/2855 del Consiglio Europeo, del 16 dicembre 2026, recante nomina di un membro del comitato esecutivo della Banca centrale europea"
-   },
-   {
-    "celex": "32026L2824",
-    "date": "2026-12-16",
-    "title": "Direttiva (UE) 2026/2824 del Parlamento europeo e del Consiglio, del 16 dicembre 2026, che modifica le direttive 2014/65/UE e (UE) 2022/2557 per quanto riguarda l’estensione alle piccole imprese a media capitalizzazione di determinate misure di attenuazione disponibili per le piccole e medie imprese ai fini della semplificazione (Testo rilevante ai fini del SEE)"
-   },
-   {
-    "celex": "32026R2737",
-    "date": "2026-12-15",
-    "title": "Regolamento di esecuzione (UE) 2026/2737 della Commissione, del 15 dicembre 2026, che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali"
-   },
-   {
-    "celex": "32026R2823",
-    "date": "2026-12-15",
-    "title": "Regolamento di esecuzione (UE) 2026/2823 della Commissione, del 15 dicembre 2026, che vieta le operazioni di pesca dell’ippoglosso nero nelle acque norvegesi delle zone 1 e 2 ai pescherecci battenti bandiera di uno Stato membro dell’Unione europea, nonché la pesca di detto stock senza peschereccio in tali zone"
-   },
-   {
-    "celex": "32026D2858",
-    "date": "2026-12-15",
-    "title": "Decisione (UE) 2026/2858 del Consiglio, del 15 dicembre 2026, che autorizza la partecipazione ai negoziati in seno alle Nazioni Unite, a nome dell’Unione europea, per un eventuale progetto di protocollo aggiuntivo della Convenzione delle Nazioni Unite contro la criminalità informatica rafforzare la cooperazione internazionale ai fini della lotta contro determinati reati commessi tramite sistemi di tecnologia dell’informazione e della comunicazione e per la condivisione di prove in formato elettronico per reati gravi"
-   },
-   {
-    "celex": "32026M12681",
-    "date": "2026-12-15",
-    "title": "Decisione della Commissione, del 15/12/2026 che dichiara la compatibilità con il mercato comune di una concentrazione (Caso n. COMP/M.12681 - AP / ODIDO NETHERLANDS) in base al Regolamento (CE) n. 139/2004 del Consiglio (Il testo in lingua inglese è il solo facente fede)"
-   },
-   {
-    "celex": "32026D2708",
-    "date": "2026-12-15",
-    "title": "Decisione (PESC) 2026/2708 del comitato politico e di sicurezza, del 15 dicembre 2026, relativa alla nomina del capo del pilastro militare della missione di sostegno dell’Unione europea in Libano (EUSM Libano) (EUSM Libano/2/2026)"
    }
   ],
   "GUUE, atti collegati agli atti di riferimento (SPARQL)": [
-   {
-    "celex": "32026R2754",
-    "date": "2026-12-16",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_amends_resource_legal",
-    "target": "32006R1907"
-   },
-   {
-    "celex": "32026R2737",
-    "date": "2026-12-15",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32008L0098"
-   },
-   {
-    "celex": "32026R2754",
-    "date": "2026-12-16",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32006R1907"
-   },
    {
     "celex": "52026XC06512",
     "date": "2026-12-17",
     "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
     "target": "32006R1907"
-   },
-   {
-    "celex": "32026R2778",
-    "date": "2026-12-16",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "32026D2771",
-    "date": "2026-12-18",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32012R0528"
-   },
-   {
-    "celex": "52026DC0676",
-    "date": "2026-12-16",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32019R1020"
-   },
-   {
-    "celex": "52026DC0676",
-    "date": "2026-12-16",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
-    "target": "32023R0988"
-   },
-   {
-    "celex": "32023R1230R(07)",
-    "date": "2026-12-15",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
-    "target": "32023R1230"
-   },
-   {
-    "celex": "32022R2065R(12)",
-    "date": "2026-12-15",
-    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_corrects_resource_legal",
-    "target": "32022R2065"
-   }
-  ],
-  "GUUE, atti che citano o interpretano gli atti di riferimento (SPARQL)": [
-   {
-    "celex": "52026XC06640",
-    "date": "2026-12-18",
-    "atti": "32011R1007 32024R1781",
-    "titolo": "Comunicazione della Commissione sul seguito dato all’iniziativa dei cittadini europei Fur Free Europe (Basta pellicce in Europa)"
-   },
-   {
-    "celex": "32026R2846",
-    "date": "2026-12-17",
-    "atti": "32013R0952",
-    "titolo": "Regolamento (UE) 2026/2846 del Consiglio, del 17 dicembre 2026, che modifica il regolamento (UE) n. 833/2014 concernente misure restrittive in considerazione delle azioni della Russia che destabilizzano la situazione in Ucraina"
-   },
-   {
-    "celex": "32026R2819",
-    "date": "2026-12-17",
-    "atti": "32013R0952",
-    "titolo": "Regolamento di esecuzione (UE) 2026/2819 della Commissione, del 17 dicembre 2026, relativo alla ripartizione dei contingenti tariffari aperti a norma del regolamento (UE) 2026/1384 del Parlamento europeo e del Consiglio, che affronta gli effetti negativi sul commercio derivanti dalla sovracapacità globale nel mercato siderurgico dell’Unione e modifica il regolamento (UE) 2020/2170, che modifica il regolamento di esecuzione (UE) 2026/1930 della Commissione e abroga il regolamento di esecuzione (UE) 2026/1457 della Commissione"
-   },
-   {
-    "celex": "32026R2754",
-    "date": "2026-12-16",
-    "atti": "32008R1272",
-    "titolo": "Regolamento (UE) 2026/2754 della Commissione, del 16 dicembre 2026, recante modifica del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda le sostanze cancerogene, mutagene sulle cellule germinali o tossiche per la riproduzione soggette a restrizioni"
-   },
-   {
-    "celex": "52026DC0685",
-    "date": "2026-12-16",
-    "atti": "32024R1689",
-    "titolo": ""
-   },
-   {
-    "celex": "52026XC06570",
-    "date": "2026-12-16",
-    "atti": "32013R0952",
-    "titolo": "Avviso di apertura di un riesame in previsione della scadenza delle misure antidumping applicabili alle importazioni di determinate torri eoliche industriali in acciaio originarie della Repubblica popolare cinese"
-   },
-   {
-    "celex": "52026XC06565",
-    "date": "2026-12-16",
-    "atti": "32013R0952",
-    "titolo": "Avviso di apertura di un procedimento antidumping riguardante le importazioni di politetrametilene-glicol-etere (PTMEG) originario della Repubblica popolare cinese, di Taiwan e del Vietnam"
-   },
-   {
-    "celex": "32026D2770",
-    "date": "2026-12-16",
-    "atti": "32014L0053",
-    "titolo": "Decisione di esecuzione (UE) 2026/2770 della Commissione, del 16 dicembre 2026, che modifica la decisione di esecuzione (UE) 2022/2191 per quanto riguarda le norme armonizzate per gli apparati e le antenne per sistemi multi-punto, i dispositivi a corto raggio, le apparecchiature terrestri per la navigazione aerea, i radar per navigazione e le telecomunicazioni digitali cordless migliorate"
-   },
-   {
-    "celex": "52026PC1162",
-    "date": "2026-12-15",
-    "atti": "32008L0098 32019L0904 32019R0515 32022R2065 32023R1542 32024R1781 32024R3110 32025R0040",
-    "titolo": ""
-   },
-   {
-    "celex": "32026R2737",
-    "date": "2026-12-15",
-    "atti": "32004R1935 32006R1907 32008R0765 32008R1272 32019L0904",
-    "titolo": "Regolamento di esecuzione (UE) 2026/2737 della Commissione, del 15 dicembre 2026, che stabilisce norme per l’applicazione della direttiva 2008/98/CE del Parlamento europeo e del Consiglio riguardo ai criteri per determinare quando i rifiuti di plastica cessano di essere tali"
-   },
-   {
-    "celex": "52026DC1161",
-    "date": "2026-12-15",
-    "atti": "32008L0098 32023R1542 32024R1781 32025R0040",
-    "titolo": ""
-   },
-   {
-    "celex": "52026PC1165",
-    "date": "2026-12-15",
-    "atti": "32023R1542",
-    "titolo": ""
-   },
-   {
-    "celex": "52026PC1163",
-    "date": "2026-12-15",
-    "atti": "32008L0098 32017R0745 32024R1781",
-    "titolo": ""
-   },
-   {
-    "celex": "52026PC1164",
-    "date": "2026-12-15",
-    "atti": "32008L0098",
-    "titolo": ""
-   },
-   {
-    "celex": "52026PC1190",
-    "date": "2026-12-15",
-    "atti": "32024R1689",
-    "titolo": ""
    }
   ],
   "Commissione, sala stampa": [
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:STATEMENT/26/2927",
+    "data": "2026-12-25",
+    "titolo": "Statement by President von der Leyen on the violation of the Finnish airspace",
+    "tipo": "Statement",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2927"
+   },
    {
     "fonte": "Commissione, sala stampa",
     "id": "pc:STATEMENT/26/2925",
@@ -950,14 +598,6 @@
     "titolo": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
     "tipo": "Speech",
     "url": "https://ec.europa.eu/commission/presscorner/detail/it/speech_26_2839"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2833",
-    "data": "2026-12-15",
-    "titolo": "European Commission transfers in the interest of the service Paula Abreu Marques as Head of Representation in Lisbon",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2833"
    }
   ],
   "Have Your Say, consultazioni aperte": [
@@ -967,7 +607,7 @@
     "data": "2026-12-22",
     "titolo": "Revision of Regulation (EU)2019/1020 on market surveillance and compliance of products",
     "tipo": "PROP_REG Ares(2025)6196638",
-    "scadenza": "2027-02-18",
+    "scadenza": "2027-02-20",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14807_it"
    },
    {
@@ -976,7 +616,7 @@
     "data": "2026-12-22",
     "titolo": "European Research Area (ERA) Act",
     "tipo": "PROP_REG Ares(2025)2474353",
-    "scadenza": "2027-02-18",
+    "scadenza": "2027-02-20",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14608_it"
    },
    {
@@ -1030,7 +670,7 @@
     "data": "2026-12-17",
     "titolo": "EU-Australia Free Trade Agreement - agricultural products (proposal)",
     "tipo": "PROP_REG COM(2026)692",
-    "scadenza": "2027-01-21",
+    "scadenza": "2027-01-23",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_it"
    },
    {
@@ -1188,33 +828,6 @@
    },
    {
     "fonte": "Have Your Say, consultazioni aperte",
-    "id": "hys:14387",
-    "data": "2026-11-26",
-    "titolo": "Uniform rules on good manufacturing practice for inactivated autogenous veterinary vaccines ",
-    "tipo": "REG_IMPL Ares(2024)6117106",
-    "scadenza": "2026-12-24",
-    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14387_it"
-   },
-   {
-    "fonte": "Have Your Say, consultazioni aperte",
-    "id": "hys:16652",
-    "data": "2026-11-26",
-    "titolo": "Conditions for antimicrobial use in food-producing aquatic species outside the terms of the marketing authorisation",
-    "tipo": "REG_IMPL Ares(2026)1028656",
-    "scadenza": "2026-12-24",
-    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16652_it"
-   },
-   {
-    "fonte": "Have Your Say, consultazioni aperte",
-    "id": "hys:13991",
-    "data": "2026-11-26",
-    "titolo": "List of substances which may be used in food-producing aquatic species",
-    "tipo": "REG_IMPL Ares(2023)6931679",
-    "scadenza": "2026-12-24",
-    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/13991_it"
-   },
-   {
-    "fonte": "Have Your Say, consultazioni aperte",
     "id": "hys:17993",
     "data": "2026-11-25",
     "titolo": "Exemption from the extended producer responsibility concerning urban wastewater treatment",
@@ -1309,17 +922,8 @@
     "data": "2026-10-09",
     "titolo": "Revision of the Standardisation Regulation",
     "tipo": "PROP_REG Ares(2025)576265",
-    "scadenza": "2027-02-18",
+    "scadenza": "2027-02-20",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_it"
-   },
-   {
-    "fonte": "Have Your Say, consultazioni aperte",
-    "id": "hys:15492",
-    "data": "2026-09-15",
-    "titolo": "Revision of EU rules on public procurement",
-    "tipo": "PROP_REG Ares(2025)9170767",
-    "scadenza": "2026-12-24",
-    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/15492_it"
    }
   ],
   "Consiglio UE, comunicati": [
@@ -2247,5 +1851,5 @@
    }
   ]
  },
- "prova_feed_eurlex": "HTTP 200, 71347 byte, feed RSS"
+ "prova_feed_eurlex": "HTTP 202, 0 byte, non è un feed (probabile sfida anti-bot)"
 }
