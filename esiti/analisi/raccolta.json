@@ -1,21 +1,128 @@
 {
- "finestra_da": "2026-12-26",
- "finestra_al": "2026-12-27",
- "sparql_da": "2026-12-19",
- "eseguita_alle_utc": "2026-12-28T23:10:05+00:00",
+ "finestra_da": "2026-12-28",
+ "finestra_al": "2026-12-29",
+ "sparql_da": "2026-12-21",
+ "eseguita_alle_utc": "2026-12-30T23:46:47+00:00",
  "errori": [
   "Ministero della salute, comunicati: ParseError: syntax error: line 1, column 0"
  ],
  "sezioni": {
-  "GUUE, atti nuovi (SPARQL)": [],
-  "GUUE, atti collegati agli atti di riferimento (SPARQL)": [],
+  "GUUE, atti nuovi (SPARQL)": [
+   {
+    "celex": "32026R2870",
+    "date": "2026-12-22",
+    "title": "Regolamento di esecuzione (UE) 2026/2870 della Commissione, del 22 dicembre 2026, recante modifica dell’allegato I del regolamento di esecuzione (UE) 2023/594 che stabilisce misure speciali di controllo delle malattie per la peste suina africana"
+   },
+   {
+    "celex": "32026B06064",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea sulle droghe (EUDA) — Bilancio rettificativo n. 2"
+   },
+   {
+    "celex": "32026B06298",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia europea della guardia di frontiera e costiera (Frontex) — Bilancio rettificativo n. 2"
+   },
+   {
+    "celex": "32026B06033",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Impresa comune Fusion for Energy (F4E) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026B06300",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2027 — Comitato di risoluzione unico (SRB)"
+   },
+   {
+    "celex": "32026B06282",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea per i diritti fondamentali (FRA) — Bilancio rettificativo n. 2"
+   },
+   {
+    "celex": "32026B06259",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2027 — Centro di traduzione degli organismi dell’Unione europea (CdT)"
+   },
+   {
+    "celex": "32026B06283",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea per la cooperazione giudiziaria penale (Eurojust) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026B06152",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Centro di traduzione degli organismi dell’Unione europea (CdT) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026B06299",
+    "date": "2026-12-22",
+    "title": "Stato delle entrate e delle spese per l’esercizio 2026 — Agenzia dell’Unione europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia (eu-LISA) — Bilancio rettificativo n. 1"
+   },
+   {
+    "celex": "32026R2804",
+    "date": "2026-12-21",
+    "title": "Regolamento di esecuzione (UE) 2026/2804 della Commissione, del 21 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2020/1988 della Commissione per quanto riguarda la creazione e la gestione di determinati contingenti tariffari a seguito dell'accordo di partenariato economico globale tra l'Unione europea e l'Indonesia"
+   },
+   {
+    "celex": "32026D2862",
+    "date": "2026-12-21",
+    "title": "Decisione (PESC) 2026/2862 del Consiglio, del 21 dicembre 2026, che modifica la decisione (PESC) 2017/2074, concernente misure restrittive in considerazione della situazione in Venezuela"
+   },
+   {
+    "celex": "32026R2865",
+    "date": "2026-12-21",
+    "title": "Regolamento di esecuzione (UE) 2026/2865 della Commissione, del 21 dicembre 2026, che modifica il regolamento di esecuzione (UE) 2025/2621 per quanto riguarda determinati valori predefiniti"
+   },
+   {
+    "celex": "32026D2852",
+    "date": "2026-12-21",
+    "title": "Decisione di esecuzione (UE) 2026/2852 della Commissione, del 21 dicembre 2026, che modifica l’allegato II della decisione di esecuzione (UE) 2025/2248 relativa ad alcune misure di emergenza contro l’infezione da virus della dermatite nodulare contagiosa in Spagna [notificata con il numero C(2026) 9581]"
+   },
+   {
+    "celex": "32026D2856",
+    "date": "2026-12-21",
+    "title": "Decisione di esecuzione (UE) 2026/2856 della Commissione, del 21 dicembre 2026, che modifica l’allegato II della decisione di esecuzione (UE) 2025/1708 relativa ad alcune misure di emergenza contro l’infezione da virus della dermatite nodulare contagiosa in Francia [notificata con il numero C(2026) 9580]"
+   }
+  ],
+  "GUUE, atti collegati agli atti di riferimento (SPARQL)": [
+   {
+    "celex": "32026R2865",
+    "date": "2026-12-21",
+    "p": "http://publications.europa.eu/ontology/cdm#resource_legal_based_on_resource_legal",
+    "target": "32023R0956"
+   }
+  ],
   "GUUE, atti che citano o interpretano gli atti di riferimento (SPARQL)": [],
   "Commissione, sala stampa": [
    {
     "fonte": "Commissione, sala stampa",
+    "id": "pc:SPEECH/26/2908",
+    "data": "2026-12-30",
+    "titolo": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+    "tipo": "Speech",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/speech_26_2908"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:SPEECH/26/2907",
+    "data": "2026-12-30",
+    "titolo": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+    "tipo": "Speech",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/speech_26_2907"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
+    "id": "pc:IP/26/2913",
+    "data": "2026-12-30",
+    "titolo": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+    "tipo": "Press release",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2913"
+   },
+   {
+    "fonte": "Commissione, sala stampa",
     "id": "pc:STATEMENT/26/2928",
     "data": "2026-12-28",
-    "titolo": "Statement von der Leyen on Cuba",
+    "titolo": "Statement by President von der Leyen on Cuba",
     "tipo": "Statement",
     "url": "https://ec.europa.eu/commission/presscorner/detail/it/statement_26_2928"
    },
@@ -386,30 +493,6 @@
     "titolo": "Commission decides to refer Spain to the Court of Justice of the European Union over fixed-term work in the public sector ",
     "tipo": "Press release",
     "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2843"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2842",
-    "data": "2026-12-16",
-    "titolo": "Commission decides to refer Spain to the Court of Justice of the European Union for failing to fully implement the Directive on administrative cooperation in the field of taxation of sales on digital platforms (DAC7)  ",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2842"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2691",
-    "data": "2026-12-16",
-    "titolo": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to transpose the Directive on reducing reporting requirements for businesses ",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2691"
-   },
-   {
-    "fonte": "Commissione, sala stampa",
-    "id": "pc:IP/26/2690",
-    "data": "2026-12-16",
-    "titolo": "Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions ",
-    "tipo": "Press release",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/it/ip_26_2690"
    }
   ],
   "Have Your Say, consultazioni aperte": [
@@ -419,7 +502,7 @@
     "data": "2026-12-22",
     "titolo": "Revision of Regulation (EU)2019/1020 on market surveillance and compliance of products",
     "tipo": "PROP_REG Ares(2025)6196638",
-    "scadenza": "2027-02-23",
+    "scadenza": "2027-02-25",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14807_it"
    },
    {
@@ -428,7 +511,7 @@
     "data": "2026-12-22",
     "titolo": "European Research Area (ERA) Act",
     "tipo": "PROP_REG Ares(2025)2474353",
-    "scadenza": "2027-02-23",
+    "scadenza": "2027-02-25",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14608_it"
    },
    {
@@ -482,7 +565,7 @@
     "data": "2026-12-17",
     "titolo": "EU-Australia Free Trade Agreement - agricultural products (proposal)",
     "tipo": "PROP_REG COM(2026)692",
-    "scadenza": "2027-01-26",
+    "scadenza": "2027-01-28",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20259_it"
    },
    {
@@ -725,7 +808,7 @@
     "data": "2026-10-09",
     "titolo": "Revision of the Standardisation Regulation",
     "tipo": "PROP_REG Ares(2025)576265",
-    "scadenza": "2027-02-23",
+    "scadenza": "2027-02-25",
     "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14511_it"
    }
   ],
@@ -904,7 +987,7 @@
     "fonte": "Gazzetta Ufficiale, serie UE",
     "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=9&dataPubblicazioneGazzetta=20261228&numeroGazzetta=102&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
     "data": "Sun, 27 Dec 2026",
-    "titolo": "REGOLAMENTO 26 ottobre 2026, n. 2446",
+    "titolo": "REGOLAMENTO 28 ottobre 2026, n. 2466",
     "tipo": "feed",
     "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=9&dataPubblicazioneGazzetta=20261228&numeroGazzetta=102&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
@@ -1032,7 +1115,7 @@
     "fonte": "Gazzetta Ufficiale, serie UE",
     "id": "gu:http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=291&dataPubblicazioneGazzetta=20261228&numeroGazzetta=102&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false",
     "data": "Sun, 27 Dec 2026",
-    "titolo": "REGOLAMENTO 28 ottobre 2026, n. 2466",
+    "titolo": "REGOLAMENTO 26 ottobre 2026, n. 2446",
     "tipo": "feed",
     "url": "http://www.gazzettaufficiale.it/do/gazzetta/unione_europea/3/pdfPaginato?numPagina=291&dataPubblicazioneGazzetta=20261228&numeroGazzetta=102&tipoSerie=S2&tipoSupplemento=GU&numeroSupplemento=0&edizione=0&elenco30giorni=false"
    },
@@ -1096,214 +1179,326 @@
   "Gazzetta Ufficiale, serie generale": [
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/SG",
-    "data": "2026-12-28",
-    "titolo": "LEGGE 28 dicembre 2026, n.236",
-    "descrizione": "Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuita' delle funzioni dell'Autorita' nazionale anticorruzione (ANAC). (26G00258)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00260/SG",
+    "data": "2026-12-30",
+    "titolo": "LEGGE 28 dicembre 2026, n.240",
+    "descrizione": "Istituzione del Registro nazionale degli orfani per crimini domestici. (26G00260)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00260/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00254/SG",
-    "data": "2026-12-28",
-    "titolo": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 13 novembre 2026, n.237",
-    "descrizione": "Regolamento recante modifica al decreto del Presidente del Consiglio dei ministri 20 luglio 2012, n. 168, concernente: «Regolamento recante l'organizzazione dell'Ufficio dell'Autorita' garante per l'infanzia e l'adolescenza, la sede e la gestione delle spese, a norma dell'articolo 5, comma 2, della legge 12 luglio 2011, n. 112». (26G00254)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00254/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00257/SG",
+    "data": "2026-12-30",
+    "titolo": "LEGGE 29 dicembre 2026, n.241",
+    "descrizione": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonche' ulteriori disposizioni urgenti di protezione civile. (26G00257)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00257/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06713/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 18 dicembre 2026",
-    "descrizione": "Ripartizione del Fondo preordinato alla promozione di misure di sviluppo economico e all'attivazione di una social card per i residenti delle regioni interessate dalle estrazioni di idrocarburi liquidi e gassosi nell'anno 2025. (26A06713)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06713/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00256/SG",
+    "data": "2026-12-30",
+    "titolo": "DECRETO LEGISLATIVO 28 dicembre 2026, n.243",
+    "descrizione": "Interventi di coordinamento e correttivi di disposizioni emanate in attuazione della delega fiscale. (26G00256)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00256/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06712/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DELLA DIFESA - DECRETO 12 ottobre 2026",
-    "descrizione": "Definizione delle competenze del personale ispettivo dell'Arma dei carabinieri che esercita funzioni di polizia agroalimentare e dei criteri generali per lo svolgimento delle attivita' ispettive. (26A06712)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06712/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06730/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'AMBIENTE E DELLA SICUREZZA ENERGETICA - DECRETO 18 dicembre 2026",
+    "descrizione": "Autorizzazione all'immissione in natura delle specie non autoctone trota iridea (Oncorhynchus mykiss), trota fario (Salmo trutta) e trota mediterranea (Salmo ghigii). (26A06730)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06730/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06695/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DELLA SALUTE - DECRETO 16 dicembre 2026",
-    "descrizione": "Aggiornamento delle tabelle contenenti l'indicazione delle sostanze stupefacenti e psicotrope, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309, e successive modificazioni e integrazioni. Inserimento nella tabella I di nuove sostanze psicoattive. (26A06695)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06695/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06703/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 27 novembre 2026",
+    "descrizione": "Emissione e corso legale della moneta in cupronichel da 0,25 euro celebrativa della «38ª America's Cup - Napoli», in versione fior di conio, millesimo 2027. (26A06703)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06703/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06696/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DELLA SALUTE - DECRETO 16 dicembre 2026",
-    "descrizione": "Aggiornamento delle tabelle contenenti l'indicazione delle sostanze stupefacenti e psicotrope, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309, e successive modificazioni e integrazioni. Inserimento nella tabella I e nella tabella IV di nuove sostanze psicoattive. (26A06696)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06696/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06704/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 27 novembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'argento da 5 euro appartenente alla Serie Teatri italiani - Teatro Petruzzelli - «Zenobia» di Niccolo' Piccinni, in versione proof con elementi colorati, millesimo 2027. (26A06704)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06704/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06737/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026",
-    "descrizione": "Adozione della Linea di indirizzo prescrittivo per il trattamento con farmaci anticoagulanti orali (L01) e contestuale abrogazione della Nota AIFA n. 97. (Determina n. 1868/2026). (26A06737)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06737/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06705/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 2 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'oro da 20 euro dedicata alla Serie «Monete preunitarie - Fiorino», in versione fior di conio, millesimo 2027. (26A06705)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06705/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06738/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026",
-    "descrizione": "Adozione della Linea di indirizzo prescrittivo per i farmaci modificanti il decorso di malattia (DMD) nella sclerosi multipla (L02) e contestuale abrogazione della Nota AIFA n. 65 e della scheda cartacea per la prescrizione dei farmaci per la sclerosi multipla. (Determina n. 1869/2026). (26A06738)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06738/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06706/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 2 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta in cupronichel da 5 euro appartenente alla Serie «Cultura enogastronomica italiana - Lenticchie e Sagrantino - Umbria», in versione fior di conio con elementi colorati, millesimo 2027. (26A06706)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06706/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06739/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 22 dicembre 2026",
-    "descrizione": "Istituzione della Nota AIFA N04 e contestuale abrogazione della Nota AIFA n. 82 con riclassificazione in classe C/RR delle confezioni da 10 mg dei medicinali contenenti montelukast. (Determina n. 1879/2026). (26A06739)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06739/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06707/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 2 dicembre 2026",
+    "descrizione": "Coniazione e corso legale della moneta da 2 euro commemorativa dei 25 anni dall'entrata in circolazione dell'Euro, sia a circolazione ordinaria che nelle versioni fior di conio, proof e reverse proof, millesimo 2027. (26A06707)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06707/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06694/SG",
-    "data": "2026-12-28",
-    "titolo": "AUTORITA' GARANTE PER L'INFANZIA E L'ADOLESCENZA - DECRETO 26 novembre 2026",
-    "descrizione": "Bilancio di previsione per l'esercizio finanziario 2027. (26A06694)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06694/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06708/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 10 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta in cupronichel da 0,25 euro celebrativa dei 150 anni dalla nascita della Barilla, intitolata «Barilla 150° anniversario», in versione fior di conio, millesimo 2027. (26A06708)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06708/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06805/SG",
-    "data": "2026-12-28",
-    "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 6 novembre 2026, n.200",
-    "descrizione": "Ripubblicazione del testo del decreto-legge 6 novembre 2026, n. 200 (in Gazzetta Ufficiale - Serie generale - n. 259 del 6 novembre 2026), convertito, senza modificazioni, dalla legge 28 dicembre 2026, n. 236 (in questa stessa Gazzetta Ufficiale alla pag. 1), recante «Misure urgenti per assicurare la continuita' delle funzioni dell'Autorita' nazionale anticorruzione (ANAC).». (26A06805)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06805/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06709/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 11 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'argento da 5 euro celebrativa dei 150 anni dalla nascita della Barilla, intitolata «Barilla 150° anniversario», in versione proof, millesimo 2027. (26A06709)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06709/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06648/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di lenvatinib, «Lenvatinib Viatris». (26A06648)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06648/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06773/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'argento da 25 euro dedicata al «Museo della Moneta - Banca d'Italia», in versione proof con elementi colorati, millesimo 2027. (26A06773)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06773/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06649/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di cianocobalamina, «Bemicrox» (26A06649)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06649/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06774/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'argento da 5 euro dedicata al «50° anniversario della LUISS», in versione fior di conio, millesimo 2027. (26A06774)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06774/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06650/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Revoca, su rinuncia, dell'autorizzazione all'importazione parallela di taluni medicinali per uso umano. (26A06650)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06650/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06775/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'argento di forma rettangolare da 5 euro dedicata agli «80 anni della Costituzione», in versione fior di conio con elementi colorati, millesimo 2027. (26A06775)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06775/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06668/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'immissione in commercio del medicinale per uso umano, a base di levotiroxina sodica, «Levotiroxina Renata». (26A06668)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06668/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06776/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'argento di forma rettangolare da 10 euro dedicata ai «575 anni dalla nascita di Leonardo da Vinci - Cenacolo Vinciano», in versione proof con elementi colorati, millesimo 2027. (26A06776)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06776/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06669/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Rettifica dell'estratto della determina AAM/UPEN n. 238 del 31 luglio 2026, concernente l'autorizzazione all'immissione in commercio del medicinale per uso umano «Atorvastatina Medreg». (26A06669)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06669/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06777/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'oro da 10 euro dedicata ai «575 anni dalla nascita di Leonardo da Vinci - Uomo Vitruviano», in versione proof, millesimo 2027. (26A06777)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06777/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06670/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Yaz». (26A06670)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06670/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06778/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DECRETO 23 dicembre 2026",
+    "descrizione": "Emissione e corso legale della moneta d'argento da 10 euro dedicata ai «575 anni dalla nascita di Leonardo da Vinci - Uomo Vitruviano», in versione proof, millesimo 2027. (26A06778)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06778/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06697/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Maalox» (26A06697)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06697/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06779/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELL'INTERNO - DECRETO 22 dicembre 2026",
+    "descrizione": "Differimento al 28 febbraio 2027 del termine per la deliberazione del bilancio di previsione 2027/2029 degli enti locali. (26A06779)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06779/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06698/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Effimia» (26A06698)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06698/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06727/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELLA SALUTE - DECRETO 23 novembre 2026",
+    "descrizione": "Individuazione delle associazioni e degli enti affidatari di pulcini nati per errore di sessaggio. (26A06727)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06727/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06699/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Autorizzazione all'importazione parallela del medicinale per uso umano «Tobral» (26A06699)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06699/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06728/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELLA SALUTE - DECRETO 9 dicembre 2026",
+    "descrizione": "Elenco annuale, aggiornato al 30 novembre 2026, delle imprese autorizzate alla fabbricazione, all'impiego e al commercio all'ingrosso di sostanze stupefacenti o psicotrope integrato con l'elenco delle imprese titolari di licenza per le sostanze classificate nella categoria 1 dei precursori di droghe. (26A06728)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06728/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06740/SG",
-    "data": "2026-12-28",
-    "titolo": "AGENZIA ITALIANA DEL FARMACO - COMUNICATO",
-    "descrizione": "Avviso di pubblicazione di provvedimenti di classificazione e rimborsabilita', ed atti correlati, di specialita' medicinali sul portale «TrovaNormeFarmaco». (26A06740)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06740/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06729/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - DECRETO 21 dicembre 2026",
+    "descrizione": "Registro imprese. Sezione speciale per le imprese culturali e creative. Aggiornamento dell'allegato al decreto 10 luglio 2025. (26A06729)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06729/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06717/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - COMUNICATO",
-    "descrizione": "Determinazione del rendimento medio ponderato annuo relativo all'emissione dei buoni poliennali del Tesoro decennali emessi nel 2026. (26A06717)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06717/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06811/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 2 dicembre 2026",
+    "descrizione": "Proroga del termine per l'assunzione dell'obbligazione giuridicamente vincolante per l'intervento Idrovia ferrarese. Adeguamento ponti lungo il Boicelli (Betto, Confortino, Mizzana e ferroviario merci). (26A06811)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06811/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06716/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DELLA CULTURA - COMUNICATO",
-    "descrizione": "Criteri e modalita' straordinarie di erogazione dei contributi in favore delle attivita' dello spettacolo dal vivo negli anni 2026 e 2027 nei confronti degli organismi interessati dall'incendio del Teatro Sannazaro di Napoli, in corrispondenza degli stanziamenti del Fondo nazionale per lo spettacolo dal vivo. (26A06716)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06716/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06731/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELLE INFRASTRUTTURE E DEI TRASPORTI - DECRETO 21 dicembre 2026",
+    "descrizione": "Approvazione della graduatoria di merito per l'anno 2027, relativa all'assegnazione delle autorizzazioni multilaterali per trasporti internazionali di merci su strada nell'ambito dei Paesi aderenti al sistema delle Multilateral Quota CEMT in seno all'ITF. (26A06731)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06731/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06714/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
-    "descrizione": "Approvazione della delibera adottata dal consiglio di amministrazione dell'Ente di previdenza ed assistenza pluricategoriale in data 29 ottobre 2026. (26A06714)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06714/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06780/SG",
+    "data": "2026-12-30",
+    "titolo": "AGENZIA ITALIANA DEL FARMACO - DETERMINA 23 dicembre 2026",
+    "descrizione": "Istituzione della Nota AIFA N03 relativa ai farmaci anti-VEGF a uso intravitreale e contestuale abrogazione della Nota AIFA n. 98 e modifica del regime di fornitura per i farmaci con indicazione autorizzata inseriti in Nota AIFA N03. (Determina n. 1899/2026). (26A06780)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06780/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06715/SG",
-    "data": "2026-12-28",
-    "titolo": "MINISTERO DEL LAVORO E DELLE POLITICHE SOCIALI - COMUNICATO",
-    "descrizione": "Determinazione della riduzione dei contributi previdenziali ed assistenziali in favore dei datori di lavoro del settore edile, per l'anno 2026. (26A06715)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06715/SG"
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06783/SG",
+    "data": "2026-12-30",
+    "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 11 novembre 2026, n.205",
+    "descrizione": "Testo del decreto-legge 11 novembre 2026, n. 205 (in Gazzetta Ufficiale - Serie generale - n. 263 dell'11 novembre 2026), coordinato con la legge di conversione 29 dicembre 2026, n. 241 (in questa stessa Gazzetta Ufficiale - alla pag. 5), recante: «Piano straordinario per i Campi Flegrei nonche' ulteriori disposizioni urgenti di protezione civile». (26A06783)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06783/SG"
    },
    {
     "fonte": "Gazzetta Ufficiale, serie generale",
-    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06680/SG",
-    "data": "2026-12-28",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06784/SG",
+    "data": "2026-12-30",
+    "titolo": "CASSA DEPOSITI E PRESTITI S.P.A. - COMUNICATO",
+    "descrizione": "Avviso relativo agli indici concernenti buoni fruttiferi postali (26A06784)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06784/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06733/SG",
+    "data": "2026-12-30",
+    "titolo": "COMITATO AGEVOLAZIONI PER L'AMMINISTRAZIONE DEL FONDO 295/73 E DEL FONDO 394/81 - COMUNICATO",
+    "descrizione": "Fondo per la promozione integrata. Avviso di pubblicazione della delibera quadro del Comitato agevolazioni del 21 dicembre 2026 e relativa circolare n. 2/FPI/2026 «Contributo a fondo perduto per l'indennizzo della perdita di reddito dovuta alla sospensione totale o parziale dell'attivita' subita dalle imprese esportatrici o parte di una filiera a vocazione esportatrice localizzate nei territori in",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06733/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06734/SG",
+    "data": "2026-12-30",
+    "titolo": "COMITATO AGEVOLAZIONI PER L'AMMINISTRAZIONE DEL FONDO 295/73 E DEL FONDO 394/81 - COMUNICATO",
+    "descrizione": "Cessazione dell'attivita' di ricezione delle domande per l'accesso ai contributi a fondo perduto a valere sulla quota di risorse del Fondo per la promozione integrata, per il ristoro dei danni diretti subiti dalle imprese esportatrici localizzate nei territori interessati dagli eventi alluvionali verificatisi a partire dal 1° maggio 2023, nonche' per il ristoro dei danni subiti dalle imprese espor",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06734/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06732/SG",
+    "data": "2026-12-30",
+    "titolo": "MINISTERO DELLE IMPRESE E DEL MADE IN ITALY - COMUNICATO",
+    "descrizione": "Adozione del decreto 10 dicembre 2026 recante l'istituzione del «Regime di aiuti per le tecnologie quantistiche, la bio-elettronica e i radiofarmaci». (26A06732)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06732/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06772/SG",
+    "data": "2026-12-30",
     "titolo": "PRESIDENZA DEL CONSIGLIO DEI MINISTRI - COMUNICATO",
-    "descrizione": "Proroga della nomina a Commissario straordinario per il recupero e valorizzazione dell'ex carcere borbonico dell'isola di Santo Stefano-Ventotene. (26A06680)",
-    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06680/SG"
+    "descrizione": "Avviso relativo alla nomina del Presidente e dei componenti dell'Autorita' nazionale anticorruzione (26A06772)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06772/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06870/SG",
+    "data": "2026-12-30",
+    "titolo": "UNIVERSITA' DI NAPOLI FEDERICO II - COMUNICATO",
+    "descrizione": "Procedure comparative per la chiamata di sette professori di seconda fascia, vari GSD e Dipartimenti (26A06870)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06870/SG"
+   },
+   {
+    "fonte": "Gazzetta Ufficiale, serie generale",
+    "id": "gusg:http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/SG",
+    "data": "2026-12-30",
+    "titolo": "LEGGE 30 dicembre 2026, n.242",
+    "descrizione": "Bilancio di previsione dello Stato per l'anno finanziario 2027 e bilancio pluriennale per il triennio 2027-2029. (26G00262)",
+    "url": "http://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/SG"
    }
   ],
   "Governo": [
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/progressioni-orizzontali-pcm-2026-le-graduatorie-provvisorie/33383",
+    "data": "2026-12-30",
+    "titolo": "Progressioni economiche orizzontali PCM 2026, le graduatorie provvisorie",
+    "descrizione": "Pubblicate le graduatorie provvisorie della procedura di selezione per gli sviluppi economici all’interno delle categorie funzionali A e B, riservata al personale dei ruoli della Presidenza del Consiglio dei Ministri, indetta con decreto del Capo del Dipartimento per il personale 30 novembre 2026.",
+    "url": "https://www.governo.it/it/articolo/progressioni-orizzontali-pcm-2026-le-graduatorie-provvisorie/33383"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/attacchi-cyber-ai-danni-di-soggetti-pubblici-e-privati-riunione-palazzo-chigi/33382",
+    "data": "2026-12-30",
+    "titolo": "Attacchi cyber ai danni di soggetti pubblici e privati, riunione a Palazzo Chigi",
+    "descrizione": "Si è tenuta a Palazzo Chigi una riunione presieduta dal Sottosegretario alla Presidenza del Consiglio e Autorità delegata per la sicurezza della Repubblica, Alfredo Mantovano, alla quale hanno partecipato i vertici dell’Agenzia per la cybersicurezza nazionale (ACN), del Dipartimento delle informazioni per la sicurezza (DIS) e delle Agenzie di intelligence. L’incontro ha riguardato gli sviluppi più",
+    "url": "https://www.governo.it/it/articolo/attacchi-cyber-ai-danni-di-soggetti-pubblici-e-privati-riunione-palazzo-chigi/33382"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/guardia-di-finanza-gli-auguri-del-presidente-meloni-al-gen-sirico/33380",
+    "data": "2026-12-29",
+    "titolo": "Guardia di Finanza, gli auguri del Presidente Meloni al Gen. Sirico",
+    "descrizione": "Rivolgo gli auguri di buon lavoro al Generale Umberto Sirico per la nomina a Comandante Generale della Guardia di Finanza, deliberata oggi dal Consiglio dei Ministri. Rivolgo altresì un sincero ringraziamento al Generale Andrea De Gennaro per la professionalità e l'impegno al comando della Guardia di Finanza per quasi quattro anni.",
+    "url": "https://www.governo.it/it/articolo/guardia-di-finanza-gli-auguri-del-presidente-meloni-al-gen-sirico/33380"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/dipartimento-della-protezione-civile/33379",
+    "data": "2026-12-29",
+    "titolo": "Dipartimento della Protezione civile, progressioni verticali in deroga",
+    "descrizione": "Procedura di selezione in deroga per il passaggio dalla Categoria “B” al parametro retributivo iniziale della Categoria “A” per 3 unità riservata al personale non dirigenziale appartenente al ruolo speciale tecnico amministrativo del Dipartimento della protezione civile della Presidenza del Consiglio dei ministri .",
+    "url": "https://www.governo.it/it/articolo/dipartimento-della-protezione-civile/33379"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/presidenza-del-consiglio-dei-ministri-progressioni-verticali-deroga/33378",
+    "data": "2026-12-29",
+    "titolo": "Presidenza del Consiglio dei Ministri, progressioni verticali in deroga",
+    "descrizione": "Procedura di selezione in deroga per il passaggio dalla Categoria “B” al parametro retributivo iniziale della Categoria “A” per 11 unità riservata al personale appartenente al ruolo non dirigenziale della Presidenza del Consiglio dei ministri.",
+    "url": "https://www.governo.it/it/articolo/presidenza-del-consiglio-dei-ministri-progressioni-verticali-deroga/33378"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-204/33377",
+    "data": "2026-12-29",
+    "titolo": "Comunicato stampa del Consiglio dei Ministri n. 204",
+    "descrizione": "Il Consiglio dei Ministri si è riunito martedì 29 dicembre 2026, alle ore 13.43 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
+    "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-204/33377"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-204/33374",
+    "data": "2026-12-29",
+    "titolo": "Convocazione del Consiglio dei Ministri n. 204",
+    "descrizione": "Il Consiglio dei ministri è convocato oggi, martedì 29 dicembre 2026, alle ore 13.30 a Palazzo Chigi, per l'esame del seguente ordine del giorno:",
+    "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-204/33374"
+   },
+   {
+    "fonte": "Governo",
+    "id": "gov:https://www.governo.it/it/articolo/consiglio-dei-ministri-n-204/33373",
+    "data": "2026-12-29",
+    "titolo": "Consiglio dei Ministri n. 204",
+    "descrizione": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri. Nel comunicato stampa i provvedimenti approvati.",
+    "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-204/33373"
+   },
    {
     "fonte": "Governo",
     "id": "gov:https://www.governo.it/it/articolo/cuba-nota-di-palazzo-chigi/33370",
@@ -1319,73 +1514,33 @@
     "titolo": "Visita del Presidente Meloni in Bosnia ed Erzegovina",
     "descrizione": "Il Presidente del Consiglio Giorgia Meloni si è recata oggi, 24 dicembre, in Bosnia ed Erzegovina, a quasi quindici anni dall'ultima visita di un Presidente del Consiglio italiano. La visita è stata l'occasione per rivolgere gli auguri di Natale al contingente italiano impegnato nella missione EUFOR Althea, presso Camp Butmir a Sarajevo e, in collegamento in videoconferenza, a tutti i contingenti ",
     "url": "https://www.governo.it/it/articolo/visita-del-presidente-meloni-bosnia-ed-erzegovina/33365"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/statement-president-french-republic-federal-chancellor-germany-president-council-ministers",
-    "data": "2026-12-24",
-    "titolo": "Statement by the Leaders of the E5 and the EU",
-    "descrizione": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President of the European Council and the President of the European Commission.",
-    "url": "https://www.governo.it/it/articolo/statement-president-french-republic-federal-chancellor-germany-president-council-ministers"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/caivano-il-sottosegretario-mantovano-parco-verde-lavvio-dei-lavori-di-riqualificazione",
-    "data": "2026-12-23",
-    "titolo": "Caivano, il Sottosegretario Mantovano a Parco Verde per l&#039;avvio dei lavori di riqualificazione",
-    "descrizione": "Il Sottosegretario alla Presidenza del Consiglio, Alfredo Mantovano, è stato questa mattina in visita al quartiere Parco Verde di Caivano, in occasione dell'avvio dei lavori di riqualificazione degli edifici residenziali di proprietà del Comune. Lo hanno accompagnato il Commissario straordinario per gli interventi infrastrutturali e di riqualificazione sociale funzionali ai territori ad alta vulne",
-    "url": "https://www.governo.it/it/articolo/caivano-il-sottosegretario-mantovano-parco-verde-lavvio-dei-lavori-di-riqualificazione"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353",
-    "data": "2026-12-22",
-    "titolo": "Comunicato stampa del Consiglio dei Ministri n. 203",
-    "descrizione": "Il Consiglio dei ministri si è riunito martedì 22 dicembre 2026, alle ore 17.37 a Palazzo Chigi, sotto la presidenza del Presidente Giorgia Meloni. Segretario, il Sottosegretario alla Presidenza Alfredo Mantovano. ٠٠٠٠٠",
-    "url": "https://www.governo.it/it/articolo/comunicato-stampa-del-consiglio-dei-ministri-n-203/33353"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/riunione-del-cipess-del-22-dicembre-2026/33351",
-    "data": "2026-12-22",
-    "titolo": "Riunione del CIPESS del 22 dicembre 2026",
-    "descrizione": "Nella seduta odierna, il Comitato interministeriale per la programmazione economica e lo sviluppo sostenibile (CIPESS), presieduto dal Ministro per gli affari europei, il PNRR e le politiche di coesione, Tommaso Foti e con la presenza del Segretario del CIPESS, Sottosegretario di Stato alla Presidenza del Consiglio dei ministri, Alessandro Morelli, ha adottato, tra l’altro, rilevanti provvedimenti",
-    "url": "https://www.governo.it/it/articolo/riunione-del-cipess-del-22-dicembre-2026/33351"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/esplosione-di-dei-gordiani-roma-il-presidente-meloni-consegna-le-onorificenze-ai",
-    "data": "2026-12-22",
-    "titolo": "Esplosione di via dei Gordiani a Roma, il Presidente Meloni consegna le onorificenze ai soccorritori",
-    "descrizione": "Il Presidente del Consiglio, Giorgia Meloni, ha consegnato a Palazzo Chigi le onorificenze dell’Ordine al Merito della Repubblica Italiana agli uomini e alle donne delle Forze dell’Ordine, dei Vigili del Fuoco, della Polizia Locale e della Protezione Civile di Roma Capitale e agli operatori del Centro sportivo Villa De Sanctis che il 4 luglio 2025 si sono distinti per il coraggio, la professionali",
-    "url": "https://www.governo.it/it/articolo/esplosione-di-dei-gordiani-roma-il-presidente-meloni-consegna-le-onorificenze-ai"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/consiglio-dei-ministri-n-203/33346",
-    "data": "2026-12-22",
-    "titolo": "Consiglio dei Ministri n. 203",
-    "descrizione": "Si è svolta, a Palazzo Chigi, la riunione del Consiglio dei Ministri, iniziata presso la Sala del Governo della Camera dei deputati. All'interno del comunicato stampa i provvedimenti approvati.",
-    "url": "https://www.governo.it/it/articolo/consiglio-dei-ministri-n-203/33346"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-203/33345",
-    "data": "2026-12-22",
-    "titolo": "Convocazione del Consiglio dei Ministri n. 203",
-    "descrizione": "Il Consiglio dei ministri è convocato oggi, martedì 22 dicembre 2026. Ore 17:30 - Sala del Governo (Camera dei deputati): nota di variazioni al Bilancio di previsione dello Stato per l'anno finanziario 2027 e Bilancio pluriennale per il triennio 2027-2029 (Economia e finanze). Dalle ore 18:00 - Palazzo Chigi:",
-    "url": "https://www.governo.it/it/articolo/convocazione-del-consiglio-dei-ministri-n-203/33345"
-   },
-   {
-    "fonte": "Governo",
-    "id": "gov:https://www.governo.it/it/articolo/piano-mattei-palazzo-chigi-la-settima-riunione-della-cabina-di-regia/33343",
-    "data": "2026-12-21",
-    "titolo": "Piano Mattei, a Palazzo Chigi la settima riunione della Cabina di regia",
-    "descrizione": "Si è svolta oggi a Palazzo Chigi la settima riunione della Cabina di regia del Piano Mattei per l’Africa, presieduta dal Vicepresidente del Consiglio dei Ministri e Ministro degli Affari Esteri e della Cooperazione Internazionale, Antonio Tajani.",
-    "url": "https://www.governo.it/it/articolo/piano-mattei-palazzo-chigi-la-settima-riunione-della-cabina-di-regia/33343"
    }
   ],
   "MIMIT, notizie": [
+   {
+    "fonte": "MIMIT, notizie",
+    "id": "mimit:https://www.mimit.gov.it/it/notizie-stampa/transizione-5-0-oltre-28mila-imprese-hanno-prenotato-investimenti-per-quasi-12-miliardi",
+    "data": "2026-12-30",
+    "titolo": "Transizione 5.0: oltre 28mila imprese hanno prenotato investimenti per quasi 12 miliardi",
+    "descrizione": "Urso: \"Straordinario volano per l’innovazione del nostro sistema produttivo\"",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/transizione-5-0-oltre-28mila-imprese-hanno-prenotato-investimenti-per-quasi-12-miliardi"
+   },
+   {
+    "fonte": "MIMIT, notizie",
+    "id": "mimit:https://www.mimit.gov.it/it/notizie-stampa/mimit-contributi-fino-a-150mila-euro-per-promuovere-allestero-i-marchi-collettivi-e-di-certificazione",
+    "data": "2026-12-30",
+    "titolo": "Mimit: contributi fino a 150mila euro per promuovere all'estero i marchi collettivi e di certificazione",
+    "descrizione": "Le domande potranno essere presentate dal 13 gennaio al 10 febbraio",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/mimit-contributi-fino-a-150mila-euro-per-promuovere-allestero-i-marchi-collettivi-e-di-certificazione"
+   },
+   {
+    "fonte": "MIMIT, notizie",
+    "id": "mimit:https://www.mimit.gov.it/it/notizie-stampa/mimit-50-accordi-da-inizio-legislatura-e-oltre-18-900-posti-di-lavoro-tutelati-urso-dalle-crisi-al-rilancio-garantite-nuove-prospettive-industriali",
+    "data": "2026-12-29",
+    "titolo": "Mimit: 50 accordi da inizio legislatura e oltre 18.900 posti di lavoro tutelati. Urso, “dalle crisi al rilancio, garantite nuove prospettive industriali”",
+    "descrizione": "l bilancio della gestione delle crisi dall’inizio della legislatura",
+    "url": "https://www.mimit.gov.it/it/notizie-stampa/mimit-50-accordi-da-inizio-legislatura-e-oltre-18-900-posti-di-lavoro-tutelati-urso-dalle-crisi-al-rilancio-garantite-nuove-prospettive-industriali"
+   },
    {
     "fonte": "MIMIT, notizie",
     "id": "mimit:https://www.mimit.gov.it/it/notizie-stampa/sanac-bene-via-libera-lavoratori-a-cessione-a-erre-trading-urso-salvaguardati-169-posti-di-lavoro-ora-puntare-insieme-al-rilancio",
@@ -1441,33 +1596,17 @@
     "titolo": "Nuovo Piano Transizione 5.0: pubblicata la circolare del Mimit",
     "descrizione": "Urso, “Accesso più semplice all’iperammortamento, 11 miliardi sino al 2029”",
     "url": "https://www.mimit.gov.it/it/notizie-stampa/nuovo-piano-transizione-5-0-pubblicata-la-circolare-del-mimit"
-   },
-   {
-    "fonte": "MIMIT, notizie",
-    "id": "mimit:https://www.mimit.gov.it/it/notizie-stampa/ex-ilva-via-libera-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-dellarea-di-taranto",
-    "data": "2026-12-22",
-    "titolo": "Ex Ilva: via libera del Cdm al Piano degli investimenti per il rilancio industriale dell’area di Taranto",
-    "descrizione": "L'iniziativa punta a promuovere la riconversione e la diversificazione produttiva",
-    "url": "https://www.mimit.gov.it/it/notizie-stampa/ex-ilva-via-libera-del-cdm-al-piano-degli-investimenti-per-il-rilancio-industriale-dellarea-di-taranto"
-   },
-   {
-    "fonte": "MIMIT, notizie",
-    "id": "mimit:https://www.mimit.gov.it/it/notizie-stampa/net-zero-ok-cdm-al-decreto-di-adeguamento-alla-norma-ue",
-    "data": "2026-12-22",
-    "titolo": "Net-zero: ok Cdm al decreto di adeguamento alla norma Ue",
-    "descrizione": "Urso: \"Regole chiare e tempi certi per gli investimenti nell'industria green\"",
-    "url": "https://www.mimit.gov.it/it/notizie-stampa/net-zero-ok-cdm-al-decreto-di-adeguamento-alla-norma-ue"
-   },
-   {
-    "fonte": "MIMIT, notizie",
-    "id": "mimit:https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio",
-    "data": "2026-12-22",
-    "titolo": "Milleproroghe: via libera del CdM alle misure per le imprese su rottami ferrosi, materie prime critiche e spazio",
-    "descrizione": "Entrambe le misure sono state prorogate al 31 dicembre 2027",
-    "url": "https://www.mimit.gov.it/it/notizie-stampa/milleproroghe-via-libera-del-cdm-alle-misure-per-le-imprese-su-rottami-ferrosi-materie-prime-critiche-e-spazio"
    }
   ],
   "Commissione, notizie": [
+   {
+    "fonte": "Commissione, notizie",
+    "id": "ecn:/news-and-media/news/know-your-eu-passenger-rights-you-travel-2026-12-30_en",
+    "data": "2026-12-30",
+    "titolo": "Know your EU passenger rights before you travel",
+    "descrizione": "Travelling home for the holidays or off on a winter break? Find out what you can claim if your flight, train, bus or ferry doesn’t go as planned.",
+    "url": "/news-and-media/news/know-your-eu-passenger-rights-you-travel-2026-12-30_en"
+   },
    {
     "fonte": "Commissione, notizie",
     "id": "ecn:/news-and-media/news/european-health-insurance-card-keeping-you-safe-while-travelling-abroad-2026-12-28_en",
@@ -1699,16 +1838,8 @@
     "titolo": "Vocational Excellence in Action | Issue 1",
     "descrizione": "This edition of Vocational Excellence in Action explores how strong, sustainable partnerships drive vocational excellence. Drawing on recent research and case studies, it highlights the role of collaboration between education, industry and other stakeholders in building effective skills ecosystems.",
     "url": "https://employment-social-affairs.ec.europa.eu/news/vocational-excellence-action-issue-1-2026-12-21_en"
-   },
-   {
-    "fonte": "Commissione, notizie",
-    "id": "ecn:https://north-africa-middle-east-gulf.ec.europa.eu/news/jordan-joint-statement-hrvp-kallas-and-commissioners-suica-and-lahbib-latest-executions-2026-12-20_en",
-    "data": "2026-12-20",
-    "titolo": "Jordan: Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions",
-    "descrizione": "Jordan's execution of a number of convicted criminals on 19 December is a deeply regrettable step.",
-    "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/jordan-joint-statement-hrvp-kallas-and-commissioners-suica-and-lahbib-latest-executions-2026-12-20_en"
    }
   ]
  },
- "prova_feed_eurlex": "HTTP 200, 70017 byte, feed RSS"
+ "prova_feed_eurlex": "HTTP 200, 69669 byte, feed RSS"
 }
